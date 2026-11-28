@@ -1,0 +1,27 @@
+{# Top traders: public on-chain leaderboard (Hyperliquid), updated hourly; follow = saved in this browser. #}
+{% set EN = lang == 'en' %}
+<div class="wrap narrow tt" style="margin-inline:auto" dir="{{ 'ltr' if EN else 'rtl' }}">
+  <div class="page-head" style="margin-bottom:12px">
+    <div>
+      <h1>{% if EN %}Top <span>crypto traders</span>{% else %}برترین <span>تریدرهای کریپتو</span>{% endif %}</h1>
+      <p>{% if EN %}Real wallets, real results: the most profitable traders on Hyperliquid, straight from the blockchain. Updated every hour. Follow them and watch their open positions live.{% else %}کیف پول‌های واقعی، نتیجه‌های واقعی: پرسودترین تریدرهای Hyperliquid، مستقیم از بلاکچین. هر ساعت به‌روز می‌شود. دنبالشان کن و پوزیشن‌های بازشان را زنده ببین.{% endif %}</p>
+    </div>
+  </div>
+  <div class="tt-tabs" role="tablist" id="tt-tabs">
+    <button role="tab" data-w="day">{% if EN %}24h{% else %}۲۴ ساعت{% endif %}</button>
+    <button role="tab" data-w="week" aria-selected="true">{% if EN %}This week{% else %}این هفته{% endif %}</button>
+    <button role="tab" data-w="month">{% if EN %}This month{% else %}این ماه{% endif %}</button>
+    <button role="tab" data-w="allTime">{% if EN %}All time{% else %}همیشه{% endif %}</button>
+    <button role="tab" data-w="follow">⭐ {% if EN %}Following{% else %}دنبال‌شده‌ها{% endif %} <span id="tt-fc" class="num"></span></button>
+  </div>
+  <div id="tt-list" class="tt-list" aria-live="polite"><p class="tt-empty">{% if EN %}Loading…{% else %}در حال بارگذاری…{% endif %}</p></div>
+  {% if buy and buy.binance %}
+  <a class="tt-copy" href="{{ buy.binance }}" target="_blank" rel="noopener sponsored">
+    <b>{% if EN %}Want trades copied automatically?{% else %}می‌خواهی معامله‌ها خودکار کپی شوند؟{% endif %}</b>
+    <span>{% if EN %}Binance Copy Trading: pick a lead trader and copy with your own risk limits →{% else %}کپی‌تریدینگ بایننس: یک تریدر انتخاب کن و با سقف ریسک خودت کپی کن ←{% endif %}</span>
+  </a>
+  {% endif %}
+  <p class="tt-note">{% if EN %}Data: public Hyperliquid leaderboard (accounts over $100k with real volume). Past results do not predict future results. This is information, not financial advice.{% else %}داده: جدول عمومی Hyperliquid (حساب‌های بالای ۱۰۰ هزار دلار با حجم معاملهٔ واقعی). سود گذشته تضمین سود آینده نیست. این اطلاعات است، نه توصیهٔ مالی.{% endif %} <span id="tt-age"></span></p>
+</div>
+<script>window.TT_EN = {{ 'true' if EN else 'false' }};</script>
+<script src="{{ asset('js/traders.js') }}" defer></script>

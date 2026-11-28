@@ -29,6 +29,10 @@ try:  # optional add-on: the 24h AI forecast must never take the site down
     import forecast_store
 except Exception:  # pragma: no cover
     forecast_store = None
+try:
+    import traders_store
+except Exception:  # the leaderboard must never stop the site from starting
+    traders_store = None
 
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 BUSINESS_PATH = os.path.abspath(os.path.join(BASE_DIR, "..", "crypto-business"))
@@ -42,10 +46,10 @@ app.config.update(SESSION_COOKIE_HTTPONLY=True, SESSION_COOKIE_SAMESITE="Lax",
 if trader_engine.trader_bp is not None:
     app.register_blueprint(trader_engine.trader_bp)      # /api/trader/scan, /api/trader/setup/<coin>
 
-PAGES = {"buy": "/buy", "forecast": "/forecast", "search": "/search", "home": "/", "pro": "/pro", "radio": "/radio", "trader": "/trader", "analysis": "/analysis", "sales": "/sales", "admin": "/admin"}
-PAGES_EN = {"buy": "/en/buy", "forecast": "/en/forecast", "search": "/en/search", "home": "/en", "pro": "/en/pro", "radio": "/en/radio", "trader": "/en/trader", "analysis": "/en/analysis",
+PAGES = {"traders": "/traders", "buy": "/buy", "forecast": "/forecast", "search": "/search", "home": "/", "pro": "/pro", "radio": "/radio", "trader": "/trader", "analysis": "/analysis", "sales": "/sales", "admin": "/admin"}
+PAGES_EN = {"traders": "/en/traders", "buy": "/en/buy", "forecast": "/en/forecast", "search": "/en/search", "home": "/en", "pro": "/en/pro", "radio": "/en/radio", "trader": "/en/trader", "analysis": "/en/analysis",
             "sales": "/sales", "admin": "/admin"}
-PUBLIC = ("buy", "forecast", "home", "pro", "radio", "trader", "analysis", "search")
+PUBLIC = ("traders", "buy", "forecast", "home", "pro", "radio", "trader", "analysis", "search")
 
 
 # ---------- admin login (password lives only in Render: ADMIN_PASSWORD) ----------
@@ -505,6 +509,7 @@ def health():
         "market_data_errors": dict(list(trader_engine.last_errors.items())[:5]),
         "news": news_live.status(),
         "forecast": forecast_store.status() if forecast_store else None,
+        "traders": traders_store.status() if traders_store else None,
         "youtube": _yt_status(),
     })
 
@@ -527,6 +532,47 @@ def api_forecast():
     r = jsonify({"ok": bool(d), "forecast": d})
     r.headers["Cache-Control"] = "no-store"
     return r
+
+
+@app.route("/traders")
+def traders_page():
+    return page("traders", "traders.html")
+
+
+@app.route("/en/traders")
+def traders_en():
+    return page("traders", "traders.html", "en")
+
+
+@app.route("/api/traders")
+def api_traders():
+    d = traders_store.latest() if traders_store else None
+    return jsonify({"ok": bool(d), "data": d})
+
+
+@app.route("/api/traders/<addr>")
+def api_trader_positions(addr):
+    if not traders_store:
+        return jsonify({"ok": False}), 503
+    try:
+        return jsonify({"ok": True, "data": traders_store.positions(addr)})
+    except ValueError:
+        return jsonify({"ok": False, "error": "bad address"}), 400
+    except Exception:
+        return jsonify({"ok": False, "error": "unavailable"}), 502
+
+
+@app.route("/api/traders/ingest", methods=["POST"])
+def api_traders_ingest():
+    if not traders_store or (request.content_length or 0) > 300_000:
+        return jsonify({"ok": False}), 413
+    try:
+        traders_store.ingest(request.headers.get("Authorization", ""), request.get_json(force=True, silent=True) or {})
+    except PermissionError:
+        return jsonify({"ok": False}), 403
+    except Exception:
+        return jsonify({"ok": False}), 400
+    return jsonify({"ok": True})
 
 
 @app.route("/api/forecast/ingest", methods=["POST"])
