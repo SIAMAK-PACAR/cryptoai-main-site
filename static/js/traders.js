@@ -1,6 +1,7 @@
 /* Top traders: leaderboard tabs, follow (saved in this browser), live open positions on demand. */
 (function () {
-  const EN = !!window.TT_EN;
+  const EN = !!window.TT_EN, ADMIN = !!window.TT_ADMIN;
+  let watch = [];
   const T = EN ? {
     trader: "Trader", acct: "Account", vol: "Volume", roi: "ROI", follow: "☆ Follow", following: "★ Following",
     pos: "👁 Live positions", hide: "Hide positions", explorer: "Explorer ↗", none: "No open positions right now.",
@@ -53,6 +54,7 @@
       <div class="tt-acts">
         <button type="button" class="tt-f ${f ? "on" : ""}">${f ? T.following : T.follow}</button>
         <button type="button" class="tt-show">${T.pos}</button>
+        ${ADMIN ? `<button type="button" class="tt-w ${watch.includes(t.a) ? "on" : ""}">${watch.includes(t.a) ? (EN ? "🔔 Alerts on" : "🔔 هشدار روشن") : (EN ? "🔕 Telegram alert" : "🔕 هشدار تلگرام")}</button>` : ""}
         <a href="https://app.hyperliquid.xyz/explorer/address/${t.a}" target="_blank" rel="noopener">${T.explorer}</a>
       </div>
       <div class="tt-pos" hidden></div>
@@ -99,10 +101,16 @@
       f = f.includes(a) ? f.filter((x) => x !== a) : [a].concat(f);
       setF(f); render();
     } else if (e.target.closest(".tt-show")) openPos(c, false);
+    else if (e.target.closest(".tt-w")) {
+      const on = !watch.includes(c.dataset.a);
+      fetch("/api/traders/watch", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ a: c.dataset.a, on }) })
+        .then((r) => r.json()).then((j) => { if (j.ok) { watch = j.watch; render(); } });
+    }
   });
   tabs.addEventListener("click", (e) => { const b = e.target.closest("button"); if (b) { win = b.dataset.w; render(); } });
 
   async function load() {
+    if (ADMIN) { try { const w = await (await fetch("/api/traders/watch")).json(); if (w.ok) watch = w.watch; } catch (e) {} }
     try {
       const j = await (await fetch("/api/traders")).json();
       if (j.ok && j.data) {
