@@ -510,6 +510,7 @@ def health():
         "news": news_live.status(),
         "forecast": forecast_store.status() if forecast_store else None,
         "traders": traders_store.status() if traders_store else None,
+        "trader_alerts": _alerts_status(),
         "youtube": _yt_status(),
     })
 
@@ -560,6 +561,28 @@ def api_trader_positions(addr):
         return jsonify({"ok": False, "error": "bad address"}), 400
     except Exception:
         return jsonify({"ok": False, "error": "unavailable"}), 502
+
+
+def _alerts_status():
+    try:
+        import trader_alerts
+        return trader_alerts.status()
+    except Exception:
+        return None
+
+
+@app.route("/api/traders/watch", methods=["GET", "POST"])
+@admin_required(api=True)
+def api_traders_watch():
+    import trader_alerts
+    if request.method == "POST":
+        j = request.get_json(force=True, silent=True) or {}
+        try:
+            trader_alerts.set_watch(str(j.get("a", "")), bool(j.get("on", True)))
+        except ValueError:
+            return jsonify({"ok": False, "error": "bad address"}), 400
+    addrs, auto = trader_alerts.active_list()
+    return jsonify({"ok": True, "watch": trader_alerts.watchlist(), "active": addrs, "auto": auto})
 
 
 @app.route("/api/traders/ingest", methods=["POST"])

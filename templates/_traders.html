@@ -23,5 +23,5 @@
   {% endif %}
   <p class="tt-note">{% if EN %}Data: public Hyperliquid leaderboard (accounts over $100k with real volume). Past results do not predict future results. This is information, not financial advice.{% else %}داده: جدول عمومی Hyperliquid (حساب‌های بالای ۱۰۰ هزار دلار با حجم معاملهٔ واقعی). سود گذشته تضمین سود آینده نیست. این اطلاعات است، نه توصیهٔ مالی.{% endif %} <span id="tt-age"></span></p>
 </div>
-<script>window.TT_EN = {{ 'true' if EN else 'false' }};</script>
+<script>window.TT_EN = {{ 'true' if EN else 'false' }}; window.TT_ADMIN = {{ 'true' if is_admin else 'false' }};</script>
 <script src="{{ asset('js/traders.js') }}" defer></script>

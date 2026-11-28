@@ -349,6 +349,19 @@ def handle_update(upd: dict) -> None:
             import growth
             growth.on_private(m)
         return
+    if txt.startswith(("/watch", "/unwatch", "/watchlist")):
+        import trader_alerts
+        try:
+            if txt.startswith("/watchlist") or len(txt.split()) < 2:
+                out = trader_alerts.list_text()
+            else:
+                addr = txt.split()[1].strip()
+                trader_alerts.set_watch(addr, not txt.startswith("/unwatch"))
+                out = ("✅ اضافه شد؛ هر وقت پوزیشن باز یا بسته کند خبرت می‌کنم.\n\n" if not txt.startswith("/unwatch") else "🗑 حذف شد.\n\n") + trader_alerts.list_text()
+        except ValueError:
+            out = "آدرس درست نیست. مثال: /watch 0x1234…(۴۲ کاراکتر)"
+        call("sendMessage", chat_id=chat, text=out, parse_mode="HTML", disable_web_page_preview=True)
+        return
     if txt.startswith("/reels"):
         call("sendMessage", chat_id=chat, text="🎬 در حال ساخت ویدیوی فارسی و انگلیسی برای Reels و TikTok…")
         def _reels():
@@ -374,7 +387,7 @@ def handle_update(upd: dict) -> None:
             f"پست خودکار: {'هر ' + str(c['every']) + ' دقیقه' if c['every'] else 'خاموش'}"
             f" · {'انتشار مستقیم' if c['auto'] else 'با تأیید شما'} · خبر فوری بلافاصله\n"
             f"پیش‌نویس فرستاده‌شده: {s['drafts_sent']} · منتشرشده: {s['published']} · ردشده: {s['rejected']}\n"
-            "دستورها: /news خبر تازه · /kit بستهٔ شبکه‌های اجتماعی · /reels ویدیوی ۱۵ ثانیه‌ای · /status وضعیت"))
+            "دستورها: /news خبر تازه · /kit بستهٔ شبکه‌های اجتماعی · /reels ویدیوی ۱۵ ثانیه‌ای · /watchlist هشدار تریدرها · /status وضعیت"))
 
 
 def _safe_reply(chat, fn):
@@ -446,6 +459,11 @@ def start_loop():
                 growth.tick()
             except Exception as e:
                 _state["last_error"] = "growth: " + str(e)[:180]
+            try:
+                import trader_alerts
+                trader_alerts.tick()
+            except Exception as e:
+                _state["last_error"] = "trader alerts: " + str(e)[:170]
             time.sleep(60)
     threading.Thread(target=run, daemon=True).start()
 
