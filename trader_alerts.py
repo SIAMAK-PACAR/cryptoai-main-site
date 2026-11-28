@@ -122,6 +122,15 @@ def _msg(kind, addr, p, old=None):
 def check_once():
     import traders_store
     addrs, auto = active_list()
+    p_ = _pro()
+    if addrs and not p_.S.get("alerts_hello") and p_.S.get("restored"):
+        # one-time hello, so the admin knows alerts are on without typing anything
+        p_.S["alerts_hello"] = time.strftime("%Y-%m-%d")
+        try:
+            p_.backup()
+        except Exception:
+            pass
+        _send("🔔 <b>هشدار تریدرها روشن شد.</b>\nلازم نیست کاری بکنی: هر وقت این تریدرها پوزیشن باز، بزرگ، کوچک یا بسته کنند، همین‌جا خبرت می‌کنم.\n\n" + list_text())
     for addr in addrs:
         try:
             st = traders_store.positions(addr)
