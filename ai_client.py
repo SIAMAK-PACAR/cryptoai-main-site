@@ -56,7 +56,7 @@ def ask(prompt: str, json_mode: bool = False, max_tokens: int = 1500, timeout: i
     if p == "Groq":
         # Each Groq model has its own free daily token quota (~200K/day). When one is used up,
         # the next one answers, so the news brief, Instagram/TikTok kit and YouTube Short keep working.
-        extra = [m.strip() for m in os.environ.get("GROQ_EXTRA_MODELS", "qwen/qwen3.8-27b,groq/compound").split(",") if m.strip()]
+        extra = [m.strip() for m in os.environ.get("GROQ_EXTRA_MODELS", "qwen/qwen3.8-27b,qwen/qwen3-32b,meta-llama/llama-4-scout-17b-16e-instruct,moonshotai/kimi-k2-instruct").split(",") if m.strip()]
         models = [os.environ.get("GROQ_MODEL", "openai/gpt-oss-120b"),
                   os.environ.get("GROQ_FALLBACK_MODEL", "openai/gpt-oss-20b")] + extra
         last = None
