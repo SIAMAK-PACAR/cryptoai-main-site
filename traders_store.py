@@ -100,9 +100,27 @@ def ingest(auth_header: str, payload: dict) -> None:
                 json.dump({"data": data, "received": _state["received"]}, f)
         except Exception:
             pass
+    try:   # survive Render restarts/sleep: keep a copy in the bot's pinned backup
+        import pro
+        pro.S["traders"] = {"data": data, "received": _state["received"]}
+        pro.backup()
+    except Exception:
+        pass
+
+
+def _from_backup():
+    try:
+        import pro
+        b = pro.S.get("traders") or {}
+        if b.get("data"):
+            _state["data"], _state["received"] = b["data"], float(b.get("received", 0))
+    except Exception:
+        pass
 
 
 def latest() -> dict | None:
+    if not _state["data"]:
+        _from_backup()
     if not _state["data"]:
         return None
     return dict(_state["data"], age_min=int((time.time() - _state["received"]) / 60))

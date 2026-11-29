@@ -4,10 +4,10 @@
 name: top-traders
 on:
   schedule:
-    - cron: "17 * * * *"
+    - cron: "17,47 * * * *"
   workflow_dispatch:
   push:
-    branches: ["feature/top-traders"]
+    branches: ["main", "feature/top-traders"]
     paths: ["traders_job/**", ".github/workflows/top-traders.yml"]
 permissions:
   contents: write
