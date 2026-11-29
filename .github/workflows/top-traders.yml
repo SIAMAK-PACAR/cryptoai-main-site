@@ -29,7 +29,20 @@ jobs:
         if: github.ref == 'refs/heads/main'
         env:
           SITE_URL: https://cryptoai-main-site.onrender.com
-        run: python traders_job/leaderboard.py
+        shell: bash
+        run: |
+          set -o pipefail
+          python traders_job/leaderboard.py 2>&1 | tee /tmp/traders-run.log
+      - name: Save the run log (branch bot-status, never main)
+        if: always() && github.ref == 'refs/heads/main'
+        shell: bash
+        run: |
+          cp /tmp/traders-run.log /tmp/keep.log 2>/dev/null || echo "no log (step did not start)" > /tmp/keep.log
+          git config user.name "cryptoai-bot"; git config user.email "bot@users.noreply.github.com"
+          git fetch -q origin bot-status && git checkout -q -B bot-status origin/bot-status || git checkout -q --orphan bot-status
+          git rm -rq --cached . 2>/dev/null || true
+          mkdir -p status && { date -u; echo "event=${{ github.event_name }}"; cat /tmp/keep.log; } > status/top-traders.log
+          git add status/top-traders.log && git commit -qm "top-traders run log [skip ci]" && git push -q -f origin bot-status
       - name: Dry run (feature branch) and save a preview
         if: github.ref != 'refs/heads/main'
         shell: bash
