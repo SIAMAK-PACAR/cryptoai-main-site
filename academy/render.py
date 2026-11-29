@@ -646,13 +646,13 @@ def build_audio(ep, work: Path, silent: bool):
     filt.append(f"[0:a]{mix}amix=inputs={len(parts) + 1}:normalize=0,atrim=0:{total:.3f}[out]")
     audio = work / "voice.m4a"
     subprocess.run([FFMPEG, "-v", "error", "-y", "-f", "lavfi", "-t", f"{total:.3f}", "-i", "anullsrc=r=24000:cl=mono", *inputs,
-                    "-filter_complex", ";".join(filt), "-map", "[out]", "-c:a", "aac", "-b:a", "48k", "-ac", "1", str(audio)], check=True)
+                    "-filter_complex", ";".join(filt), "-map", "[out]", "-c:a", "aac", "-b:a", "32k", "-ac", "1", str(audio)], check=True)
     return timeline, total, audio
 
 
 def encode(ep, timeline, total, audio, out_mp4: Path, max_bytes=4_600_000):
     nfr = int(total * FPS)
-    for vb in (230, 170, 120):
+    for vb in (230, 170, 120, 95, 75):
         p = subprocess.Popen([FFMPEG, "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-",
                               "-i", str(audio), "-map", "0:v", "-map", "1:a", "-c:v", "libx264", "-preset", "veryfast", "-tune", "animation",
                               "-b:v", f"{vb}k", "-maxrate", f"{int(vb * 1.4)}k", "-bufsize", f"{vb * 3}k", "-pix_fmt", "yuv420p",
