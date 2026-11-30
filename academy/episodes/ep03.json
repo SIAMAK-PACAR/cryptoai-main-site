@@ -1,0 +1,111 @@
+{
+  "id": "ep03",
+  "number": 3,
+  "level": "BEGINNER",
+  "title": "Reading candles",
+  "subtitle": "Candlesticks and timeframes, explained with real numbers",
+  "yt_title": "How to Read Candlestick Charts & Timeframes | Lesson 3 | آموزش خواندن کندل‌ها",
+  "yt_short_title": "What a candle's wick really tells you | فتیله کندل چه می‌گوید؟ #shorts",
+  "summary_en": "Lesson 3 of the CryptoAI Academy course, from zero to pro trading: how to read a candlestick (open, close, high, low, body and wicks), a worked example with real numbers, what big bodies, small bodies and long wicks tell you, how timeframes change the story, which timeframe fits which trader, and the most common beginner mistakes.",
+  "summary_fa": "درس سوم دورهٔ آکادمی CryptoAI: خواندن کندل (باز شدن، بسته شدن، سقف، کف، بدنه و فتیله‌ها)، یک مثال با عدد واقعی، معنی بدنهٔ بزرگ و کوچک و فتیلهٔ بلند، اینکه تایم‌فریم چطور داستان را عوض می‌کند، کدام تایم‌فریم برای چه کسی است، و اشتباه‌های رایج تازه‌کارها.",
+  "thumb": {"lines": ["READ ANY", "CANDLE"], "fa": "آموزش خواندن کندل‌ها", "icon": "chain", "color": "up"},
+  "short_scenes": [3],
+  "short_hook": "What a long wick means",
+  "short_hook_fa": "فتیلهٔ بلند یعنی چه؟",
+  "scenes": [
+    {"type": "title", "chapter": "Intro", "lines": [
+      {"en": "Welcome back to CryptoAI Academy.", "fa": "دوباره به آکادمی CryptoAI خوش آمدی."},
+      {"en": "Lesson three. Every chart you will ever trade is made of candles. Today you learn to read them like a pro.", "fa": "درس سوم: هر نموداری که معامله می‌کنی از کندل ساخته شده. امروز یاد می‌گیری مثل حرفه‌ای‌ها بخوانی‌شان."}
+    ]},
+    {"type": "candle", "chapter": "Anatomy", "heading": "The anatomy of a candle",
+     "candles": [{"x": 620, "o": 40, "h": 100, "l": 10, "c": 80, "line": 0, "tag": "GREEN"},
+                 {"x": 1300, "o": 80, "h": 95, "l": 15, "c": 35, "line": 3, "tag": "RED"}],
+     "labels": [{"line": 1, "at": "o", "text": "Open", "color": "blue"},
+                {"line": 1, "at": "c", "text": "Close", "color": "blue"},
+                {"line": 2, "at": "h", "text": "High (top of the wick)", "color": "acc"},
+                {"line": 2, "at": "l", "text": "Low (bottom of the wick)", "color": "acc"},
+                {"line": 3, "candle": 1, "at": "o", "text": "Open", "color": "dn", "side": 1},
+                {"line": 3, "candle": 1, "at": "c", "text": "Close", "color": "dn", "side": 1}],
+     "lines": [
+      {"en": "A candle shows what price did during one period of time. One hour, one day, or even one minute.", "fa": "هر کندل نشان می‌دهد قیمت در یک بازهٔ زمانی چه کرد؛ یک ساعت، یک روز یا حتی یک دقیقه."},
+      {"en": "The thick part is the body. It runs from the opening price to the closing price.", "fa": "قسمت پهن، بدنه است؛ از قیمت باز شدن تا قیمت بسته شدن."},
+      {"en": "The thin lines are the wicks. The top of the upper wick is the highest price. The bottom of the lower wick is the lowest price.", "fa": "خط‌های نازک، فتیله‌ها هستند؛ بالای فتیلهٔ بالا بیشترین قیمت و پایین فتیلهٔ پایین کمترین قیمت است."},
+      {"en": "If price closed higher than it opened, the candle is green. If it closed lower, it is red, and the open is now at the top.", "fa": "اگر قیمت بالاتر از شروعش بسته شود، کندل سبز است. اگر پایین‌تر بسته شود قرمز است و قیمت باز شدن بالای بدنه قرار می‌گیرد."}
+    ]},
+    {"type": "candle", "chapter": "Real numbers", "heading": "Worked example: one daily Bitcoin candle",
+     "candles": [{"x": 760, "o": 60000, "h": 61800, "l": 59500, "c": 61200, "line": 0}],
+     "labels": [{"line": 1, "at": "o", "text": "Open  $60,000", "color": "blue"},
+                {"line": 1, "at": "c", "text": "Close  $61,200", "color": "blue"},
+                {"line": 2, "at": "h", "text": "High  $61,800", "color": "acc"},
+                {"line": 2, "at": "l", "text": "Low  $59,500", "color": "acc"}],
+     "note": {"line": 3, "text": "Body +2%  ·  full range 3.8%", "color": "acc"},
+     "lines": [
+      {"en": "Let's read a real example. One daily Bitcoin candle.", "fa": "بیا یک مثال واقعی بخوانیم: یک کندل روزانهٔ بیت‌کوین."},
+      {"en": "It opened at sixty thousand dollars, and closed at sixty one thousand two hundred. So it is green, up two percent.", "fa": "با ۶۰ هزار دلار باز شد و با ۶۱ هزار و ۲۰۰ بسته شد؛ پس سبز است و ۲ درصد بالا رفته."},
+      {"en": "During the day it reached sixty one thousand eight hundred, and dipped to fifty nine thousand five hundred.", "fa": "در طول روز تا ۶۱ هزار و ۸۰۰ بالا رفت و تا ۵۹ هزار و ۵۰۰ پایین آمد."},
+      {"en": "So the full range was almost four percent, but buyers kept two percent at the close. That is the real story of the day.", "fa": "پس کل نوسان نزدیک ۴ درصد بود، ولی خریدارها در پایان ۲ درصدش را نگه داشتند. داستان واقعی آن روز همین است."}
+    ]},
+    {"type": "chart", "chapter": "Wicks", "heading": "What a long wick tells you", "lens_line": 1, "lens_pick": "lower_wick",
+     "lens_title": "Long lower wick", "lens_text": ["Sellers pushed price down", "during the candle...", "...but buyers pushed it", "back up before the close."],
+     "pills": [{"line": 2, "until": 3, "items": [["Long lower wick = buyers defended", "up"]]},
+               {"line": 3, "items": [["Long upper wick = sellers rejected", "dn"]]}],
+     "lines": [
+      {"en": "Wicks are where the battle happened.", "fa": "فتیله‌ها جایی هستند که نبرد اتفاق افتاده."},
+      {"en": "A long lower wick means sellers pushed price down, but buyers pushed it back up before the candle closed.", "fa": "فتیلهٔ پایینی بلند یعنی فروشنده‌ها قیمت را پایین بردند، ولی خریدارها قبل از بسته شدن کندل آن را برگرداندند."},
+      {"en": "Near a support level, that often shows buyers defending the price.", "fa": "نزدیک یک سطح حمایت، این معمولاً نشان می‌دهد خریدارها از قیمت دفاع می‌کنند."},
+      {"en": "A long upper wick is the opposite. Buyers tried higher prices, and sellers rejected them.", "fa": "فتیلهٔ بالایی بلند برعکس است؛ خریدارها قیمت بالاتر را امتحان کردند و فروشنده‌ها پسش زدند."}
+    ]},
+    {"type": "points", "chapter": "Bodies", "heading": "Body size = strength",
+     "items": [["Big body", "One side was clearly in control", "up"], ["Small body (doji)", "Indecision: buyers and sellers are equal", "acc"], ["Long wicks, small body", "A fight, often near a turning point", "purp"]],
+     "lines": [
+      {"en": "The size of the body tells you how strong the move was.", "fa": "اندازهٔ بدنه می‌گوید حرکت چقدر قوی بود."},
+      {"en": "A big body means one side was clearly in control, from open to close.", "fa": "بدنهٔ بزرگ یعنی یک طرف از اول تا آخر کاملاً کنترل را در دست داشت."},
+      {"en": "A tiny body, called a doji, means indecision. Buyers and sellers ended up equal.", "fa": "بدنهٔ خیلی کوچک، که به آن دوجی می‌گویند، یعنی تردید؛ خریدار و فروشنده مساوی تمام کردند."},
+      {"en": "Long wicks with a small body show a real fight, and often appear near turning points. But one candle alone is never a signal.", "fa": "فتیله‌های بلند با بدنهٔ کوچک یعنی جنگ واقعی، و اغلب نزدیک نقطه‌های برگشت دیده می‌شوند. ولی یک کندل به‌تنهایی هیچ‌وقت سیگنال نیست."}
+    ]},
+    {"type": "frames", "chapter": "Timeframes", "heading": "Same market, different timeframes",
+     "panels": [{"title": "15 min", "sub": "each candle = 15 minutes", "k": 1, "last": 24, "line": 1, "color": "purp"},
+                {"title": "4 hours", "sub": "each candle = 4 hours", "k": 2, "last": 30, "line": 2, "color": "blue"},
+                {"title": "1 day", "sub": "each candle = 1 day", "k": 4, "last": 15, "line": 3, "color": "up"}],
+     "lines": [
+      {"en": "Every candle has a timeframe. The same market looks completely different on each one.", "fa": "هر کندل یک تایم‌فریم دارد. یک بازار در هر تایم‌فریم کاملاً متفاوت دیده می‌شود."},
+      {"en": "On fifteen minutes, you see every small move and a lot of noise.", "fa": "در ۱۵ دقیقه، هر حرکت کوچک و کلی نویز را می‌بینی."},
+      {"en": "On four hours, the noise fades and the swings become clear.", "fa": "در ۴ ساعته، نویز کم می‌شود و نوسان‌ها واضح می‌شوند."},
+      {"en": "On the daily chart, you see the big trend. Always check the higher timeframe before you trade a lower one.", "fa": "در نمودار روزانه، روند بزرگ را می‌بینی. همیشه قبل از معامله در تایم‌فریم پایین، تایم‌فریم بالاتر را چک کن."}
+    ]},
+    {"type": "points", "chapter": "Which one?", "heading": "Which timeframe is for you?",
+     "items": [["Scalper: 1 to 15 minutes", "Many fast trades, needs full attention", "dn"], ["Day trader: 15 min to 1 hour", "Opens and closes the same day", "acc"], ["Swing trader: 4 hours to 1 day", "Holds for days; best for people with a job", "up"], ["Investor: daily and weekly", "Holds for months, ignores the noise", "blue"]],
+     "lines": [
+      {"en": "So which timeframe should you use? It depends on how much time you have.", "fa": "پس از کدام تایم‌فریم استفاده کنی؟ بستگی دارد چقدر وقت داری."},
+      {"en": "Scalpers use one to fifteen minutes. Many fast trades, and you must watch the screen all the time.", "fa": "اسکالپرها از ۱ تا ۱۵ دقیقه استفاده می‌کنند؛ معامله‌های زیاد و سریع، و باید مدام پای صفحه باشی."},
+      {"en": "Day traders use fifteen minutes to one hour, and close everything the same day.", "fa": "دی‌تریدرها از ۱۵ دقیقه تا ۱ ساعت استفاده می‌کنند و همه‌چیز را همان روز می‌بندند."},
+      {"en": "Swing traders use four hours to one day. This fits people with a full time job best.", "fa": "سوئینگ‌تریدرها از ۴ ساعت تا ۱ روز استفاده می‌کنند؛ برای کسی که کار تمام‌وقت دارد بهترین است."},
+      {"en": "And investors look at daily and weekly charts, and hold for months.", "fa": "و سرمایه‌گذارها نمودار روزانه و هفتگی را نگاه می‌کنند و ماه‌ها نگه می‌دارند."}
+    ]},
+    {"type": "compare", "chapter": "Mistakes", "heading": "Beginner mistakes vs what pros do",
+     "columns": [
+       {"title": "Beginner", "color": "dn", "bullets": ["!Trades a candle before it closes", "!Only looks at the 1-minute chart", "!Trusts one candle as a signal"]},
+       {"title": "Pro", "color": "up", "bullets": ["Waits for the candle to close", "Checks the higher timeframe first", "Wants confirmation: level, volume, trend"]}
+     ],
+     "column_lines": [1, 2], "verdict_line": 3, "verdict": "A candle is only final when it closes",
+     "lines": [
+      {"en": "Here are the mistakes that cost beginners the most.", "fa": "این‌ها اشتباه‌هایی هستند که بیشترین ضرر را به تازه‌کارها می‌زنند."},
+      {"en": "Beginners trade a candle before it closes, live only on the one minute chart, and treat a single candle as a signal.", "fa": "تازه‌کار قبل از بسته شدن کندل معامله می‌کند، فقط نمودار ۱ دقیقه را نگاه می‌کند و یک کندل را سیگنال حساب می‌کند."},
+      {"en": "Pros wait for the close, check the higher timeframe first, and want confirmation from a key level, volume, and the trend.", "fa": "حرفه‌ای منتظر بسته شدن می‌ماند، اول تایم‌فریم بالاتر را چک می‌کند و تأیید می‌خواهد: سطح مهم، حجم و روند."},
+      {"en": "Remember: a candle can change completely until the very last second. It is only final when it closes.", "fa": "یادت باشد: کندل تا آخرین ثانیه می‌تواند کاملاً عوض شود؛ فقط وقتی بسته شد قطعی است."}
+    ]},
+    {"type": "points", "chapter": "Recap", "heading": "Recap",
+     "items": [["Body = open to close", "Green closed higher, red closed lower", "blue"], ["Wicks = high and low", "Long wick = a rejected price", "acc"], ["Timeframe changes the story", "Check the higher one first, trade after the close", "up"]],
+     "lines": [
+      {"en": "Quick recap.", "fa": "جمع‌بندی سریع:"},
+      {"en": "The body runs from open to close. Green closed higher, red closed lower.", "fa": "بدنه از باز شدن تا بسته شدن است؛ سبز بالاتر بسته شد، قرمز پایین‌تر."},
+      {"en": "The wicks show the high and the low. A long wick is a price that got rejected.", "fa": "فتیله‌ها سقف و کف را نشان می‌دهند؛ فتیلهٔ بلند یعنی قیمتی که پس زده شد."},
+      {"en": "And the timeframe changes the story. Check the higher one first, and trade only after the close.", "fa": "و تایم‌فریم داستان را عوض می‌کند؛ اول بالاتر را ببین و فقط بعد از بسته شدن کندل معامله کن."}
+    ]},
+    {"type": "outro", "chapter": "Next lesson", "next": "Lesson 4: Order types (market, limit & stop)",
+     "lines": [
+      {"en": "Next lesson: market, limit and stop orders, and when to use each one.", "fa": "درس بعد: سفارش مارکت، لیمیت و استاپ، و اینکه هر کدام کِی به کار می‌آید."},
+      {"en": "Subscribe so you don't miss it. This is education, not financial advice.", "fa": "سابسکرایب کن تا جا نمانی. این آموزش است، نه توصیهٔ مالی."}
+    ]}
+  ]
+}

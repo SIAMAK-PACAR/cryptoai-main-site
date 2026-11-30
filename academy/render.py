@@ -459,7 +459,11 @@ def sc_chart(im, c, t):
     if li is not None and li < len(c.starts):
         end = c.starts[li + 1] if li + 1 < len(c.starts) else total
         a = min(appear(t, c.L(li) + 0.2, 0.5), 1 - appear(t, end - 0.4, 0.4))
-        tgt = max(range(min(len(live), 30)), key=lambda i: abs(CS[i][3] - CS[i][0]), default=None)
+        pick = c.sc.get("lens_pick", "body")
+        score = {"body": lambda i: abs(CS[i][3] - CS[i][0]),
+                 "lower_wick": lambda i: min(CS[i][0], CS[i][3]) - CS[i][2],
+                 "upper_wick": lambda i: CS[i][1] - max(CS[i][0], CS[i][3])}[pick]
+        tgt = max(range(min(len(live), 30)), key=score, default=None)
         if a > 0.01 and tgt is not None:
             px, py = X(tgt), (Y(CS[tgt][1]) + Y(CS[tgt][2])) / 2
             sw, sh = s(90), s(150); Z = 2.2
@@ -489,21 +493,108 @@ def sc_chart(im, c, t):
                     for q, ln in enumerate(lines):
                         dd.text((x + s(20), y + s(56) + q * s(36)), ln, font=F("Inter-Regular.otf", 22), fill=TXT)
                 fade(im, co, appear(t, c.L(li) + 0.7))
-    if len(c.starts) > 2:
-        end = c.starts[3] if len(c.starts) > 3 else total
-        a = min(appear(t, c.L(2)), 1 - appear(t, end - 0.3, 0.3))
-        def gr(ov):
-            dd = ImageDraw.Draw(ov)
-            pill(dd, (s(160), s(260)), "▲ GREEN = closed higher", F("Inter-Bold.otf", 26), BG, UP, (16, 8))
-            pill(dd, (s(560), s(260)), "▼ RED = closed lower", F("Inter-Bold.otf", 26), (255, 255, 255), DN, (16, 8))
+    pills = c.sc.get("pills")
+    if pills is None:   # lesson 1 default
+        pills = [{"line": 2, "until": 3, "items": [["▲ GREEN = closed higher", "up"], ["▼ RED = closed lower", "dn"]]},
+                 {"line": 3, "items": [["▲ OPPORTUNITY", "up"], ["▼ DANGER", "dn"]]}]
+    for pg in pills:
+        ln = pg["line"]
+        if ln >= len(c.starts):
+            continue
+        until = pg.get("until")
+        end = c.starts[until] if until is not None and until < len(c.starts) else total
+        a = min(appear(t, c.L(ln)), 1 - appear(t, end - 0.3, 0.3))
+        def gr(ov, pg=pg):
+            dd = ImageDraw.Draw(ov); x = s(160)
+            for txt, ck in pg["items"]:
+                col = COL.get(ck, BLUE)
+                x = pill(dd, (x, s(260)), txt, F("Inter-Bold.otf", 26), BG if ck in ("up", "acc") else (255, 255, 255), col, (16, 8)) + s(24)
         fade(im, gr, a)
-    if len(c.starts) > 3:
-        a = appear(t, c.L(3))
-        def oc(ov):
+
+
+def sc_candle(im, c, t):
+    """One or two big candles with labelled parts (open, close, high, low, body, wicks), revealed line by line."""
+    heading(im, c, t)
+    cands = c.sc["candles"]
+    vals = [v for cd in cands for v in (cd["h"], cd["l"])]
+    lo, hi = min(vals), max(vals); pad = (hi - lo) * 0.08
+    top, bot = 250, 820
+    Y = lambda v: s(bot - (v - lo + pad) / (hi - lo + 2 * pad) * (bot - top))
+    for k, cd in enumerate(cands):
+        a = appear(t, c.L(cd.get("line", 0)))
+        if a <= 0:
+            continue
+        up = cd["c"] >= cd["o"]; col = UP if up else DN; x = s(cd["x"])
+        def dr(ov, cd=cd, col=col, x=x):
             dd = ImageDraw.Draw(ov)
-            pill(dd, (s(160), s(260)), "▲ OPPORTUNITY", F("Inter-Bold.otf", 30), BG, UP, (18, 9))
-            pill(dd, (s(540), s(260)), "▼ DANGER", F("Inter-Bold.otf", 30), (255, 255, 255), DN, (18, 9))
-        fade(im, oc, a)
+            dd.line((x, Y(cd["h"]), x, Y(cd["l"])), fill=col, width=s(8))
+            t0, b0 = sorted((Y(cd["o"]), Y(cd["c"])))
+            dd.rounded_rectangle((x - s(70), t0, x + s(70), max(b0, t0 + s(6))), radius=s(8), fill=col)
+            if cd.get("tag"):
+                f = F("Inter-Bold.otf", 26); w_ = dd.textlength(cd["tag"], font=f)
+                dd.text((x - w_ / 2, Y(cd["l"]) + s(18)), cd["tag"], font=f, fill=col)
+        fade(im, dr, a)
+    cur = c.active(t)
+    for lb in c.sc.get("labels", []):
+        a = appear(t, c.L(lb["line"]))
+        if a <= 0:
+            continue
+        cd = cands[lb.get("candle", 0)]; x = s(cd["x"]); act = cur == lb["line"]
+        v = {"o": cd["o"], "c": cd["c"], "h": cd["h"], "l": cd["l"], "body": (cd["o"] + cd["c"]) / 2}[lb["at"]]
+        y = Y(v); col = COL.get(lb.get("color", "acc"), ACC)
+        side = lb.get("side", 1)
+        def lab(ov, lb=lb, x=x, y=y, col=col, act=act, side=side):
+            dd = ImageDraw.Draw(ov); f = F("Inter-Bold.otf", 26 if act else 23)
+            x1 = x + side * s(110); x2 = x + side * s(190)
+            dd.line((x1, y, x2, y), fill=col, width=s(3)); dd.ellipse((x1 - s(6), y - s(6), x1 + s(6), y + s(6)), fill=col)
+            w_ = dd.textlength(lb["text"], font=f) + s(28)
+            bx = x2 if side > 0 else x2 - w_
+            dd.rounded_rectangle((bx, y - s(22), bx + w_, y + s(22)), radius=s(10), fill=(12, 16, 26, 240), outline=col + (255 if act else 140,), width=s(2))
+            dd.text((bx + s(14), y - s(15)), lb["text"], font=f, fill=TXT if act else (200, 205, 215))
+        fade(im, lab, a)
+    note = c.sc.get("note")
+    if note:
+        nl = note.get("line", len(c.starts) - 1)
+        if nl < len(c.starts):
+            def nt(ov):
+                dd = ImageDraw.Draw(ov); f = F("Inter-SemiBold.otf", 28); w_ = dd.textlength(note["text"], font=f)
+                pill(dd, (s(960) - w_ / 2 - s(18), s(860)), note["text"], f, BG, COL.get(note.get("color", "acc"), ACC), (18, 9))
+            fade(im, nt, appear(t, c.L(nl)))
+
+
+def _agg(cs, k):
+    out = []
+    for i in range(0, len(cs) - k + 1, k):
+        g = cs[i:i + k]
+        out.append((g[0][0], max(x[1] for x in g), min(x[2] for x in g), g[-1][3]))
+    return out
+
+
+def sc_frames(im, c, t):
+    """The same market on several timeframes, side by side; each panel appears on its line."""
+    heading(im, c, t)
+    panels = c.sc["panels"]; n = len(panels); w = (1700 - (n - 1) * 30) / n
+    cur = c.active(t)
+    for k, pn in enumerate(panels):
+        a = appear(t, c.L(pn["line"]))
+        if a <= 0:
+            continue
+        cs = _agg(CS, pn.get("k", 1))[-pn.get("last", 40):]
+        act = cur == pn["line"]; col = COL.get(pn.get("color", "blue"), BLUE)
+        x0 = 110 + k * (w + 30)
+        def pnl(ov, pn=pn, cs=cs, act=act, col=col, x0=x0):
+            dd = ImageDraw.Draw(ov)
+            dd.rounded_rectangle((s(x0), s(240), s(x0 + w), s(800)), radius=s(16), fill=PANEL, outline=col + ((255,) if act else (70,)), width=s(3 if act else 2))
+            dd.text((s(x0 + 24), s(258)), pn["title"], font=F("InterDisplay-Bold.otf", 36), fill=col if act else TXT)
+            dd.text((s(x0 + 24), s(306)), pn.get("sub", ""), font=F("Inter-Regular.otf", 21), fill=MUTE)
+            lo_ = min(x[2] for x in cs); hi_ = max(x[1] for x in cs)
+            yy = lambda v: s(770 - (v - lo_) / max(1e-9, hi_ - lo_) * 400)
+            st = (w - 48) / len(cs)
+            for i, (o, h, l, cc) in enumerate(cs):
+                xx = s(x0 + 24 + st * i + st / 2); cl = UP if cc >= o else DN
+                dd.line((xx, yy(h), xx, yy(l)), fill=cl, width=max(1, s(2)))
+                tp, bt = sorted((yy(o), yy(cc))); dd.rectangle((xx - s(st * 0.3), tp, xx + s(st * 0.3), max(bt, tp + 1)), fill=cl)
+        fade(im, pnl, a)
 
 
 def sc_outro(im, c, t):
@@ -526,7 +617,7 @@ def sc_outro(im, c, t):
 
 
 RENDER = {"title": sc_title, "flow": sc_flow, "network": sc_network, "chain": sc_chain, "number": sc_number,
-          "points": sc_points, "compare": sc_compare, "warning": sc_warning, "chart": sc_chart, "outro": sc_outro}
+          "points": sc_points, "compare": sc_compare, "candle": sc_candle, "frames": sc_frames, "warning": sc_warning, "chart": sc_chart, "outro": sc_outro}
 
 
 # ------------------------------------------------------------------ chrome: brand, Persian subtitle, chapter bar
