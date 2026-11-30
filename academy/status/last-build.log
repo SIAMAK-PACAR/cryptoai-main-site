@@ -1,27 +1,28 @@
 voice: en-US-AndrewMultilingualNeural
-rendering ep02: 129.4s
+rendering ep03: 230.6s
+  ep03-long.mp4: 5163995 bytes > limit, re-encoding smaller
 {
- "id": "ep02",
- "duration": 129.4,
- "chapters": "0:00 Intro\n0:08 Exchanges\n0:28 Keys\n0:55 First buy\n1:21 Fees\n1:38 Scams\n1:56 Next lesson",
- "long_bytes": 3232770,
- "short_bytes": 470272
+ "id": "ep03",
+ "duration": 230.6,
+ "chapters": "0:00 Intro\n0:11 Anatomy\n0:40 Real numbers\n1:09 Wicks\n1:30 Bodies\n1:55 Timeframes\n2:18 Which one?\n2:46 Mistakes\n3:15 Recap\n3:36 Next lesson",
+ "long_bytes": 4323966,
+ "short_bytes": 423182
 }
-  uguu: rc=0 out='https://h.uguu.se/pbnDiRFjxEZx.mp4' err=''
-  verify https://h.uguu.se/pbnDiRFjxEZx.mp4: 200 video/mp4 ok=True
-  uguu: rc=0 out='https://d.uguu.se/xwLJURiLKbca.mp4' err=''
-  verify https://d.uguu.se/xwLJURiLKbca.mp4: 200 video/mp4 ok=True
-  uguu: rc=0 out='https://n.uguu.se/jGehrUBTGPLZ.jpg' err=''
-  verify https://n.uguu.se/jGehrUBTGPLZ.jpg: 200 image/jpeg ok=True
+  uguu: rc=0 out='https://h.uguu.se/lluFWctqpfuf.mp4' err=''
+  verify https://h.uguu.se/lluFWctqpfuf.mp4: 200 video/mp4 ok=True
+  uguu: rc=0 out='https://d.uguu.se/MVUdMHSPBVpL.mp4' err=''
+  verify https://d.uguu.se/MVUdMHSPBVpL.mp4: 200 video/mp4 ok=True
+  uguu: rc=0 out='https://h.uguu.se/McapoGBqGvqQ.jpg' err=''
+  verify https://h.uguu.se/McapoGBqGvqQ.jpg: 200 image/jpeg ok=True
 {
- "id": "ep02",
- "duration": 129.4,
- "chapters": "0:00 Intro\n0:08 Exchanges\n0:28 Keys\n0:55 First buy\n1:21 Fees\n1:38 Scams\n1:56 Next lesson",
- "long_bytes": 3232770,
- "short_bytes": 470272,
- "long_url": "https://h.uguu.se/pbnDiRFjxEZx.mp4",
- "short_url": "https://d.uguu.se/xwLJURiLKbca.mp4",
- "thumb_url": "https://n.uguu.se/jGehrUBTGPLZ.jpg",
- "built_at": "2026-11-28T09:03:29+00:00",
+ "id": "ep03",
+ "duration": 230.6,
+ "chapters": "0:00 Intro\n0:11 Anatomy\n0:40 Real numbers\n1:09 Wicks\n1:30 Bodies\n1:55 Timeframes\n2:18 Which one?\n2:46 Mistakes\n3:15 Recap\n3:36 Next lesson",
+ "long_bytes": 4323966,
+ "short_bytes": 423182,
+ "long_url": "https://h.uguu.se/lluFWctqpfuf.mp4",
+ "short_url": "https://d.uguu.se/MVUdMHSPBVpL.mp4",
+ "thumb_url": "https://h.uguu.se/McapoGBqGvqQ.jpg",
+ "built_at": "2026-11-30T09:20:10+00:00",
  "published": false
 }
