@@ -562,6 +562,61 @@ def sc_candle(im, c, t):
             fade(im, nt, appear(t, c.L(nl)))
 
 
+def sc_ladder(im, c, t):
+    """A vertical price ladder: live price line that can move, plus order levels (limit/stop/target) revealed per line."""
+    heading(im, c, t)
+    lo, hi = c.sc["range"]; top, bot = 250, 860
+    Y = lambda v: s(bot - (v - lo) / (hi - lo) * (bot - top))
+    d = ImageDraw.Draw(im)
+    d.rounded_rectangle((s(110), s(top - 30), s(1810), s(bot + 30)), radius=s(16), fill=PANEL)
+    nst = next((n for n in (6, 8, 5, 4, 10, 6) if ((hi - lo) / n) % 250 == 0), 6)
+    step = (hi - lo) / nst
+    for k in range(nst + 1):
+        v = lo + step * k; y = Y(v)
+        d.line((s(330), y, s(1790), y), fill=GRID, width=1)
+        d.text((s(140), y - s(14)), f"{v:,.0f}", font=F("Inter-Medium.otf", 22), fill=MUTE)
+    # price path: start, then each move eases to its target after its line starts
+    price = c.sc["price"]
+    for mv in c.sc.get("moves", []):
+        if mv["line"] < len(c.starts) and t >= c.L(mv["line"]) + mv.get("delay", 0.6):
+            k = ease((t - c.L(mv["line"]) - mv.get("delay", 0.6)) / mv.get("dur", 1.6))
+            price = price + (mv["to"] - price) * k
+    cur = c.active(t)
+    for lv in c.sc.get("levels", []):
+        if lv["line"] >= len(c.starts):
+            continue
+        a = appear(t, c.L(lv["line"]))
+        if a <= 0:
+            continue
+        col = COL.get(lv.get("color", "blue"), BLUE); y = Y(lv["price"]); act = cur == lv["line"]
+        fl = lv.get("fill_line")
+        hit = fl is not None and fl < len(c.starts) and t >= c.L(fl) + lv.get("fill_delay", 2.0)
+        def lvd(ov, lv=lv, col=col, y=y, act=act, hit=hit):
+            dd = ImageDraw.Draw(ov)
+            x = s(330)
+            while x < s(1500):
+                dd.line((x, y, min(x + s(18), s(1500)), y), fill=col, width=s(4 if act else 3)); x += s(30)
+            txt = lv["label"] + (f"  {lv['price']:,.0f}" if lv.get("show_price", True) else "") + ("  ✓ FILLED" if hit else "")
+            pill(dd, (s(1510), y - s(20)), txt, F("Inter-Bold.otf", 24 if act else 22), BG if lv.get("color") in ("up", "acc") else (255, 255, 255), col, (14, 7))
+            if lv.get("note") and act:
+                dd.text((s(560), y + s(10)), lv["note"], font=F("Inter-SemiBold.otf", 24), fill=col)
+        fade(im, lvd, a)
+    # live price line
+    y = Y(price); pulse = 0.5 + 0.5 * math.sin(t * 5)
+    d = ImageDraw.Draw(im)
+    d.line((s(330), y, s(1500), y), fill=TXT, width=s(3))
+    glow(im, s(1500), y, s(10 + 4 * pulse), TXT, 0.8, 3)
+    pill(ImageDraw.Draw(im), (s(340), y - s(50)), f"PRICE {price:,.0f}", F("Inter-Bold.otf", 24), BG, TXT, (14, 7))
+    for nt in c.sc.get("notes", []):
+        if nt["line"] < len(c.starts):
+            end = c.starts[nt["until"]] if nt.get("until") is not None and nt["until"] < len(c.starts) else c.t1 - c.t0
+            a = min(appear(t, c.L(nt["line"])), 1 - appear(t, end - 0.3, 0.3))
+            def ntd(ov, nt=nt):
+                dd = ImageDraw.Draw(ov); f = F("Inter-Bold.otf", 28)
+                pill(dd, (s(360), s(nt.get("y", 250))), nt["text"], f, BG if nt.get("color", "acc") in ("up", "acc") else (255, 255, 255), COL.get(nt.get("color", "acc"), ACC), (18, 9))
+            fade(im, ntd, a)
+
+
 def _agg(cs, k):
     out = []
     for i in range(0, len(cs) - k + 1, k):
@@ -617,7 +672,7 @@ def sc_outro(im, c, t):
 
 
 RENDER = {"title": sc_title, "flow": sc_flow, "network": sc_network, "chain": sc_chain, "number": sc_number,
-          "points": sc_points, "compare": sc_compare, "candle": sc_candle, "frames": sc_frames, "warning": sc_warning, "chart": sc_chart, "outro": sc_outro}
+          "points": sc_points, "compare": sc_compare, "candle": sc_candle, "frames": sc_frames, "ladder": sc_ladder, "warning": sc_warning, "chart": sc_chart, "outro": sc_outro}
 
 
 # ------------------------------------------------------------------ chrome: brand, Persian subtitle, chapter bar
@@ -632,11 +687,19 @@ def chrome(im, ep, timeline, t, cur_scene):
                 a = min(appear(t, ln["t0"] - 0.05, 0.2), 1 - appear(t, ln["t1"] + 0.05, 0.2))
                 def sb(ov, txt=ln["fa"]):
                     dd = ImageDraw.Draw(ov); fs = FA(36); sw = dd.textlength(txt, font=fs, **FAKW)
+                    rows = [txt]
                     if sw > s(1700):
-                        fs = FA(30); sw = dd.textlength(txt, font=fs, **FAKW)
-                    sy = s(H / K - 168)
-                    dd.rounded_rectangle(((W - sw) / 2 - s(26), sy - s(12), (W + sw) / 2 + s(26), sy + s(62)), radius=s(10), fill=(0, 0, 0, 185))
-                    dd.text((W / 2, sy), txt, font=fs, fill=TXT, anchor="ma", **FAKW)
+                        fs = FA(32); words = txt.split(); half = len(txt) / 2; acc = ""; cut = len(words)
+                        for i_, w_ in enumerate(words):
+                            acc = (acc + " " + w_).strip()
+                            if len(acc) >= half:
+                                cut = i_ + 1; break
+                        rows = [" ".join(words[:cut]), " ".join(words[cut:])] if cut < len(words) else [txt]
+                    lh = s(52); sy = s(H / K - 168) - (len(rows) - 1) * lh
+                    sw = max(dd.textlength(r_, font=fs, **FAKW) for r_ in rows)
+                    dd.rounded_rectangle(((W - sw) / 2 - s(26), sy - s(12), (W + sw) / 2 + s(26), sy + s(62) + (len(rows) - 1) * lh), radius=s(10), fill=(0, 0, 0, 185))
+                    for q_, r_ in enumerate(rows):
+                        dd.text((W / 2, sy + q_ * lh), r_, font=fs, fill=TXT, anchor="ma", **FAKW)
                 fade(im, sb, a)
     # chapter progress
     n = len(timeline); cw = (s(1792)) / n; y0 = s(1080 - 62)

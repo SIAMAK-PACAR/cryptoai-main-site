@@ -1,0 +1,112 @@
+{
+  "id": "ep04",
+  "number": 4,
+  "level": "BEGINNER",
+  "title": "Order types",
+  "subtitle": "Market, limit and stop orders, and when to use each",
+  "yt_title": "Market vs Limit vs Stop Orders Explained | Lesson 4 | انواع سفارش در ترید",
+  "yt_short_title": "Market or limit order? The 20-second answer | سفارش مارکت یا لیمیت؟ #shorts",
+  "summary_en": "Lesson 4 of the CryptoAI Academy course: the three order types every trader uses. Market orders (speed, slippage), limit orders (your price or better, maker fees, may never fill), stop orders (stop-loss and breakout entries, stop-market vs stop-limit), a complete trade plan with real numbers, and the order mistakes that cost beginners money.",
+  "summary_fa": "درس چهارم دورهٔ آکادمی CryptoAI: سه نوع سفارشی که هر تریدر استفاده می‌کند؛ مارکت (سرعت و لغزش قیمت)، لیمیت (قیمت خودت یا بهتر، کارمزد کمتر، شاید پر نشود)، استاپ (حد ضرر و ورود در شکست، استاپ‌مارکت و استاپ‌لیمیت)، یک برنامهٔ معاملهٔ کامل با عدد واقعی و اشتباه‌هایی که برای تازه‌کارها گران تمام می‌شود.",
+  "thumb": {"lines": ["MARKET", "LIMIT · STOP"], "fa": "انواع سفارش در ترید", "icon": "shield", "color": "acc"},
+  "short_scenes": [5],
+  "short_hook": "Market or limit order?",
+  "short_hook_fa": "سفارش مارکت یا لیمیت؟",
+  "scenes": [
+    {"type": "title", "chapter": "Intro", "lines": [
+      {"en": "Welcome back to CryptoAI Academy.", "fa": "دوباره به آکادمی CryptoAI خوش آمدی."},
+      {"en": "Lesson four. Knowing which order to use can save you money on every single trade.", "fa": "درس چهارم: اینکه بدانی از کدام سفارش استفاده کنی، در هر معامله پولت را نجات می‌دهد."}
+    ]},
+    {"type": "points", "chapter": "3 order types", "heading": "Three order types",
+     "items": [["Market order", "Buy or sell right now, at the best price available", "blue"], ["Limit order", "Only at your price, or better", "up"], ["Stop order", "Wakes up when price reaches a level you choose", "dn"]],
+     "lines": [
+      {"en": "Every exchange gives you three main order types.", "fa": "هر صرافی سه نوع سفارش اصلی به تو می‌دهد."},
+      {"en": "A market order buys or sells right now, at the best price available.", "fa": "سفارش مارکت همین الان، با بهترین قیمت موجود، می‌خرد یا می‌فروشد."},
+      {"en": "A limit order only fills at your price, or better.", "fa": "سفارش لیمیت فقط با قیمت تو یا بهتر از آن پر می‌شود."},
+      {"en": "And a stop order sleeps until price reaches a level you choose, then it wakes up.", "fa": "و سفارش استاپ می‌خوابد تا قیمت به سطحی که انتخاب کرده‌ای برسد، بعد بیدار می‌شود."}
+    ]},
+    {"type": "ladder", "chapter": "Market", "heading": "Market order: speed first",
+     "range": [57000, 63000], "price": 60000,
+     "moves": [{"line": 2, "to": 60030, "dur": 0.6}],
+     "levels": [{"line": 2, "price": 60030, "label": "You got filled", "color": "blue", "note": "Expected 60,000 · paid 60,030 (+0.05% slippage)"}],
+     "notes": [{"line": 3, "text": "Small or fast-moving coins: slippage can be 1% or more", "color": "dn", "y": 250}],
+     "lines": [
+      {"en": "Let's start with the market order. Bitcoin is at sixty thousand dollars.", "fa": "از سفارش مارکت شروع کنیم. بیت‌کوین روی ۶۰ هزار دلار است."},
+      {"en": "You press buy. The order fills instantly, against the sellers waiting in the order book.", "fa": "دکمهٔ خرید را می‌زنی. سفارش فوراً با فروشنده‌هایی که در دفتر سفارش منتظرند پر می‌شود."},
+      {"en": "But you might pay sixty thousand and thirty. That small difference is called slippage.", "fa": "ولی ممکن است ۶۰ هزار و ۳۰ بپردازی. به این اختلاف کوچک لغزش قیمت یا اسلیپیج می‌گویند."},
+      {"en": "On Bitcoin it is tiny. On small coins, or during big news, it can be one percent or more. Market orders give you speed, not price.", "fa": "روی بیت‌کوین ناچیز است؛ روی کوین‌های کوچک یا هنگام خبرهای بزرگ می‌تواند یک درصد یا بیشتر باشد. مارکت به تو سرعت می‌دهد، نه قیمت."}
+    ]},
+    {"type": "ladder", "chapter": "Limit", "heading": "Limit order: price first",
+     "range": [57000, 63000], "price": 60000,
+     "moves": [{"line": 2, "to": 58450, "dur": 2.2, "delay": 0.4}, {"line": 3, "to": 59600, "dur": 1.8}],
+     "levels": [{"line": 1, "price": 58500, "label": "Limit buy", "color": "up", "fill_line": 2, "fill_delay": 2.4},
+                {"line": 3, "price": 62500, "label": "Limit sell (take profit)", "color": "acc"}],
+     "notes": [{"line": 4, "text": "Lower fees (maker) · but it may never fill", "color": "acc", "y": 250}],
+     "lines": [
+      {"en": "A limit order is about price. You decide the exact price you want.", "fa": "سفارش لیمیت دربارهٔ قیمت است؛ خودت قیمت دقیق را تعیین می‌کنی."},
+      {"en": "Say you only want to buy if Bitcoin dips to fifty eight thousand five hundred. You place a limit buy there, and it waits.", "fa": "فرض کن فقط وقتی می‌خواهی بخری که بیت‌کوین تا ۵۸ هزار و ۵۰۰ پایین بیاید. لیمیت خرید را آنجا می‌گذاری و منتظر می‌ماند."},
+      {"en": "If price comes down and touches your level, the order fills. If it never comes down, nothing happens.", "fa": "اگر قیمت پایین بیاید و به سطح تو برسد، سفارش پر می‌شود. اگر هیچ‌وقت نیاید، هیچ اتفاقی نمی‌افتد."},
+      {"en": "You can also place a limit sell above the price, to take profit automatically.", "fa": "می‌توانی یک لیمیت فروش هم بالای قیمت بگذاری تا سود به‌صورت خودکار برداشته شود."},
+      {"en": "Limit orders usually pay lower fees, because you add liquidity. The trade off: your order may never fill.", "fa": "سفارش لیمیت معمولاً کارمزد کمتری دارد چون نقدینگی اضافه می‌کنی. بهایش این است که شاید هیچ‌وقت پر نشود."}
+    ]},
+    {"type": "ladder", "chapter": "Stop", "heading": "Stop order: your safety net",
+     "range": [55000, 63000], "price": 59800,
+     "moves": [{"line": 2, "to": 56900, "dur": 2.0, "delay": 0.5}],
+     "levels": [{"line": 1, "price": 57000, "label": "Stop-loss (sell)", "color": "dn", "fill_line": 2, "fill_delay": 2.4},
+                {"line": 3, "price": 61500, "label": "Stop buy (breakout)", "color": "blue"}],
+     "notes": [{"line": 4, "text": "Stop-market: always exits, may slip · Stop-limit: exact price, may not fill", "color": "acc", "y": 250}],
+     "lines": [
+      {"en": "Now the most important one: the stop order.", "fa": "حالا مهم‌ترینش: سفارش استاپ."},
+      {"en": "You bought, and you decide: if price falls to fifty seven thousand, get me out. That is a stop loss.", "fa": "خریده‌ای و تصمیم می‌گیری: اگر قیمت به ۵۷ هزار رسید، مرا بیرون ببر. این یعنی حد ضرر یا استاپ‌لاس."},
+      {"en": "If price drops and touches the stop, it becomes a market order and closes your trade. Your loss is limited, even while you sleep.", "fa": "اگر قیمت پایین بیاید و به استاپ بخورد، تبدیل به سفارش مارکت می‌شود و معامله را می‌بندد؛ ضررت محدود می‌ماند، حتی وقتی خوابی."},
+      {"en": "A stop can also enter a trade. A stop buy above resistance gets you in only if price breaks out.", "fa": "استاپ می‌تواند برای ورود هم باشد؛ استاپ خرید بالای مقاومت فقط وقتی تو را وارد می‌کند که قیمت آن را بشکند."},
+      {"en": "Careful: a stop market always exits but can slip. A stop limit gives an exact price, but in a crash it may not fill at all.", "fa": "مراقب باش: استاپ‌مارکت همیشه خارج می‌شود ولی ممکن است لغزش داشته باشد. استاپ‌لیمیت قیمت دقیق می‌دهد، ولی در سقوط شدید ممکن است اصلاً پر نشود."}
+    ]},
+    {"type": "compare", "chapter": "Market vs limit", "heading": "Market vs limit: which one?",
+     "columns": [
+       {"title": "Market order", "color": "blue", "bullets": ["Fills instantly, guaranteed", "!You don't control the price (slippage)", "!Higher fee (taker)"]},
+       {"title": "Limit order", "color": "up", "bullets": ["You control the exact price", "Lower fee (maker)", "!May never fill if price runs away"]}
+     ],
+     "column_lines": [1, 2], "verdict_line": 3, "verdict": "Need to get out now? Market. Planning ahead? Limit.",
+     "lines": [
+      {"en": "So which one should you use?", "fa": "پس از کدام استفاده کنی؟"},
+      {"en": "A market order fills instantly. But you don't control the price, and you pay the higher taker fee.", "fa": "مارکت فوراً پر می‌شود، ولی قیمت دست تو نیست و کارمزد بالاتر تیکر را می‌دهی."},
+      {"en": "A limit order gives you the exact price and a lower fee, but it may never fill if price runs away.", "fa": "لیمیت قیمت دقیق و کارمزد کمتر می‌دهد، ولی اگر قیمت فرار کند شاید هیچ‌وقت پر نشود."},
+      {"en": "Simple rule: when you need to get out right now, use market. When you plan ahead, use limit.", "fa": "قانون ساده: وقتی باید همین الان خارج شوی، مارکت. وقتی از قبل برنامه داری، لیمیت."}
+    ]},
+    {"type": "ladder", "chapter": "Full plan", "heading": "One complete trade plan",
+     "range": [56500, 62500], "price": 59400,
+     "levels": [{"line": 1, "price": 58500, "label": "Entry · limit buy", "color": "up"},
+                {"line": 2, "price": 57300, "label": "Stop-loss · stop-market", "color": "dn", "note": "Risk: 1,200 per BTC (2.1%)"},
+                {"line": 3, "price": 61500, "label": "Take profit · limit sell", "color": "acc", "note": "Reward: 3,000 per BTC (5.1%)"}],
+     "notes": [{"line": 4, "text": "Reward 2.5 × risk · placed BEFORE entering", "color": "acc", "y": 250}],
+     "lines": [
+      {"en": "Now let's combine all three into one complete plan.", "fa": "حالا هر سه را در یک برنامهٔ کامل ترکیب کنیم."},
+      {"en": "Entry: a limit buy at fifty eight thousand five hundred.", "fa": "ورود: لیمیت خرید روی ۵۸ هزار و ۵۰۰."},
+      {"en": "Stop loss: a stop market at fifty seven thousand three hundred. That is a risk of twelve hundred dollars per Bitcoin, about two percent.", "fa": "حد ضرر: استاپ‌مارکت روی ۵۷ هزار و ۳۰۰؛ یعنی ریسک ۱۲۰۰ دلار برای هر بیت‌کوین، حدود ۲ درصد."},
+      {"en": "Take profit: a limit sell at sixty one thousand five hundred. A possible reward of three thousand dollars, about five percent.", "fa": "حد سود: لیمیت فروش روی ۶۱ هزار و ۵۰۰؛ سود احتمالی ۳ هزار دلار، حدود ۵ درصد."},
+      {"en": "The reward is two and a half times the risk, and everything is placed before you enter. No emotions later.", "fa": "سود دو و نیم برابر ریسک است و همه‌چیز قبل از ورود چیده شده؛ بعداً احساسات تصمیم نمی‌گیرد."}
+    ]},
+    {"type": "warning", "chapter": "Mistakes", "heading": "Order mistakes that cost money",
+     "items": ["Market orders on small coins or during news", "Opening a trade without a stop-loss", "Stops on obvious round numbers, too close to price"],
+     "lines": [
+      {"en": "Three order mistakes that cost beginners real money.", "fa": "سه اشتباه سفارشی که برای تازه‌کارها پول واقعی خرج دارد."},
+      {"en": "One. Market orders on small coins or during big news, where slippage is huge.", "fa": "یک: سفارش مارکت روی کوین‌های کوچک یا وسط خبرهای بزرگ، جایی که لغزش قیمت زیاد است."},
+      {"en": "Two. Opening a trade with no stop loss, and hoping.", "fa": "دو: باز کردن معامله بدون حد ضرر و فقط امید داشتن."},
+      {"en": "Three. Putting stops on obvious round numbers, too close to price, where normal noise hits them.", "fa": "سه: گذاشتن استاپ روی عددهای رند و واضح، خیلی نزدیک به قیمت، جایی که نوسان معمولی به آن می‌خورد."}
+    ]},
+    {"type": "points", "chapter": "Recap", "heading": "Recap",
+     "items": [["Market = speed", "Instant fill, but slippage and higher fees", "blue"], ["Limit = price", "Your price or better, lower fees, may not fill", "up"], ["Stop = protection", "Stop-loss on every trade, placed before entry", "dn"]],
+     "lines": [
+      {"en": "Quick recap.", "fa": "جمع‌بندی سریع:"},
+      {"en": "Market means speed: an instant fill, with slippage and higher fees.", "fa": "مارکت یعنی سرعت: پر شدن فوری، با لغزش قیمت و کارمزد بیشتر."},
+      {"en": "Limit means price: your price or better, lower fees, but it may not fill.", "fa": "لیمیت یعنی قیمت: قیمت خودت یا بهتر، کارمزد کمتر، ولی شاید پر نشود."},
+      {"en": "And stop means protection. Put a stop loss on every trade, before you enter.", "fa": "و استاپ یعنی محافظت: روی هر معامله، قبل از ورود، حد ضرر بگذار."}
+    ]},
+    {"type": "outro", "chapter": "Next lesson", "next": "Lesson 5: Stop-loss: what it is and exactly where to put it",
+     "lines": [
+      {"en": "Next lesson: the stop loss in depth. Exactly where to put it, and why most people put it in the wrong place.", "fa": "درس بعد: استاپ‌لاس به‌طور کامل؛ دقیقاً کجا بگذاری و چرا بیشتر آدم‌ها جای اشتباه می‌گذارند."},
+      {"en": "Subscribe so you don't miss it. This is education, not financial advice.", "fa": "سابسکرایب کن تا جا نمانی. این آموزش است، نه توصیهٔ مالی."}
+    ]}
+  ]
+}
