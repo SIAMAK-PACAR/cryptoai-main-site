@@ -1,29 +1,28 @@
 voice: en-US-AndrewMultilingualNeural
-rendering ep04: 245.1s
-  ep04-long.mp4: 5519394 bytes > limit, re-encoding smaller
-  ep04-long.mp4: 4640807 bytes > limit, re-encoding smaller
+rendering ep05: 199.9s
+  ep05-long.mp4: 4730234 bytes > limit, re-encoding smaller
 {
- "id": "ep04",
- "duration": 245.1,
- "chapters": "0:00 Intro\n0:09 3 order types\n0:29 Market\n0:57 Limit\n1:30 Stop\n2:07 Market vs limit\n2:31 Full plan\n3:06 Mistakes\n3:29 Recap\n3:49 Next lesson",
- "long_bytes": 3798912,
- "short_bytes": 438185
+ "id": "ep05",
+ "duration": 199.9,
+ "chapters": "0:00 Intro\n0:09 Why\n0:26 The rule\n0:49 On the chart\n1:09 Example\n1:38 Buffer\n2:00 Stop hunts\n2:24 Never\n2:46 Recap\n3:05 Next lesson",
+ "long_bytes": 3970283,
+ "short_bytes": 437428
 }
-  uguu: rc=0 out='https://h.uguu.se/mRlXJXcocolk.mp4' err=''
-  verify https://h.uguu.se/mRlXJXcocolk.mp4: 200 video/mp4 ok=True
-  uguu: rc=0 out='https://d.uguu.se/ONrvnkJlCncz.mp4' err=''
-  verify https://d.uguu.se/ONrvnkJlCncz.mp4: 200 video/mp4 ok=True
-  uguu: rc=0 out='https://d.uguu.se/WrAYVFxROfcd.jpg' err=''
-  verify https://d.uguu.se/WrAYVFxROfcd.jpg: 200 image/jpeg ok=True
+  uguu: rc=0 out='https://n.uguu.se/lyuCbAUEuhFh.mp4' err=''
+  verify https://n.uguu.se/lyuCbAUEuhFh.mp4: 200 video/mp4 ok=True
+  uguu: rc=0 out='https://d.uguu.se/cfcWqOVXiyzz.mp4' err=''
+  verify https://d.uguu.se/cfcWqOVXiyzz.mp4: 200 video/mp4 ok=True
+  uguu: rc=0 out='https://d.uguu.se/dMPChaQjFvgn.jpg' err=''
+  verify https://d.uguu.se/dMPChaQjFvgn.jpg: 200 image/jpeg ok=True
 {
- "id": "ep04",
- "duration": 245.1,
- "chapters": "0:00 Intro\n0:09 3 order types\n0:29 Market\n0:57 Limit\n1:30 Stop\n2:07 Market vs limit\n2:31 Full plan\n3:06 Mistakes\n3:29 Recap\n3:49 Next lesson",
- "long_bytes": 3798912,
- "short_bytes": 438185,
- "long_url": "https://h.uguu.se/mRlXJXcocolk.mp4",
- "short_url": "https://d.uguu.se/ONrvnkJlCncz.mp4",
- "thumb_url": "https://d.uguu.se/WrAYVFxROfcd.jpg",
- "built_at": "2026-12-01T09:24:28+00:00",
+ "id": "ep05",
+ "duration": 199.9,
+ "chapters": "0:00 Intro\n0:09 Why\n0:26 The rule\n0:49 On the chart\n1:09 Example\n1:38 Buffer\n2:00 Stop hunts\n2:24 Never\n2:46 Recap\n3:05 Next lesson",
+ "long_bytes": 3970283,
+ "short_bytes": 437428,
+ "long_url": "https://n.uguu.se/lyuCbAUEuhFh.mp4",
+ "short_url": "https://d.uguu.se/cfcWqOVXiyzz.mp4",
+ "thumb_url": "https://d.uguu.se/dMPChaQjFvgn.jpg",
+ "built_at": "2026-12-02T09:10:39+00:00",
  "published": false
 }
