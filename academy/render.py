@@ -326,29 +326,38 @@ def sc_chain(im, c, t):
 
 def sc_number(im, c, t):
     heading(im, c, t)
-    def coin(ov):
-        dd = ImageDraw.Draw(ov); cx, cy, r = s(420), s(520), s(150)
-        dd.ellipse((cx - r, cy - r, cx + r, cy + r), fill=(247, 147, 26)); dd.ellipse((cx - r + s(14), cy - r + s(14), cx + r - s(14), cy + r - s(14)), outline=(255, 200, 120), width=s(4))
-        f = F("InterDisplay-Black.otf", 150); w_ = dd.textlength("B", font=f)
-        dd.text((cx - w_ / 2, cy - s(98)), "B", font=f, fill=(255, 255, 255))
-        for dx in (-s(22), s(14)):
-            dd.rectangle((cx + dx, cy - s(120), cx + dx + s(10), cy - s(85)), fill=(255, 255, 255))
-            dd.rectangle((cx + dx, cy + s(82), cx + dx + s(10), cy + s(118)), fill=(255, 255, 255))
-    fade(im, coin, appear(t, 0.1))
-    def yr(ov):
-        dd = ImageDraw.Draw(ov); pill(dd, (s(700), s(360)), "SINCE 2009  ·  THE FIRST CRYPTOCURRENCY", F("Inter-SemiBold.otf", 22), ACC, (40, 33, 10), (16, 8))
-    fade(im, yr, appear(t, 0.4))
+    btc = c.sc.get("coin", c.sc.get("heading") == "Bitcoin")
+    x0 = 700 if btc else 160
+    if btc:
+        def coin(ov):
+            dd = ImageDraw.Draw(ov); cx, cy, r = s(420), s(520), s(150)
+            dd.ellipse((cx - r, cy - r, cx + r, cy + r), fill=(247, 147, 26)); dd.ellipse((cx - r + s(14), cy - r + s(14), cx + r - s(14), cy + r - s(14)), outline=(255, 200, 120), width=s(4))
+            f = F("InterDisplay-Black.otf", 150); w_ = dd.textlength("B", font=f)
+            dd.text((cx - w_ / 2, cy - s(98)), "B", font=f, fill=(255, 255, 255))
+            for dx in (-s(22), s(14)):
+                dd.rectangle((cx + dx, cy - s(120), cx + dx + s(10), cy - s(85)), fill=(255, 255, 255))
+                dd.rectangle((cx + dx, cy + s(82), cx + dx + s(10), cy + s(118)), fill=(255, 255, 255))
+        fade(im, coin, appear(t, 0.1))
+    tag = c.sc.get("tag", "SINCE 2009  ·  THE FIRST CRYPTOCURRENCY" if btc else None)
+    if tag:
+        fade(im, lambda ov: pill(ImageDraw.Draw(ov), (s(x0), s(360)), tag, F("Inter-SemiBold.otf", 22), ACC, (40, 33, 10), (16, 8)), appear(t, 0.4))
     if len(c.starts) > 1:
-        k = ease((t - c.L(1)) / 1.6); val = int(21_000_000 * k)
+        big = c.sc.get("big", "")
+        digits = big.replace(",", "")
+        if digits.isdigit():
+            k = ease((t - c.L(1)) / 1.6); txt = f"{int(int(digits) * k):,}"
+        else:
+            txt = big
+        col = COL.get(c.sc.get("big_color", "txt"), TXT)
         def num(ov):
             dd = ImageDraw.Draw(ov)
-            dd.text((s(700), s(430)), f"{val:,}", font=F("InterDisplay-Black.otf", 140), fill=TXT)
-            dd.text((s(706), s(610)), c.sc.get("caption", ""), font=F("Inter-Regular.otf", 30), fill=MUTE)
+            dd.text((s(x0), s(430)), txt, font=F("InterDisplay-Black.otf", 140), fill=col)
+            dd.text((s(x0 + 6), s(610)), c.sc.get("caption", ""), font=F("Inter-Regular.otf", 30), fill=MUTE)
         fade(im, num, appear(t, c.L(1)))
     if len(c.starts) > 2:
-        def ps(ov):
-            dd = ImageDraw.Draw(ov); pill(dd, (s(700), s(690)), "FIXED SUPPLY  ·  NO ONE CAN PRINT MORE", F("Inter-Bold.otf", 22), BG, UP, (16, 8))
-        fade(im, ps, appear(t, c.L(2)))
+        p2 = c.sc.get("pill2", "FIXED SUPPLY  ·  NO ONE CAN PRINT MORE" if btc else None)
+        if p2:
+            fade(im, lambda ov: pill(ImageDraw.Draw(ov), (s(x0), s(690)), p2, F("Inter-Bold.otf", 22), BG, COL.get(c.sc.get("pill2_color", "up"), UP), (16, 8)), appear(t, c.L(2)))
 
 
 def sc_points(im, c, t):
@@ -597,7 +606,8 @@ def sc_ladder(im, c, t):
             while x < s(1500):
                 dd.line((x, y, min(x + s(18), s(1500)), y), fill=col, width=s(4 if act else 3)); x += s(30)
             txt = lv["label"] + (f"  {lv['price']:,.0f}" if lv.get("show_price", True) else "") + ("  ✓ FILLED" if hit else "")
-            pill(dd, (s(1510), y - s(20)), txt, F("Inter-Bold.otf", 24 if act else 22), BG if lv.get("color") in ("up", "acc") else (255, 255, 255), col, (14, 7))
+            fl_ = F("Inter-Bold.otf", 24 if act else 22); pw = dd.textlength(txt, font=fl_) + s(28)
+            pill(dd, (min(s(1510), s(1800) - pw), y - s(20)), txt, fl_, BG if lv.get("color") in ("up", "acc") else (255, 255, 255), col, (14, 7))
             if lv.get("note") and act:
                 dd.text((s(560), y + s(10)), lv["note"], font=F("Inter-SemiBold.otf", 24), fill=col)
         fade(im, lvd, a)

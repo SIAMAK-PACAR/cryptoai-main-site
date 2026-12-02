@@ -1,0 +1,406 @@
+{
+ "id": "ep05",
+ "number": 5,
+ "level": "RISK",
+ "title": "The stop-loss",
+ "subtitle": "What it is, and exactly where to put it",
+ "yt_title": "Where to Put Your Stop-Loss (Most Traders Get This Wrong) | Lesson 5 | استاپ‌لاس کجا بگذاریم؟",
+ "yt_short_title": "Why your stop-loss keeps getting hit | چرا استاپ‌لاس شما می‌خورد؟ #shorts",
+ "summary_en": "Lesson 5 of the CryptoAI Academy course: the stop-loss in depth. Why every trade needs one, the rule for placing it where your idea is proven wrong (below the higher low or support, above resistance for shorts), a small buffer for volatility, a full worked example with numbers, why stops at round numbers get hunted, and why you must never move a stop further away.",
+ "summary_fa": "درس پنجم دورهٔ آکادمی CryptoAI: استاپ‌لاس به‌طور کامل. چرا هر معامله حد ضرر می‌خواهد، قانون اصلی (استاپ را جایی بگذار که ایده‌ات باطل می‌شود: زیر کف بالاتر یا حمایت، و برای شورت بالای مقاومت)، فاصلهٔ اطمینان برای نوسان، یک مثال کامل با عدد، چرا استاپ روی عدد رند شکار می‌شود و چرا هرگز نباید استاپ را دورتر کنی.",
+ "thumb": {
+  "lines": [
+   "STOP-LOSS",
+   "WHERE?"
+  ],
+  "fa": "استاپ‌لاس دقیقاً کجا؟",
+  "icon": "shield",
+  "color": "dn"
+ },
+ "short_scenes": [
+  6
+ ],
+ "short_hook": "Why your stop keeps getting hit",
+ "short_hook_fa": "چرا استاپ‌لاس شما می‌خورد؟",
+ "scenes": [
+  {
+   "type": "title",
+   "chapter": "Intro",
+   "lines": [
+    {
+     "en": "Welcome back to CryptoAI Academy.",
+     "fa": "دوباره به آکادمی CryptoAI خوش آمدی."
+    },
+    {
+     "en": "Lesson five. The one tool that keeps you in the game: the stop loss.",
+     "fa": "درس پنجم: ابزاری که تو را در بازی نگه می‌دارد؛ استاپ‌لاس یا حد ضرر."
+    }
+   ]
+  },
+  {
+   "type": "number",
+   "chapter": "Why",
+   "heading": "Why every trade needs a stop",
+   "big": "-50%  →  +100%",
+   "caption": "lose half, and you need to double just to get back",
+   "lines": [
+    {
+     "en": "Here is why the stop loss matters so much.",
+     "fa": "این دلیل اهمیت استاپ‌لاس است."
+    },
+    {
+     "en": "If you lose fifty percent of your account, you need a one hundred percent gain just to get back to where you started.",
+     "fa": "اگر ۵۰ درصد حسابت را از دست بدهی، فقط برای برگشتن به نقطهٔ شروع باید ۱۰۰ درصد سود کنی."
+    },
+    {
+     "en": "Small losses are easy to recover. Big losses can end your trading. A stop loss keeps every loss small.",
+     "fa": "ضرر کوچک راحت جبران می‌شود؛ ضرر بزرگ می‌تواند کار تریدت را تمام کند. استاپ‌لاس هر ضرری را کوچک نگه می‌دارد."
+    }
+   ],
+   "tag": "THE MATH OF LOSSES",
+   "big_color": "dn",
+   "pill2": "SMALL LOSSES ARE EASY TO RECOVER",
+   "pill2_color": "up"
+  },
+  {
+   "type": "points",
+   "chapter": "The rule",
+   "heading": "The golden rule",
+   "items": [
+    [
+     "Put it where your idea is WRONG",
+     "Not where your money hurts",
+     "acc"
+    ],
+    [
+     "Long: below the last higher low or support",
+     "If price breaks it, the up-move failed",
+     "up"
+    ],
+    [
+     "Short: above the last lower high or resistance",
+     "If price breaks it, the down-move failed",
+     "dn"
+    ]
+   ],
+   "lines": [
+    {
+     "en": "The golden rule is simple.",
+     "fa": "قانون طلایی ساده است."
+    },
+    {
+     "en": "Put your stop where your trade idea is proven wrong. Not where the loss starts to hurt.",
+     "fa": "استاپ را جایی بگذار که ایدهٔ معامله‌ات باطل می‌شود؛ نه جایی که ضرر دردت می‌آورد."
+    },
+    {
+     "en": "For a long, that is below the last higher low, or below support. If price breaks that, the up move has failed.",
+     "fa": "برای لانگ، یعنی زیر آخرین کف بالاتر یا زیر حمایت. اگر قیمت آنجا را بشکند، حرکت صعودی شکست خورده."
+    },
+    {
+     "en": "For a short, it is above the last lower high, or above resistance.",
+     "fa": "برای شورت، یعنی بالای آخرین سقف پایین‌تر یا بالای مقاومت."
+    }
+   ]
+  },
+  {
+   "type": "chart",
+   "chapter": "On the chart",
+   "heading": "Where the idea breaks",
+   "lens_line": 1,
+   "lens_pick": "lower_wick",
+   "lens_title": "The last higher low",
+   "lens_text": [
+    "Buyers defended this level.",
+    "Below it, the uptrend",
+    "is no longer valid.",
+    "Stop goes just under it."
+   ],
+   "pills": [
+    {
+     "line": 2,
+     "until": 3,
+     "items": [
+      [
+       "Stop = below the low + a small buffer",
+       "dn"
+      ]
+     ]
+    },
+    {
+     "line": 3,
+     "items": [
+      [
+       "Use the chart, not your feelings",
+       "acc"
+      ]
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "en": "Let's look at a chart.",
+     "fa": "بیا روی نمودار ببینیم."
+    },
+    {
+     "en": "Price made a higher low here. Buyers defended this level, and the uptrend is valid while it holds.",
+     "fa": "قیمت اینجا یک کف بالاتر ساخت. خریدارها از این سطح دفاع کردند و تا وقتی حفظ شود روند صعودی معتبر است."
+    },
+    {
+     "en": "So the stop goes just below that low, plus a small buffer for normal wicks.",
+     "fa": "پس استاپ کمی زیر همان کف می‌رود، به‌علاوهٔ یک فاصلهٔ کوچک برای فتیله‌های معمولی."
+    },
+    {
+     "en": "The chart tells you where the stop goes. Your feelings never should.",
+     "fa": "نمودار می‌گوید استاپ کجا برود؛ احساسات تو هیچ‌وقت نباید."
+    }
+   ]
+  },
+  {
+   "type": "ladder",
+   "chapter": "Example",
+   "heading": "Worked example",
+   "range": [
+    56000,
+    62000
+   ],
+   "price": 59200,
+   "levels": [
+    {
+     "line": 1,
+     "price": 58700,
+     "label": "Entry",
+     "color": "blue"
+    },
+    {
+     "line": 2,
+     "price": 57800,
+     "label": "Higher low",
+     "color": "acc"
+    },
+    {
+     "line": 3,
+     "price": 57500,
+     "label": "Stop-loss",
+     "color": "dn",
+     "note": "Low 57,800 − buffer 300 = 57,500"
+    }
+   ],
+   "notes": [
+    {
+     "line": 4,
+     "text": "Risk: 1,200 per BTC = 2.0% of the entry",
+     "color": "acc",
+     "y": 250
+    }
+   ],
+   "lines": [
+    {
+     "en": "Now with real numbers.",
+     "fa": "حالا با عدد واقعی."
+    },
+    {
+     "en": "You buy Bitcoin at fifty eight thousand seven hundred.",
+     "fa": "بیت‌کوین را روی ۵۸ هزار و ۷۰۰ می‌خری."
+    },
+    {
+     "en": "The last higher low on the chart is fifty seven thousand eight hundred.",
+     "fa": "آخرین کف بالاتر روی نمودار ۵۷ هزار و ۸۰۰ است."
+    },
+    {
+     "en": "You add a buffer of about three hundred dollars, so the stop goes at fifty seven thousand five hundred.",
+     "fa": "حدود ۳۰۰ دلار فاصلهٔ اطمینان اضافه می‌کنی؛ پس استاپ روی ۵۷ هزار و ۵۰۰ می‌رود."
+    },
+    {
+     "en": "Your risk is twelve hundred dollars per Bitcoin, about two percent. Next lessons show how to size the trade so this is only one percent of your account.",
+     "fa": "ریسکت ۱۲۰۰ دلار برای هر بیت‌کوین است، حدود ۲ درصد. در درس‌های بعد یاد می‌گیری حجم را طوری بچینی که این فقط ۱ درصد حسابت باشد."
+    }
+   ]
+  },
+  {
+   "type": "points",
+   "chapter": "Buffer",
+   "heading": "How big should the buffer be?",
+   "items": [
+    [
+     "Look at recent candles",
+     "How long are the normal wicks?",
+     "blue"
+    ],
+    [
+     "Calm market: small buffer",
+     "Wicks are short, the stop can be tight",
+     "up"
+    ],
+    [
+     "Wild market: bigger buffer, smaller size",
+     "Never a tight stop in high volatility",
+     "dn"
+    ]
+   ],
+   "lines": [
+    {
+     "en": "How big should the buffer be?",
+     "fa": "فاصلهٔ اطمینان چقدر باشد؟"
+    },
+    {
+     "en": "Look at the recent candles. How long are their normal wicks?",
+     "fa": "به کندل‌های اخیر نگاه کن؛ فتیله‌های معمولی‌شان چقدر بلند است؟"
+    },
+    {
+     "en": "In a calm market, wicks are short, so a small buffer is enough.",
+     "fa": "در بازار آرام، فتیله‌ها کوتاه‌اند و فاصلهٔ کوچک کافی است."
+    },
+    {
+     "en": "In a wild market, use a bigger buffer, and a smaller position. A tight stop in high volatility just gets hit by noise.",
+     "fa": "در بازار پرنوسان، فاصلهٔ بیشتر و حجم کمتر بگذار. استاپ نزدیک در نوسان شدید فقط با نویز می‌خورد."
+    }
+   ]
+  },
+  {
+   "type": "ladder",
+   "chapter": "Stop hunts",
+   "heading": "Why round numbers get hunted",
+   "range": [
+    56000,
+    62000
+   ],
+   "price": 59400,
+   "moves": [
+    {
+     "line": 2,
+     "to": 57950,
+     "dur": 1.4,
+     "delay": 0.3
+    },
+    {
+     "line": 3,
+     "to": 59800,
+     "dur": 1.8
+    }
+   ],
+   "levels": [
+    {
+     "line": 1,
+     "price": 58000,
+     "label": "Crowd's stops",
+     "color": "dn",
+     "fill_line": 2,
+     "fill_delay": 1.8,
+     "show_price": true
+    },
+    {
+     "line": 4,
+     "price": 57650,
+     "label": "Better stop",
+     "color": "up",
+     "show_price": true
+    }
+   ],
+   "lines": [
+    {
+     "en": "Here is why many stops get hit, right before price turns.",
+     "fa": "این دلیل خوردن خیلی از استاپ‌ها درست قبل از برگشت قیمت است."
+    },
+    {
+     "en": "Most people put their stop on an obvious round number, like fifty eight thousand.",
+     "fa": "بیشتر آدم‌ها استاپ را روی یک عدد رند و واضح، مثل ۵۸ هزار، می‌گذارند."
+    },
+    {
+     "en": "Big players know this. A quick wick down to that level triggers all those stops at once.",
+     "fa": "بازیگرهای بزرگ این را می‌دانند؛ یک فتیلهٔ سریع تا آن سطح همهٔ آن استاپ‌ها را یک‌جا فعال می‌کند."
+    },
+    {
+     "en": "And then price goes back up, without them.",
+     "fa": "و بعد قیمت بدون آن‌ها بالا برمی‌گردد."
+    },
+    {
+     "en": "So place your stop under the real structure, a little away from the obvious number.",
+     "fa": "پس استاپ را زیر ساختار واقعی بگذار، کمی دورتر از عدد واضح."
+    }
+   ]
+  },
+  {
+   "type": "warning",
+   "chapter": "Never",
+   "heading": "Three things you never do",
+   "items": [
+    "Never move your stop further away",
+    "Never trade without a stop because 'it will come back'",
+    "Never risk more than you planned"
+   ],
+   "lines": [
+    {
+     "en": "And three things a professional never does.",
+     "fa": "و سه کاری که یک حرفه‌ای هیچ‌وقت نمی‌کند."
+    },
+    {
+     "en": "One. Never move your stop further away when price comes close. That turns a small loss into a big one.",
+     "fa": "یک: وقتی قیمت نزدیک می‌شود، هرگز استاپ را دورتر نکن؛ این ضرر کوچک را بزرگ می‌کند."
+    },
+    {
+     "en": "Two. Never trade without a stop, hoping it will come back. Sometimes it never does.",
+     "fa": "دو: هرگز بدون استاپ و به امید برگشتن معامله نکن؛ گاهی هیچ‌وقت برنمی‌گردد."
+    },
+    {
+     "en": "Three. Never risk more than you planned before you entered.",
+     "fa": "سه: هرگز بیشتر از چیزی که قبل از ورود برنامه‌ریزی کردی ریسک نکن."
+    }
+   ]
+  },
+  {
+   "type": "points",
+   "chapter": "Recap",
+   "heading": "Recap",
+   "items": [
+    [
+     "Stop = where the idea is wrong",
+     "Below the higher low or support (long)",
+     "acc"
+    ],
+    [
+     "Add a buffer for normal wicks",
+     "Bigger buffer in a wild market, smaller size",
+     "blue"
+    ],
+    [
+     "Avoid round numbers, never widen it",
+     "Set it before you enter",
+     "dn"
+    ]
+   ],
+   "lines": [
+    {
+     "en": "Quick recap.",
+     "fa": "جمع‌بندی سریع:"
+    },
+    {
+     "en": "Your stop goes where the idea is wrong: below the higher low or support for a long.",
+     "fa": "استاپ جایی می‌رود که ایده باطل می‌شود: برای لانگ، زیر کف بالاتر یا حمایت."
+    },
+    {
+     "en": "Add a buffer for normal wicks, bigger when the market is wild.",
+     "fa": "برای فتیله‌های معمولی فاصلهٔ اطمینان بگذار، و در بازار پرنوسان بیشتر."
+    },
+    {
+     "en": "Avoid obvious round numbers, set the stop before you enter, and never widen it.",
+     "fa": "از عددهای رند دوری کن، استاپ را قبل از ورود بگذار و هرگز دورترش نکن."
+    }
+   ]
+  },
+  {
+   "type": "outro",
+   "chapter": "Next lesson",
+   "next": "Lesson 6: Take-profit & risk:reward",
+   "lines": [
+    {
+     "en": "Next lesson: where to take profit, and why risk to reward decides if you make money over time.",
+     "fa": "درس بعد: کجا سود را برداریم و چرا نسبت ریسک به ریوارد تعیین می‌کند در طول زمان سود می‌کنی یا نه."
+    },
+    {
+     "en": "Subscribe so you don't miss it. This is education, not financial advice.",
+     "fa": "سابسکرایب کن تا جا نمانی. این آموزش است، نه توصیهٔ مالی."
+    }
+   ]
+  }
+ ]
+}
