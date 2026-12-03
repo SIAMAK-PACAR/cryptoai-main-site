@@ -5,6 +5,8 @@ The YouTube upload itself is triggered separately (Make scenario), so no webhook
 from __future__ import annotations
 
 import json
+import os
+import re
 import subprocess
 import sys
 import time
@@ -24,24 +26,57 @@ def _verify(url: str, size: int) -> bool:
     return ok
 
 
+def _gh_release(path: Path) -> str:
+    """Upload as a GitHub release asset (works as a public URL only if the repo is public)."""
+    repo = os.environ.get("GITHUB_REPOSITORY", "")
+    if not repo or not os.environ.get("GH_TOKEN"):
+        return ""
+    tag = "academy-media"
+    subprocess.run(["gh", "release", "view", tag, "-R", repo], capture_output=True) .returncode == 0 or \
+        subprocess.run(["gh", "release", "create", tag, "-R", repo, "--prerelease", "-t", "Academy media (temporary)", "-n", "Temporary video files for YouTube uploads."], capture_output=True)
+    name = f"{path.stem}-{int(time.time())}{path.suffix}"
+    tmp = Path("/tmp") / name; tmp.write_bytes(path.read_bytes())
+    r = subprocess.run(["gh", "release", "upload", tag, str(tmp), "-R", repo, "--clobber"], capture_output=True, text=True)
+    print(f"  github-release: rc={r.returncode} err={r.stderr.strip()[:150]!r}", flush=True)
+    return f"https://github.com/{repo}/releases/download/{tag}/{name}" if r.returncode == 0 else ""
+
+
+def _first_url(text: str) -> str:
+    m = re.search(r"https://[^\s\"'<>]+", text or "")
+    return m.group(0) if m else ""
+
+
 def upload(path: Path) -> str:
-    """Public hosting so the YouTube uploader can download the file. Several hosts, each verified."""
+    """Public hosting so the YouTube uploader can download the file. Several hosts, each verified byte-for-byte."""
     size = path.stat().st_size
+    u = _gh_release(path)
+    if u and _verify(u, size):
+        return u
     hosts = [
-        ("uguu", ["curl", "-sS", "-F", f"files[]=@{path}", "https://uguu.se/upload?output=text"]),
-        ("catbox", ["curl", "-sS", "-F", "reqtype=fileupload", "-F", f"fileToUpload=@{path}", "https://catbox.moe/user/api.php"]),
+        ("uguu", ["curl", "-sS", "-F", f"files[]=@{path}", "https://uguu.se/upload?output=text"], 3),
+        ("tmpfiles", ["curl", "-sS", "-F", f"file=@{path}", "https://tmpfiles.org/api/v1/upload"], 2),
+        ("bashupload", ["curl", "-sS", "-T", str(path), f"https://bashupload.com/{path.name}"], 2),
+        ("temp.sh", ["curl", "-sS", "-F", f"file=@{path}", "https://temp.sh/upload"], 2),
+        ("catbox", ["curl", "-sS", "-F", "reqtype=fileupload", "-F", f"fileToUpload=@{path}", "https://catbox.moe/user/api.php"], 1),
         ("litterbox", ["curl", "-sS", "-F", "reqtype=fileupload", "-F", "time=72h", "-F", f"fileToUpload=@{path}",
-                       "https://litterbox.catbox.moe/resources/internals/api.php"]),
-        ("0x0", ["curl", "-sS", "-A", "cryptoai-academy/1.0", "-F", f"file=@{path}", "-F", "expires=72", "https://0x0.st"]),
+                       "https://litterbox.catbox.moe/resources/internals/api.php"], 1),
     ]
-    for name, cmd in hosts:
-        for attempt in range(6 if name == "uguu" else 2):
+    for name, cmd, tries in hosts:
+        for attempt in range(tries):
             r = subprocess.run(cmd, capture_output=True, text=True)
-            out = r.stdout.strip().splitlines()[0] if r.stdout.strip() else ""
-            print(f"  {name}: rc={r.returncode} out={out[:120]!r} err={r.stderr.strip()[:200]!r}", flush=True)
-            if out.startswith("https://") and _verify(out, size):
-                return out
-            time.sleep(20 if name == "uguu" else 4)
+            out = r.stdout.strip()
+            url = ""
+            if name == "tmpfiles":
+                try:
+                    url = json.loads(out)["data"]["url"].replace("http://", "https://").replace("tmpfiles.org/", "tmpfiles.org/dl/")
+                except Exception:
+                    url = ""
+            else:
+                url = _first_url(out)
+            print(f"  {name}: rc={r.returncode} url={url[:90]!r} out={out[:100]!r} err={r.stderr.strip()[:120]!r}", flush=True)
+            if url and _verify(url, size):
+                return url
+            time.sleep(10)
     raise RuntimeError(f"upload failed for {path.name}")
 
 
