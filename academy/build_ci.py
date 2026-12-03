@@ -35,13 +35,13 @@ def upload(path: Path) -> str:
         ("0x0", ["curl", "-sS", "-A", "cryptoai-academy/1.0", "-F", f"file=@{path}", "-F", "expires=72", "https://0x0.st"]),
     ]
     for name, cmd in hosts:
-        for attempt in range(2):
+        for attempt in range(6 if name == "uguu" else 2):
             r = subprocess.run(cmd, capture_output=True, text=True)
             out = r.stdout.strip().splitlines()[0] if r.stdout.strip() else ""
             print(f"  {name}: rc={r.returncode} out={out[:120]!r} err={r.stderr.strip()[:200]!r}", flush=True)
             if out.startswith("https://") and _verify(out, size):
                 return out
-            time.sleep(4)
+            time.sleep(20 if name == "uguu" else 4)
     raise RuntimeError(f"upload failed for {path.name}")
 
 
