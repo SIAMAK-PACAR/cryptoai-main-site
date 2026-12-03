@@ -1,0 +1,366 @@
+{
+ "id": "ep06",
+ "number": 6,
+ "level": "RISK",
+ "title": "Take-profit & R:R",
+ "subtitle": "Why you can be wrong most of the time and still make money",
+ "yt_title": "Risk:Reward Explained: Win Rate vs Profit (Take-Profit Strategy) | Lesson 6 | ریسک به ریوارد",
+ "yt_short_title": "Lose 6 of 10 trades and still profit? | با ۶ ضرر از ۱۰ معامله سود کنی؟ #shorts",
+ "summary_en": "Lesson 6 of the CryptoAI Academy course: take-profit and risk-to-reward. What R:R means, a worked example with numbers, the math of win rate vs reward (how 40% winners at 1:2 still make money), where to place take-profits (before resistance, not at it), taking partial profits and moving the stop to break-even, and the mistakes that destroy R:R.",
+ "summary_fa": "درس ششم دورهٔ آکادمی CryptoAI: حد سود و نسبت ریسک به ریوارد. R:R یعنی چه، یک مثال عددی، ریاضی درصد برد در برابر سود (چطور با ۴۰٪ برد و نسبت ۱ به ۲ هم سود می‌کنی)، حد سود را کجا بگذاریم (قبل از مقاومت، نه روی آن)، سیو سود مرحله‌ای و بردن استاپ به نقطهٔ سربه‌سر، و اشتباه‌هایی که R:R را خراب می‌کنند.",
+ "thumb": {
+  "lines": [
+   "RISK 1",
+   "REWARD 2+"
+  ],
+  "fa": "ریسک به ریوارد چیست؟",
+  "icon": "shield",
+  "color": "up"
+ },
+ "short_scenes": [
+  3
+ ],
+ "short_hook": "Lose 6 of 10 trades and still profit?",
+ "short_hook_fa": "با ۶ ضرر از ۱۰ معامله سود کنی؟",
+ "scenes": [
+  {
+   "type": "title",
+   "chapter": "Intro",
+   "lines": [
+    {
+     "en": "Welcome back to CryptoAI Academy.",
+     "fa": "دوباره به آکادمی CryptoAI خوش آمدی."
+    },
+    {
+     "en": "Lesson six. Today you will see why you can be wrong most of the time, and still make money.",
+     "fa": "درس ششم: امروز می‌بینی چرا می‌توانی بیشتر وقت‌ها اشتباه کنی و باز هم سود کنی."
+    }
+   ]
+  },
+  {
+   "type": "ladder",
+   "chapter": "What is R:R",
+   "heading": "Risk : Reward",
+   "range": [
+    56000,
+    63000
+   ],
+   "price": 58500,
+   "levels": [
+    {
+     "line": 1,
+     "price": 58500,
+     "label": "Entry",
+     "color": "blue"
+    },
+    {
+     "line": 1,
+     "price": 57500,
+     "label": "Stop",
+     "color": "dn",
+     "note": "Risk = 1,000"
+    },
+    {
+     "line": 2,
+     "price": 60500,
+     "label": "Take profit",
+     "color": "up",
+     "note": "Reward = 2,000"
+    }
+   ],
+   "notes": [
+    {
+     "line": 3,
+     "text": "R:R = 1 : 2  (reward is twice the risk)",
+     "color": "acc",
+     "y": 250
+    }
+   ],
+   "lines": [
+    {
+     "en": "Risk to reward compares what you can lose with what you can win.",
+     "fa": "ریسک به ریوارد چیزی که می‌توانی ببازی را با چیزی که می‌توانی ببری مقایسه می‌کند."
+    },
+    {
+     "en": "You enter at fifty eight thousand five hundred, with a stop at fifty seven thousand five hundred. Your risk is one thousand dollars per Bitcoin.",
+     "fa": "روی ۵۸ هزار و ۵۰۰ وارد می‌شوی و استاپ روی ۵۷ هزار و ۵۰۰ است؛ ریسکت هزار دلار برای هر بیت‌کوین است."
+    },
+    {
+     "en": "Your take profit is at sixty thousand five hundred. That is a reward of two thousand dollars.",
+     "fa": "حد سودت روی ۶۰ هزار و ۵۰۰ است؛ یعنی دو هزار دلار سود."
+    },
+    {
+     "en": "So the risk to reward is one to two. The reward is twice the risk.",
+     "fa": "پس نسبت ریسک به ریوارد یک به دو است؛ سود دو برابر ریسک است."
+    }
+   ]
+  },
+  {
+   "type": "number",
+   "chapter": "The math",
+   "heading": "Win rate vs reward",
+   "big": "4 wins × 2  −  6 losses × 1  =  +2",
+   "caption": "10 trades · 40% win rate · R:R 1:2 · still profitable",
+   "tag": "THE MATH THAT MATTERS",
+   "big_color": "up",
+   "pill2": "YOU DON'T NEED TO BE RIGHT MOST OF THE TIME",
+   "lines": [
+    {
+     "en": "Now the most important math in trading.",
+     "fa": "حالا مهم‌ترین ریاضی ترید."
+    },
+    {
+     "en": "Take ten trades, with one to two risk to reward. You win only four, and lose six.",
+     "fa": "ده معامله با نسبت یک به دو در نظر بگیر؛ فقط چهار تا را می‌بری و شش تا را می‌بازی."
+    },
+    {
+     "en": "Four wins times two is plus eight. Six losses times one is minus six. You are still up two units. You don't need to be right most of the time.",
+     "fa": "چهار برد ضرب در دو می‌شود مثبت ۸؛ شش باخت ضرب در یک می‌شود منفی ۶. باز هم دو واحد سودی؛ لازم نیست بیشتر وقت‌ها درست بگویی."
+    }
+   ],
+   "big_size": 86
+  },
+  {
+   "type": "compare",
+   "chapter": "Bad vs good R:R",
+   "heading": "Same 50% win rate, different results",
+   "columns": [
+    {
+     "title": "R:R 2 : 1 (risk 2, win 1)",
+     "color": "dn",
+     "bullets": [
+      "!5 wins × 1 = +5",
+      "!5 losses × 2 = −10",
+      "!Result: −5, even at 50%"
+     ]
+    },
+    {
+     "title": "R:R 1 : 2 (risk 1, win 2)",
+     "color": "up",
+     "bullets": [
+      "5 wins × 2 = +10",
+      "5 losses × 1 = −5",
+      "Result: +5"
+     ]
+    }
+   ],
+   "column_lines": [
+    1,
+    2
+   ],
+   "verdict_line": 3,
+   "verdict": "Aim for at least 1 : 2",
+   "lines": [
+    {
+     "en": "Now compare two traders who both win half their trades.",
+     "fa": "حالا دو تریدر را مقایسه کن که هر دو نصف معامله‌هایشان را می‌برند."
+    },
+    {
+     "en": "The first risks two to make one. Five wins give plus five, five losses give minus ten. He loses money, even at fifty percent.",
+     "fa": "اولی دو ریسک می‌کند تا یک ببرد؛ پنج برد مثبت ۵ و پنج باخت منفی ۱۰ می‌شود. حتی با ۵۰ درصد برد، ضرر می‌کند."
+    },
+    {
+     "en": "The second risks one to make two. Plus ten, minus five. He is up five.",
+     "fa": "دومی یک ریسک می‌کند تا دو ببرد؛ مثبت ۱۰ و منفی ۵. پنج واحد سود دارد."
+    },
+    {
+     "en": "So before every trade, aim for at least one to two.",
+     "fa": "پس قبل از هر معامله، دست‌کم نسبت یک به دو را هدف بگیر."
+    }
+   ]
+  },
+  {
+   "type": "ladder",
+   "chapter": "Where to take profit",
+   "heading": "Where to put the take-profit",
+   "range": [
+    58000,
+    62000
+   ],
+   "price": 58500,
+   "moves": [
+    {
+     "line": 3,
+     "to": 60650,
+     "dur": 2.0,
+     "delay": 0.3
+    },
+    {
+     "line": 3,
+     "to": 60100,
+     "dur": 1.0,
+     "delay": 2.6
+    }
+   ],
+   "levels": [
+    {
+     "line": 1,
+     "price": 61200,
+     "label": "Resistance",
+     "color": "dn"
+    },
+    {
+     "line": 2,
+     "price": 60600,
+     "label": "Take profit (just before it)",
+     "color": "up",
+     "fill_line": 3,
+     "fill_delay": 2.2
+    }
+   ],
+   "notes": [
+    {
+     "line": 4,
+     "text": "Price often turns right before obvious levels",
+     "color": "acc",
+     "y": 250
+    }
+   ],
+   "lines": [
+    {
+     "en": "So where do you put the take profit?",
+     "fa": "پس حد سود را کجا بگذاری؟"
+    },
+    {
+     "en": "Find the next resistance above you. That is where sellers are likely waiting.",
+     "fa": "مقاومت بعدی بالای قیمت را پیدا کن؛ جایی که احتمالاً فروشنده‌ها منتظرند."
+    },
+    {
+     "en": "Put your take profit just before that level, not exactly on it.",
+     "fa": "حد سود را کمی قبل از آن سطح بگذار، نه دقیقاً روی آن."
+    },
+    {
+     "en": "Watch. Price runs up, fills your order, and turns right before resistance.",
+     "fa": "ببین: قیمت بالا می‌رود، سفارشت پر می‌شود و درست قبل از مقاومت برمی‌گردد."
+    },
+    {
+     "en": "This happens a lot, because many sellers wait at the obvious level.",
+     "fa": "این زیاد اتفاق می‌افتد، چون فروشنده‌های زیادی روی سطح واضح منتظرند."
+    }
+   ]
+  },
+  {
+   "type": "points",
+   "chapter": "Partial profits",
+   "heading": "Taking partial profits",
+   "items": [
+    [
+     "TP1: sell half at 1 : 1",
+     "Lock in profit early",
+     "up"
+    ],
+    [
+     "Move the stop to break-even",
+     "The rest of the trade is now risk-free",
+     "acc"
+    ],
+    [
+     "TP2: let the rest run to 1 : 2 or more",
+     "Catch the bigger move",
+     "blue"
+    ]
+   ],
+   "lines": [
+    {
+     "en": "Many pros take profit in parts.",
+     "fa": "خیلی از حرفه‌ای‌ها سود را مرحله‌ای برمی‌دارند."
+    },
+    {
+     "en": "At one to one, they sell half the position and lock in a profit.",
+     "fa": "در نسبت یک به یک، نصف پوزیشن را می‌فروشند و سود را قفل می‌کنند."
+    },
+    {
+     "en": "Then they move the stop up to the entry price, called break even. Now the rest of the trade can't lose.",
+     "fa": "بعد استاپ را تا قیمت ورود بالا می‌آورند، که به آن سربه‌سر می‌گویند؛ حالا بقیهٔ معامله دیگر ضرر نمی‌کند."
+    },
+    {
+     "en": "And they let the second half run to one to two, or further.",
+     "fa": "و نیمهٔ دوم را رها می‌کنند تا به یک به دو یا بیشتر برسد."
+    }
+   ]
+  },
+  {
+   "type": "warning",
+   "chapter": "Mistakes",
+   "heading": "Mistakes that destroy your R:R",
+   "items": [
+    "Closing winners early out of fear",
+    "Letting losers run, hoping",
+    "Taking trades with less than 1 : 1.5"
+   ],
+   "lines": [
+    {
+     "en": "Three mistakes destroy risk to reward.",
+     "fa": "سه اشتباه نسبت ریسک به ریوارد را نابود می‌کند."
+    },
+    {
+     "en": "One. Closing winners too early, out of fear. Your two to one becomes a half to one.",
+     "fa": "یک: بستن زودهنگام معاملهٔ سودده از ترس؛ دو به یکِ تو می‌شود نیم به یک."
+    },
+    {
+     "en": "Two. Letting losers run, and hoping. Your one unit loss becomes three.",
+     "fa": "دو: رها کردن معاملهٔ ضررده با امید؛ ضرر یک واحدی می‌شود سه واحد."
+    },
+    {
+     "en": "Three. Taking trades where the reward is smaller than the risk. Skip them. There is always another trade.",
+     "fa": "سه: گرفتن معامله‌هایی که سودشان از ریسکشان کمتر است. ردشان کن؛ همیشه معاملهٔ دیگری هست."
+    }
+   ]
+  },
+  {
+   "type": "points",
+   "chapter": "Recap",
+   "heading": "Recap",
+   "items": [
+    [
+     "R:R = possible loss vs possible win",
+     "Aim for at least 1 : 2",
+     "acc"
+    ],
+    [
+     "Take profit before resistance",
+     "Not exactly on the obvious level",
+     "up"
+    ],
+    [
+     "Partial profits + break-even stop",
+     "Protect gains, let the rest run",
+     "blue"
+    ]
+   ],
+   "lines": [
+    {
+     "en": "Quick recap.",
+     "fa": "جمع‌بندی سریع:"
+    },
+    {
+     "en": "Risk to reward compares your possible loss and win. Aim for at least one to two.",
+     "fa": "ریسک به ریوارد ضرر و سود احتمالی را مقایسه می‌کند؛ دست‌کم یک به دو را هدف بگیر."
+    },
+    {
+     "en": "Put the take profit just before resistance, not on it.",
+     "fa": "حد سود را کمی قبل از مقاومت بگذار، نه روی آن."
+    },
+    {
+     "en": "Take partial profits, move the stop to break even, and let the rest run.",
+     "fa": "سود را مرحله‌ای بردار، استاپ را به سربه‌سر ببر و بگذار بقیه ادامه دهد."
+    }
+   ]
+  },
+  {
+   "type": "outro",
+   "chapter": "Next lesson",
+   "next": "Lesson 7: Position size & the 1% rule",
+   "lines": [
+    {
+     "en": "Next lesson: position size, and the one percent rule. Exactly how much to buy, with a simple calculator.",
+     "fa": "درس بعد: حجم معامله و قانون یک درصد؛ دقیقاً چقدر بخری، با یک ماشین‌حساب ساده."
+    },
+    {
+     "en": "Subscribe so you don't miss it. This is education, not financial advice.",
+     "fa": "سابسکرایب کن تا جا نمانی. این آموزش است، نه توصیهٔ مالی."
+    }
+   ]
+  }
+ ]
+}

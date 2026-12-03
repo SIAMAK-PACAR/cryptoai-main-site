@@ -351,7 +351,8 @@ def sc_number(im, c, t):
         col = COL.get(c.sc.get("big_color", "txt"), TXT)
         def num(ov):
             dd = ImageDraw.Draw(ov)
-            dd.text((s(x0), s(430)), txt, font=F("InterDisplay-Black.otf", 140), fill=col)
+            fb_ = F("InterDisplay-Black.otf", c.sc.get("big_size", 140))
+            dd.text((s(x0), s(430)), txt, font=fb_, fill=col)
             dd.text((s(x0 + 6), s(610)), c.sc.get("caption", ""), font=F("Inter-Regular.otf", 30), fill=MUTE)
         fade(im, num, appear(t, c.L(1)))
     if len(c.starts) > 2:
@@ -578,7 +579,8 @@ def sc_ladder(im, c, t):
     Y = lambda v: s(bot - (v - lo) / (hi - lo) * (bot - top))
     d = ImageDraw.Draw(im)
     d.rounded_rectangle((s(110), s(top - 30), s(1810), s(bot + 30)), radius=s(16), fill=PANEL)
-    nst = next((n for n in (6, 8, 5, 4, 10, 6) if ((hi - lo) / n) % 250 == 0), 6)
+    nst = next((n for n in (6, 7, 8, 5, 4, 10) if ((hi - lo) / n) % 500 == 0), None) or \
+        next((n for n in (6, 8, 5, 4, 10, 6) if ((hi - lo) / n) % 250 == 0), 6)
     step = (hi - lo) / nst
     for k in range(nst + 1):
         v = lo + step * k; y = Y(v)
