@@ -1,30 +1,27 @@
 voice: en-US-AndrewMultilingualNeural
-rendering ep06: 185.3s
+rendering ep06: 185.6s
 {
  "id": "ep06",
- "duration": 185.3,
- "chapters": "0:00 Intro\n0:10 What is R:R\n0:35 The math\n0:56 Bad vs good R:R\n1:23 Where to take profit\n1:46 Partial profits\n2:06 Mistakes\n2:30 Recap\n2:48 Next lesson",
- "long_bytes": 4178788,
- "short_bytes": 450782
+ "duration": 185.6,
+ "chapters": "0:00 Intro\n0:10 What is R:R\n0:36 The math\n0:57 Bad vs good R:R\n1:23 Where to take profit\n1:47 Partial profits\n2:06 Mistakes\n2:31 Recap\n2:49 Next lesson",
+ "long_bytes": 4151890,
+ "short_bytes": 450837
 }
-  uguu: rc=6 out='' err='curl: (6) Could not resolve host: uguu.se'
-  uguu: rc=6 out='' err='curl: (6) Could not resolve host: uguu.se'
-  uguu: rc=6 out='' err='curl: (6) Could not resolve host: uguu.se'
-  uguu: rc=6 out='' err='curl: (6) Could not resolve host: uguu.se'
-  uguu: rc=6 out='' err='curl: (6) Could not resolve host: uguu.se'
-  uguu: rc=6 out='' err='curl: (6) Could not resolve host: uguu.se'
-  catbox: rc=0 out='Invalid uploader' err=''
-  catbox: rc=0 out='Invalid uploader' err=''
-  litterbox: rc=0 out='<!doctype html><html lang="en"><meta charset="UTF-8"><meta content="nofollow,noarchive,noindex" name="robots"><title>500' err=''
-  litterbox: rc=0 out='<!doctype html><html lang="en"><meta charset="UTF-8"><meta content="nofollow,noarchive,noindex" name="robots"><title>500' err=''
-  0x0: rc=0 out='uploads disabled because it’s been almost nothing but AI botnet spam for the past few months. will be back with a few ch' err=''
-  0x0: rc=0 out='uploads disabled because it’s been almost nothing but AI botnet spam for the past few months. will be back with a few ch' err=''
-Traceback (most recent call last):
-  File "/home/runner/work/cryptoai-main-site/cryptoai-main-site/academy/build_ci.py", line 79, in <module>
-    main()
-  File "/home/runner/work/cryptoai-main-site/cryptoai-main-site/academy/build_ci.py", line 68, in main
-    meta["long_url"] = upload(ROOT / "out" / f"{ep}-long.mp4")
-                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/cryptoai-main-site/cryptoai-main-site/academy/build_ci.py", line 45, in upload
-    raise RuntimeError(f"upload failed for {path.name}")
-RuntimeError: upload failed for ep06-long.mp4
+  github-release: rc=0 err=''
+  verify https://github.com/SIAMAK-PACAR/cryptoai-main-site/releases/download/academy-media/ep06-long-1796290483.mp4: 200 application/octet-stream ok=True
+  github-release: rc=0 err=''
+  verify https://github.com/SIAMAK-PACAR/cryptoai-main-site/releases/download/academy-media/ep06-short-1796290485.mp4: 200 application/octet-stream ok=True
+  github-release: rc=0 err=''
+  verify https://github.com/SIAMAK-PACAR/cryptoai-main-site/releases/download/academy-media/ep06-thumb-1796290487.jpg: 200 application/octet-stream ok=True
+{
+ "id": "ep06",
+ "duration": 185.6,
+ "chapters": "0:00 Intro\n0:10 What is R:R\n0:36 The math\n0:57 Bad vs good R:R\n1:23 Where to take profit\n1:47 Partial profits\n2:06 Mistakes\n2:31 Recap\n2:49 Next lesson",
+ "long_bytes": 4151890,
+ "short_bytes": 450837,
+ "long_url": "https://github.com/SIAMAK-PACAR/cryptoai-main-site/releases/download/academy-media/ep06-long-1796290483.mp4",
+ "short_url": "https://github.com/SIAMAK-PACAR/cryptoai-main-site/releases/download/academy-media/ep06-short-1796290485.mp4",
+ "thumb_url": "https://github.com/SIAMAK-PACAR/cryptoai-main-site/releases/download/academy-media/ep06-thumb-1796290487.jpg",
+ "built_at": "2026-12-03T09:34:48+00:00",
+ "published": false
+}
