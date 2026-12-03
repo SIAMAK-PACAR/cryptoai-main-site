@@ -1,12 +1,16 @@
 voice: en-US-AndrewMultilingualNeural
-rendering ep06: 183.2s
+rendering ep06: 185.3s
 {
  "id": "ep06",
- "duration": 183.2,
- "chapters": "0:00 Intro\n0:10 What is R:R\n0:35 The math\n0:55 Bad vs good R:R\n1:21 Where to take profit\n1:44 Partial profits\n2:04 Mistakes\n2:28 Recap\n2:46 Next lesson",
- "long_bytes": 4146341,
- "short_bytes": 449612
+ "duration": 185.3,
+ "chapters": "0:00 Intro\n0:10 What is R:R\n0:35 The math\n0:56 Bad vs good R:R\n1:23 Where to take profit\n1:46 Partial profits\n2:06 Mistakes\n2:30 Recap\n2:48 Next lesson",
+ "long_bytes": 4178788,
+ "short_bytes": 450782
 }
+  uguu: rc=6 out='' err='curl: (6) Could not resolve host: uguu.se'
+  uguu: rc=6 out='' err='curl: (6) Could not resolve host: uguu.se'
+  uguu: rc=6 out='' err='curl: (6) Could not resolve host: uguu.se'
+  uguu: rc=6 out='' err='curl: (6) Could not resolve host: uguu.se'
   uguu: rc=6 out='' err='curl: (6) Could not resolve host: uguu.se'
   uguu: rc=6 out='' err='curl: (6) Could not resolve host: uguu.se'
   catbox: rc=0 out='Invalid uploader' err=''
