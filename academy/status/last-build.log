@@ -1,28 +1,26 @@
 voice: en-US-AndrewMultilingualNeural
-rendering ep05: 199.9s
-  ep05-long.mp4: 4730234 bytes > limit, re-encoding smaller
+rendering ep06: 183.2s
 {
- "id": "ep05",
- "duration": 199.9,
- "chapters": "0:00 Intro\n0:09 Why\n0:26 The rule\n0:49 On the chart\n1:09 Example\n1:38 Buffer\n2:00 Stop hunts\n2:24 Never\n2:46 Recap\n3:05 Next lesson",
- "long_bytes": 3970283,
- "short_bytes": 437428
+ "id": "ep06",
+ "duration": 183.2,
+ "chapters": "0:00 Intro\n0:10 What is R:R\n0:35 The math\n0:55 Bad vs good R:R\n1:21 Where to take profit\n1:44 Partial profits\n2:04 Mistakes\n2:28 Recap\n2:46 Next lesson",
+ "long_bytes": 4146341,
+ "short_bytes": 449612
 }
-  uguu: rc=0 out='https://n.uguu.se/lyuCbAUEuhFh.mp4' err=''
-  verify https://n.uguu.se/lyuCbAUEuhFh.mp4: 200 video/mp4 ok=True
-  uguu: rc=0 out='https://d.uguu.se/cfcWqOVXiyzz.mp4' err=''
-  verify https://d.uguu.se/cfcWqOVXiyzz.mp4: 200 video/mp4 ok=True
-  uguu: rc=0 out='https://d.uguu.se/dMPChaQjFvgn.jpg' err=''
-  verify https://d.uguu.se/dMPChaQjFvgn.jpg: 200 image/jpeg ok=True
-{
- "id": "ep05",
- "duration": 199.9,
- "chapters": "0:00 Intro\n0:09 Why\n0:26 The rule\n0:49 On the chart\n1:09 Example\n1:38 Buffer\n2:00 Stop hunts\n2:24 Never\n2:46 Recap\n3:05 Next lesson",
- "long_bytes": 3970283,
- "short_bytes": 437428,
- "long_url": "https://n.uguu.se/lyuCbAUEuhFh.mp4",
- "short_url": "https://d.uguu.se/cfcWqOVXiyzz.mp4",
- "thumb_url": "https://d.uguu.se/dMPChaQjFvgn.jpg",
- "built_at": "2026-12-02T09:10:39+00:00",
- "published": false
-}
+  uguu: rc=6 out='' err='curl: (6) Could not resolve host: uguu.se'
+  uguu: rc=6 out='' err='curl: (6) Could not resolve host: uguu.se'
+  catbox: rc=0 out='Invalid uploader' err=''
+  catbox: rc=0 out='Invalid uploader' err=''
+  litterbox: rc=0 out='<!doctype html><html lang="en"><meta charset="UTF-8"><meta content="nofollow,noarchive,noindex" name="robots"><title>500' err=''
+  litterbox: rc=0 out='<!doctype html><html lang="en"><meta charset="UTF-8"><meta content="nofollow,noarchive,noindex" name="robots"><title>500' err=''
+  0x0: rc=0 out='uploads disabled because it’s been almost nothing but AI botnet spam for the past few months. will be back with a few ch' err=''
+  0x0: rc=0 out='uploads disabled because it’s been almost nothing but AI botnet spam for the past few months. will be back with a few ch' err=''
+Traceback (most recent call last):
+  File "/home/runner/work/cryptoai-main-site/cryptoai-main-site/academy/build_ci.py", line 79, in <module>
+    main()
+  File "/home/runner/work/cryptoai-main-site/cryptoai-main-site/academy/build_ci.py", line 68, in main
+    meta["long_url"] = upload(ROOT / "out" / f"{ep}-long.mp4")
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/cryptoai-main-site/cryptoai-main-site/academy/build_ci.py", line 45, in upload
+    raise RuntimeError(f"upload failed for {path.name}")
+RuntimeError: upload failed for ep06-long.mp4
