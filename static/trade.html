@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0a0e13">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="CryptoAI Trade">
+<title>CryptoAI ترید تمرینی</title>
+<link rel="manifest" href="/static/trade-manifest.json"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Vazirmatn:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE: calm, exact trading terminal for learners — numbers first, no noise
+   IDEA: a real exchange screen with an instructor's margin note beside every risky choice
+   PICTURE: the live candle chart with your own entry and liquidation lines drawn on it
+   COLOUR and TYPE: deep night ground, green up / red down, one blue accent, amber for danger; Vazirmatn + Inter tabular numbers
+   LAYOUT: phone = three tabs (markets, trade, positions); desktop = markets | chart | order ticket, positions below */
+:root{color-scheme:light dark;--bg:light-dark(#eef1f5,#0a0e13);--card:light-dark(#fff,#111821);--card2:light-dark(#f4f6f9,#0c121a);--line:light-dark(#dde3ea,#1d2733);--ink:light-dark(#0d1420,#e8eef6);--mute:light-dark(#596476,#8794a6);--up:light-dark(#05906a,#1fc48b);--dn:light-dark(#d1243a,#f04b5d);--ac:light-dark(#2350f5,#5d84ff);--wr:light-dark(#b86200,#f5a524)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.55 Vazirmatn,Inter,system-ui,sans-serif;overflow-x:clip;padding-bottom:calc(76px + env(safe-area-inset-bottom))}
+.n{font-family:Inter,system-ui,sans-serif;font-variant-numeric:tabular-nums;direction:ltr;unicode-bidi:isolate;white-space:nowrap}
+.up{color:var(--up)}.dn{color:var(--dn)}.wr{color:var(--wr)}
+button{font:inherit;color:inherit;cursor:pointer;border:0;background:none}
+button:focus-visible,input:focus-visible{outline:2px solid var(--ac);outline-offset:2px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body data-v="tr">
+
+<style>
+.top{display:flex;align-items:center;gap:12px;flex-wrap:wrap;padding:calc(10px + env(safe-area-inset-top)) max(4vw,14px) 10px;border-bottom:1px solid var(--line);background:var(--card)}
+.brand{display:flex;align-items:center;gap:10px;margin-inline-end:auto}
+.logo{width:34px;height:34px;border-radius:10px;background:linear-gradient(135deg,var(--ac),var(--up));display:grid;place-items:center;color:#fff;font:800 15px Inter}
+.brand b{font-size:17px;display:block;line-height:1.1}.brand small{color:var(--mute);font-size:13px}
+.eq{text-align:start}.eq small{display:block;color:var(--mute);font-size:13px}.eq b{font-size:19px}
+.badge{font-size:13px;padding:4px 10px;border-radius:99px;border:1px solid var(--line);color:var(--mute);display:flex;align-items:center;gap:6px}
+.badge i{width:8px;height:8px;border-radius:50%;background:var(--wr)}.badge.live i{background:var(--up);box-shadow:0 0 0 4px color-mix(in srgb,var(--up) 25%,transparent)}
+.rst{font-size:13px;padding:8px 12px;border-radius:10px;border:1px solid var(--line);min-height:40px}
+</style>
+<header class="top">
+  <div class="brand"><div class="logo">AI</div><div><b>CryptoAI Academy</b><small>ترید تمرینی — پول مجازی، قیمت واقعی</small></div></div>
+  <div class="eq"><small>دارایی کل</small><b class="n" id="eq">10,000.00</b></div>
+  <div class="eq"><small>سود/زیان باز</small><b class="n" id="up">0.00</b></div>
+  <span class="badge" id="feed"><i></i><span>در حال اتصال…</span></span>
+  <button class="rst" id="rst">شروع دوباره</button>
+</header>
+
+<style>
+.app{display:grid;gap:12px;padding:12px max(3vw,10px);max-width:1440px;margin:0 auto}
+@media(min-width:1000px){body{padding-bottom:0}.app{grid-template-columns:230px minmax(0,1fr) 330px}#mk{grid-row:span 2}#ps{grid-column:2/4}#bn{display:none}}
+@media(max-width:999px){body[data-v=mk] #ch,body[data-v=mk] #od,body[data-v=mk] #ps,body[data-v=tr] #mk,body[data-v=tr] #ps,body[data-v=ps] #mk,body[data-v=ps] #ch,body[data-v=ps] #od{display:none}}
+.mr{display:grid;grid-template-columns:34px minmax(0,1fr) auto;gap:4px 10px;align-items:center;width:100%;padding:10px 12px;border-bottom:1px solid var(--line);text-align:start;min-height:58px}
+.mr:last-child{border-bottom:0}.mr[aria-pressed=true]{background:var(--card2);box-shadow:inset -3px 0 0 var(--ac)}
+.ic{width:34px;height:34px;border-radius:50%;background:var(--h);color:#fff;display:grid;place-items:center;font:700 13px Inter;grid-row:span 2}
+.mr b{font:600 15px Inter}.mr small{color:var(--mute);font-size:13px}.mp{text-align:end;font-weight:600}.mc{text-align:end;font-size:13px;grid-column:3}
+.mh{padding:12px;font-weight:600;border-bottom:1px solid var(--line)}
+</style>
+<main class="app">
+<aside id="mk" class="card"><div class="mh">بازارها <small style="color:var(--mute);font-weight:400">— USDT</small></div><div id="mkl"></div></aside>
+
+<style>
+#ch{padding:12px;display:flex;flex-direction:column}
+.chh{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 14px;margin-bottom:8px}
+.chh h1{font:700 18px Inter;margin:0}.chp{font:700 clamp(24px,4vw,32px)/1.1 Inter}.chc{font-size:15px;font-weight:600}
+.cd{flex-basis:100%;font-size:14px;color:var(--mute);display:flex;align-items:center;gap:8px}.cd b{font:700 16px Inter;color:var(--ink);background:var(--card2);border:1px solid var(--line);border-radius:8px;padding:2px 8px}
+.cd i{flex:1;max-width:220px;height:5px;border-radius:9px;background:var(--line);overflow:hidden}.cd i u{display:block;height:100%;background:var(--ac)}
+.tfs{display:flex;gap:4px;margin-inline-start:auto}.tfs button{padding:6px 10px;border-radius:8px;font:600 13px Inter;color:var(--mute);min-height:36px}
+.tfs button[aria-pressed=true]{background:var(--card2);color:var(--ink);box-shadow:inset 0 0 0 1px var(--line)}
+.fig{position:relative;min-height:340px;flex:1;direction:ltr}.fig>canvas{position:absolute;inset:0;width:100%;height:100%}
+.note{font-size:13px;color:var(--mute);margin:8px 0 0}
+</style>
+<section id="ch" class="card">
+  <div class="chh"><h1 id="sym">BTC/USDT</h1><span class="chp n" id="cp">—</span><span class="chc n" id="cc"></span><span class="cd" id="cd"></span>
+    <div class="tfs" id="tfs"><button data-tf="1m">1m</button><button data-tf="5m">5m</button><button data-tf="15m">15m</button><button data-tf="1h">1h</button></div></div>
+  <div class="fig"><canvas id="cv" aria-label="نمودار شمعی قیمت"></canvas></div>
+  <p class="note" id="cnote">خط آبی = قیمت ورود تو، خط نارنجی = قیمت لیکوییدیشن. هر پوزیشنی باز کنی روی نمودار می‌بینی.</p>
+</section>
+
+<style>
+#od{padding:12px;display:flex;flex-direction:column;gap:10px}
+.seg{display:grid;grid-auto-flow:column;grid-auto-columns:1fr;background:var(--card2);border-radius:10px;padding:3px;border:1px solid var(--line)}
+.seg button{padding:8px;border-radius:8px;font-weight:600;color:var(--mute);min-height:40px}.seg button[aria-pressed=true]{background:var(--card);color:var(--ink);box-shadow:0 1px 3px #0003}
+.sd{display:grid;grid-template-columns:1fr 1fr;gap:8px}.sd button{padding:10px;border-radius:10px;font-weight:700;min-height:44px;border:1px solid var(--line);color:var(--mute)}
+.sd button[data-s=long][aria-pressed=true],.sd button[data-s=buy][aria-pressed=true]{background:var(--up);color:#fff;border-color:var(--up)}
+.sd button[data-s=short][aria-pressed=true],.sd button[data-s=sell][aria-pressed=true]{background:var(--dn);color:#fff;border-color:var(--dn)}
+.lv{display:flex;justify-content:space-between;align-items:center;font-weight:600}.lv b{font:700 20px Inter}
+input[type=range]{width:100%;accent-color:var(--ac);height:28px}
+.chips{display:flex;gap:6px;flex-wrap:wrap}.chips button{flex:1;padding:6px 4px;border-radius:8px;border:1px solid var(--line);font:600 13px Inter;min-height:36px;color:var(--mute)}
+.chips button[aria-pressed=true]{border-color:var(--ac);color:var(--ac)}
+.fld label{display:block;font-size:13px;color:var(--mute);margin-bottom:3px}
+.fld input{width:100%;padding:10px 12px;border-radius:10px;border:1px solid var(--line);background:var(--card2);color:var(--ink);font:16px Inter,Vazirmatn,sans-serif;direction:ltr;text-align:left;min-height:44px}
+.r2{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.sum{margin:0;display:grid;gap:4px;font-size:14px}.sum div{display:flex;justify-content:space-between;gap:8px}.sum dt{color:var(--mute)}.sum dd{margin:0;font-weight:600}
+.risk{border-radius:12px;padding:10px 12px;background:var(--card2);border:1px solid var(--line);font-size:14px}
+.bar{height:6px;border-radius:9px;background:var(--line);overflow:hidden;margin-bottom:8px}.bar i{display:block;height:100%;border-radius:9px;transition:width .3s}
+.risk p{margin:0}.risk small{display:block;color:var(--mute);margin-top:4px;font-size:13px}
+.go{padding:13px;border-radius:12px;font-weight:800;color:#fff;min-height:50px;font-size:16px}.go.long,.go.buy{background:var(--up)}.go.short,.go.sell{background:var(--dn)}
+.av{font-size:13px;color:var(--mute);display:flex;justify-content:space-between}
+</style>
+<section id="od" class="card">
+  <div class="seg" id="mode"><button data-m="fut">فیوچرز (لوریج)</button><button data-m="spot">اسپات</button></div>
+  <div id="fut" style="display:contents">
+    <div class="sd" id="side"><button data-s="long">لانگ ▲</button><button data-s="short">شورت ▼</button></div>
+    <div class="lv"><span>لوریج</span><b class="n" id="levv">10x</b></div>
+    <input type="range" id="lev" min="1" max="125" step="1" value="10" aria-label="لوریج">
+    <div class="chips" id="levc"><button data-l="2">2x</button><button data-l="5">5x</button><button data-l="10">10x</button><button data-l="20">20x</button><button data-l="50">50x</button><button data-l="100">100x</button></div>
+    <div class="seg" id="otype"><button data-o="market">مارکت</button><button data-o="limit">لیمیت</button></div>
+    <div class="fld" id="pxf"><label for="px">قیمت لیمیت (USDT)</label><input id="px" inputmode="decimal" autocomplete="off"></div>
+    <div class="fld"><label for="mg">مارجین (USDT)</label><input id="mg" inputmode="decimal" value="100" autocomplete="off"></div>
+    <div class="chips" id="pct"><button data-p="10">10%</button><button data-p="25">25%</button><button data-p="50">50%</button><button data-p="100">100%</button></div>
+    <div class="r2"><div class="fld"><label for="tp">حد سود (TP)</label><input id="tp" inputmode="decimal" placeholder="اختیاری"></div><div class="fld"><label for="sl">حد ضرر (SL)</label><input id="sl" inputmode="decimal" placeholder="اختیاری"></div></div>
+    <dl class="sum" id="fsum"></dl>
+    <div class="risk"><div class="bar"><i id="rb"></i></div><p id="rt"></p><small>قانون حرفه‌ای‌ها: در هر معامله فقط ۱ تا ۲ درصد کل حساب را ریسک کن و حد ضرر را قبل از قیمت لیکویید بگذار.</small></div>
+  </div>
+  <div id="spot" style="display:none;flex-direction:column;gap:10px">
+    <div class="sd" id="sside"><button data-s="buy">خرید</button><button data-s="sell">فروش</button></div>
+    <div class="fld"><label for="sa" id="sal">مبلغ خرید (USDT)</label><input id="sa" inputmode="decimal" value="100" autocomplete="off"></div>
+    <div class="chips" id="spct"><button data-p="10">10%</button><button data-p="25">25%</button><button data-p="50">50%</button><button data-p="100">100%</button></div>
+    <dl class="sum" id="ssum"></dl>
+    <div class="risk"><p>اسپات یعنی خودِ کوین را می‌خری، بدون لوریج و بدون لیکوییدیشن. ریسکش فقط به اندازهٔ افت قیمت است.</p></div>
+  </div>
+  <div class="av"><span>موجودی آزاد</span><span class="n" id="avl"></span></div>
+  <button class="go long" id="go">باز کردن لانگ</button>
+</section>
+
+<style>
+#ps{padding:12px}
+.st{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:8px;margin-bottom:12px}
+.st div{background:var(--card2);border:1px solid var(--line);border-radius:12px;padding:8px 12px}.st small{display:block;color:var(--mute);font-size:13px}.st b{font-size:17px}
+.tabs{display:flex;gap:4px;border-bottom:1px solid var(--line);margin-bottom:10px;overflow-x:auto}
+.tabs button{padding:10px 12px;font-weight:600;color:var(--mute);border-bottom:2px solid transparent;white-space:nowrap;min-height:44px}.tabs button[aria-pressed=true]{color:var(--ink);border-color:var(--ac)}
+.pls{display:grid;gap:10px;grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr))}
+.pc{border:1px solid var(--line);border-radius:12px;padding:10px 12px;background:var(--card2)}
+.ph{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:6px}.ph b{font:700 15px Inter}
+.tag{font-size:13px;padding:1px 8px;border-radius:6px;font-weight:600}.tag.long,.tag.buy{background:color-mix(in srgb,var(--up) 16%,transparent);color:var(--up)}.tag.short,.tag.sell{background:color-mix(in srgb,var(--dn) 16%,transparent);color:var(--dn)}
+.ph .pn{margin-inline-start:auto;font-weight:700;font-size:16px}
+.pg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px 10px;margin:0;font-size:14px}.pg dt{color:var(--mute);font-size:13px}.pg dd{margin:0;font-weight:600}
+.pf{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-top:8px;font-size:13px;color:var(--mute);flex-wrap:wrap}
+.cb{padding:8px 14px;border-radius:9px;border:1px solid var(--line);background:var(--card);font-weight:600;min-height:40px;color:var(--ink)}
+.empty{color:var(--mute);padding:24px 8px;text-align:center}
+table{width:100%;border-collapse:collapse;font-size:14px}th{text-align:start;color:var(--mute);font-weight:600;font-size:13px;padding:6px;border-bottom:1px solid var(--line)}td{padding:7px 6px;border-bottom:1px solid var(--line)}
+.inst{font-size:13px;color:var(--mute);margin:14px 0 0;border-top:1px solid var(--line);padding-top:10px}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mute)}.stack td:empty{display:none}}
+</style>
+<section id="ps" class="card">
+  <div class="st" id="st"></div>
+  <div class="tabs" id="tabs"><button data-t="pos">پوزیشن‌ها</button><button data-t="ord">سفارش‌های باز</button><button data-t="spot">کیف پول اسپات</button><button data-t="hist">تاریخچه</button></div>
+  <div id="pl"></div>
+  <p class="inst">نصب روی گوشی: آیفون ← در Safari دکمهٔ Share و بعد «Add to Home Screen». اندروید ← در Chrome منوی ⋮ و بعد «Add to Home screen». همه‌چیز روی همین دستگاه ذخیره می‌شود.</p>
+</section>
+</main>
+
+<style>
+#bn{position:fixed;inset:auto 0 0;display:grid;grid-template-columns:repeat(3,1fr);background:var(--card);border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom);z-index:5}
+#bn button{padding:10px 4px;font-weight:600;color:var(--mute);min-height:58px;display:flex;flex-direction:column;align-items:center;gap:2px;font-size:13px}
+#bn svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2}#bn button[aria-pressed=true]{color:var(--ac)}
+#bn em{font-style:normal;background:var(--ac);color:#fff;border-radius:99px;padding:0 6px;font:600 11px/16px Inter;margin-inline-start:4px}
+#toast{position:fixed;inset-inline:0;bottom:calc(90px + env(safe-area-inset-bottom));margin:auto;width:max-content;max-width:92vw;background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:12px;font-weight:600;opacity:0;transform:translateY(10px);transition:.25s;pointer-events:none;z-index:9}
+#toast.on{opacity:1;transform:none}
+#dlg{position:fixed;inset:0;background:#0009;display:none;place-items:center;padding:16px;z-index:10}#dlg.on{display:grid}
+#dlg>div{background:var(--card);border-radius:16px;padding:20px;max-width:440px;width:100%;border:1px solid var(--line)}
+#dlg h2{margin:0 0 8px;font-size:20px}#dlg ul{padding-inline-start:20px;margin:10px 0}#dlg .bt{display:flex;gap:8px;margin-top:14px}#dlg .bt button{flex:1;padding:12px;border-radius:10px;font-weight:700;min-height:46px;border:1px solid var(--line)}#dlg .bt .pr{background:var(--ac);color:#fff;border-color:var(--ac)}
+</style>
+<nav id="bn">
+  <button data-v="mk"><svg viewBox="0 0 24 24"><path d="M4 19V9m6 10V5m6 14v-7m4 7H2"/></svg>بازارها</button>
+  <button data-v="tr"><svg viewBox="0 0 24 24"><path d="M3 17l6-6 4 4 8-8M15 7h6v6"/></svg>ترید</button>
+  <button data-v="ps"><svg viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="14" rx="3"/><path d="M3 10h18M8 6V4h8v2"/></svg><span>پوزیشن‌ها<em id="pcnt" hidden>0</em></span></button>
+</nav>
+<div id="toast" role="status" aria-live="polite"></div>
+<div id="dlg" role="dialog" aria-modal="true"><div id="dlgb"></div></div>
+
+<script>
+{
+const $=s=>document.querySelector(s);
+const SY=['BTC','ETH','SOL','BNB','XRP','DOGE'];
+const NAME={BTC:'Bitcoin',ETH:'Ethereum',SOL:'Solana',BNB:'BNB',XRP:'XRP',DOGE:'Dogecoin'};
+const HUE={BTC:'#f7931a',ETH:'#627eea',SOL:'#9945ff',BNB:'#d9a514',XRP:'#0a8fc7',DOGE:'#b59a2c'};
+const VOL={BTC:1,ETH:1.2,SOL:1.6,BNB:1,XRP:1.4,DOGE:1.7};
+const SEED={BTC:91500,ETH:3050,SOL:138,BNB:880,XRP:2.05,DOGE:0.155};
+const TF={'1m':60,'5m':300,'15m':900,'1h':3600};
+const FT=0.0005,FM=0.0002,MMR=0.005,START=10000,KEY='cai-paper-v1';
+const WHY={close:'بستن دستی',liq:'لیکویید',tp:'حد سود',sl:'حد ضرر',buy:'خرید',sell:'فروش'};
+const def=()=>({usdt:START,spot:{},pos:[],ord:[],hist:[],sym:'BTC',tf:'1m',mode:'fut',side:'long',sside:'buy',lev:10,otype:'market',pt:'pos',id:1,lp:null});
+let S=def();
+try{const j=JSON.parse(localStorage.getItem(KEY)||'null');if(j&&typeof j.usdt==='number')S=Object.assign(def(),j)}catch(e){}
+const save=()=>{S.lp={};SY.forEach(s=>S.lp[s]=P[s].p);try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}};
+const P={};SY.forEach(s=>{const p=(S.lp&&S.lp[s])||SEED[s];P[s]={p,o:p*(1+(Math.random()-.5)*.05)}});
+const C={};let live=false;
+
+const rn=()=>{let u=0,v=0;while(!u)u=Math.random();while(!v)v=Math.random();return Math.sqrt(-2*Math.log(u))*Math.cos(2*Math.PI*v)};
+const dp=p=>p>=10?2:p>=1?4:p>=.01?5:7;
+const fp=p=>Number(p).toLocaleString('en-US',{minimumFractionDigits:dp(p),maximumFractionDigits:dp(p)});
+const fu=(v,sg)=>(sg&&v>0?'+':'')+Number(v).toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2});
+const fq=q=>Number(q).toLocaleString('en-US',{maximumFractionDigits:q>=100?2:q>=1?4:6});
+const pc=v=>(v>0?'+':'')+v.toFixed(2)+'%';
+const cls=v=>v>0?'up':v<0?'dn':'';
+const num=sel=>{const v=($(sel).value||'').replace(/[۰-۹]/g,d=>'۰۱۲۳۴۵۶۷۸۹'.indexOf(d)).replace(/[٫]/g,'.').replace(/,/g,'');return parseFloat(v)};
+const esc=t=>String(t).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+
+/* ---------- candles ---------- */
+function gen(s,tf){const sec=TF[tf],n=180,now=Math.floor(Date.now()/1000/sec)*sec,vol=.00013*VOL[s]*Math.sqrt(sec);let p=P[s].p;const a=[];
+  for(let i=0;i<n;i++){const c=p,o=c*Math.exp(-rn()*vol),h=Math.max(o,c)*(1+Math.abs(rn())*vol*.45),l=Math.min(o,c)*(1-Math.abs(rn())*vol*.45);a.unshift({t:now-i*sec,o,h,l,c});p=o}return a}
+async function load(s,tf){const k=s+'|'+tf;if(C[k])return;
+  if(live){try{const r=await fetch(`https://data-api.binance.vision/api/v3/klines?symbol=${s}USDT&interval=${tf}&limit=180`);if(!r.ok)throw 0;const a=await r.json();C[k]=a.map(x=>({t:x[0]/1000,o:+x[1],h:+x[2],l:+x[3],c:+x[4]}));return}catch(e){}}
+  C[k]=gen(s,tf)}
+function tick(s,p){if(!(p>0))return;P[s].p=p;const now=Date.now()/1000;
+  for(const tf in TF){const a=C[s+'|'+tf];if(!a||!a.length)continue;const sec=TF[tf],b=Math.floor(now/sec)*sec,l=a[a.length-1];
+    if(b>l.t){a.push({t:b,o:l.c,h:Math.max(l.c,p),l:Math.min(l.c,p),c:p});if(a.length>400)a.shift()}else{l.c=p;if(p>l.h)l.h=p;if(p<l.l)l.l=p}}}
+
+/* ---------- feed ---------- */
+async function boot(){
+  try{const ctl=new AbortController();const tm=setTimeout(()=>ctl.abort(),4500);
+    const r=await fetch('https://data-api.binance.vision/api/v3/ticker/24hr?symbols='+encodeURIComponent(JSON.stringify(SY.map(s=>s+'USDT'))),{signal:ctl.signal});clearTimeout(tm);
+    if(!r.ok)throw 0;const a=await r.json();a.forEach(x=>{const s=x.symbol.replace(/USDT$/,'');if(P[s]){P[s].p=+x.lastPrice;P[s].o=+x.openPrice}});
+    live=true;for(const k in C)delete C[k];socket();
+  }catch(e){live=false}
+  badge();await load(S.sym,S.tf);drawAll();
+}
+function socket(){let w;try{w=new WebSocket('wss://data-stream.binance.vision/stream?streams='+SY.map(s=>s.toLowerCase()+'usdt@miniTicker').join('/'))}catch(e){poll();return}
+  w.onmessage=e=>{try{const d=JSON.parse(e.data).data;const s=d.s.replace(/USDT$/,'');if(P[s]){P[s].o=+d.o;tick(s,+d.c)}}catch(_){}};
+  w.onerror=()=>{try{w.close()}catch(_){}};w.onclose=()=>setTimeout(socket,3000)}
+function poll(){setInterval(async()=>{try{const r=await fetch('https://data-api.binance.vision/api/v3/ticker/price?symbols='+encodeURIComponent(JSON.stringify(SY.map(s=>s+'USDT'))));const a=await r.json();a.forEach(x=>tick(x.symbol.replace(/USDT$/,''),+x.price))}catch(e){}},3000)}
+function badge(){const b=$('#feed');b.classList.toggle('live',live);b.lastElementChild.textContent=live?'قیمت زنده Binance':'قیمت شبیه‌سازی‌شده';
+  $('#cnote').textContent=live?'خط آبی = قیمت ورود تو، خط نارنجی = قیمت لیکوییدیشن. قیمت‌ها زنده از Binance می‌آیند.':'این پیش‌نمایش به اینترنت بازار وصل نیست، پس قیمت‌ها شبیه‌سازی‌اند. روی سایت CryptoAI همین اپ قیمت زنده Binance می‌گیرد. خط آبی = ورود، خط نارنجی = لیکویید.'}
+
+/* ---------- trading engine ---------- */
+const liqP=(side,e,lev)=>side==='long'?e*(1-1/lev+MMR):e*(1+1/lev-MMR);
+const upnl=x=>(x.side==='long'?P[x.s].p-x.e:x.e-P[x.s].p)*x.q;
+function openPos(s,side,lev,mg,e,tp,sl,fr,res){const fee=mg*lev*fr;if(!res)S.usdt-=mg;S.usdt-=fee;
+  S.pos.push({id:S.id++,s,side,lev,mg,e,q:mg*lev/e,lq:liqP(side,e,lev),tp,sl,fee,t:Date.now()})}
+function closePos(x,why){let m=P[x.s].p,net;
+  if(why==='liq'){m=x.lq;net=-x.mg-x.fee}else{if(why==='tp')m=x.tp;if(why==='sl')m=x.sl;const pnl=(x.side==='long'?m-x.e:x.e-m)*x.q,fee=m*x.q*FT,back=Math.max(0,x.mg+pnl-fee);S.usdt+=back;net=back-x.mg-x.fee}
+  S.pos=S.pos.filter(z=>z!==x);S.hist.unshift({s:x.s,k:x.side,lev:x.lev,e:x.e,x:m,net,why,t:Date.now()});if(S.hist.length>300)S.hist.pop();
+  if(why==='liq')lesson(x);else toast(`${x.s} ${x.side==='long'?'لانگ':'شورت'} بسته شد (${WHY[why]}): ${fu(net,1)} USDT`);
+  save();drawAll()}
+function engine(){
+  for(const o of [...S.ord]){const m=P[o.s].p;if(o.side==='long'?m<=o.px:m>=o.px){S.ord=S.ord.filter(z=>z!==o);openPos(o.s,o.side,o.lev,o.mg,o.px,o.tp,o.sl,FM,true);toast(`سفارش لیمیت ${o.s} پر شد`);save();drawAll()}}
+  for(const x of [...S.pos]){const m=P[x.s].p,L=x.side==='long';
+    if(L?m<=x.lq:m>=x.lq)closePos(x,'liq');else if(x.tp&&(L?m>=x.tp:m<=x.tp))closePos(x,'tp');else if(x.sl&&(L?m<=x.sl:m>=x.sl))closePos(x,'sl')}}
+function okTPSL(side,e,tp,sl,lq){const L=side==='long';
+  if(tp&&(L?tp<=e:tp>=e)){toast(L?'حد سود لانگ باید بالاتر از قیمت ورود باشد':'حد سود شورت باید پایین‌تر از قیمت ورود باشد');return false}
+  if(sl&&(L?sl>=e:sl<=e)){toast(L?'حد ضرر لانگ باید پایین‌تر از قیمت ورود باشد':'حد ضرر شورت باید بالاتر از قیمت ورود باشد');return false}
+  if(sl&&(L?sl<=lq:sl>=lq))toast('حد ضررت بعد از قیمت لیکویید است؛ قبل از رسیدن به آن لیکویید می‌شوی');
+  return true}
+
+/* ---------- UI: markets ---------- */
+function mkList(){$('#mkl').innerHTML=SY.map(s=>`<button class="mr" data-s="${s}" aria-pressed="${s===S.sym}"><span class="ic" style="--h:${HUE[s]}">${s[0]}</span><span><b>${s}</b><br><small>${NAME[s]}</small></span><span class="mp n" data-k="p-${s}"></span><span></span><span class="mc n" data-k="c-${s}"></span></button>`).join('');mkVals()}
+function mkVals(){SY.forEach(s=>{const c=(P[s].p/P[s].o-1)*100,pe=document.querySelector(`[data-k="p-${s}"]`),ce=document.querySelector(`[data-k="c-${s}"]`);if(pe)pe.textContent=fp(P[s].p);if(ce){ce.textContent=pc(c);ce.className='mc n '+cls(c)}})}
+$('#mkl').addEventListener('click',async e=>{const b=e.target.closest('.mr');if(!b)return;S.sym=b.dataset.s;mkList();setView('tr');$('#px').value='';await load(S.sym,S.tf);save();drawAll()});
+
+/* ---------- UI: chart ---------- */
+const cv=$('#cv'),cx=cv.getContext('2d');
+const probe=document.createElement('i');probe.style.display='none';document.body.appendChild(probe);
+function css(v){probe.style.color=`var(${v})`;return getComputedStyle(probe).color}
+const mmss=s=>{s=Math.max(0,Math.floor(s));const h=Math.floor(s/3600),m=Math.floor(s%3600/60),x=s%60;return (h?h+':'+String(m).padStart(2,'0'):String(m).padStart(2,'0'))+':'+String(x).padStart(2,'0')};
+const left=()=>{const sec=TF[S.tf];return sec-(Date.now()/1000%sec)};
+function draw(){const W=cv.clientWidth,H=cv.clientHeight;if(!W||!H)return;const d=window.devicePixelRatio||1;
+  if(cv.width!==Math.round(W*d)||cv.height!==Math.round(H*d)){cv.width=Math.round(W*d);cv.height=Math.round(H*d)}
+  cx.setTransform(d,0,0,d,0,0);cx.clearRect(0,0,W,H);const a=C[S.sym+'|'+S.tf]||[];if(!a.length)return;
+  const ax=W<520?64:76,bw=W<520?9:11,n=Math.min(a.length,Math.floor((W-ax)/bw)),v=a.slice(-n);
+  let hi=-Infinity,lo=Infinity;v.forEach(c=>{if(c.h>hi)hi=c.h;if(c.l<lo)lo=c.l});const pad=(hi-lo)*.08||hi*.001;hi+=pad;lo-=pad;
+  const top=10,bot=H-24,y=p=>top+(hi-p)/(hi-lo)*(bot-top);
+  const UP=css('--up'),DN=css('--dn'),MU=css('--mute'),LN=css('--line'),AC=css('--ac'),WR=css('--wr'),INK=css('--ink');
+  cx.font='11px Inter,sans-serif';cx.textBaseline='middle';cx.direction='ltr';
+  for(let i=0;i<=4;i++){const p=lo+(hi-lo)*i/4,yy=y(p);cx.strokeStyle=LN;cx.lineWidth=1;cx.beginPath();cx.moveTo(0,yy);cx.lineTo(W-ax,yy);cx.stroke();cx.fillStyle=MU;cx.textAlign='left';cx.fillText(fp(p),W-ax+6,yy)}
+  const step=Math.max(1,Math.round((W<520?70:96)/bw));cx.textAlign='center';
+  v.forEach((c,i)=>{const x=i*bw+bw/2,col=c.c>=c.o?UP:DN;cx.strokeStyle=col;cx.fillStyle=col;cx.beginPath();cx.moveTo(x+.5,y(c.h));cx.lineTo(x+.5,y(c.l));cx.stroke();
+    const yo=y(c.o),yc=y(c.c);cx.fillRect(x-(bw-3)/2,Math.min(yo,yc),bw-3,Math.max(1,Math.abs(yc-yo)));
+    if(i%step===0&&i>0){const t=new Date(c.t*1000);cx.fillStyle=MU;cx.fillText(S.tf==='1h'?`${t.getDate()}/${t.getHours()}h`:`${String(t.getHours()).padStart(2,'0')}:${String(t.getMinutes()).padStart(2,'0')}`,x,H-10)}});
+  const line=(p,col,lab,dash)=>{if(p<lo||p>hi)return;const yy=y(p);cx.strokeStyle=col;cx.setLineDash(dash?[5,4]:[]);cx.beginPath();cx.moveTo(0,yy);cx.lineTo(W-ax,yy);cx.stroke();cx.setLineDash([]);
+    cx.fillStyle=col;cx.fillRect(W-ax,yy-9,ax,18);cx.fillStyle='#fff';cx.textAlign='left';cx.fillText(fp(p),W-ax+5,yy);if(lab){cx.textAlign='left';cx.fillStyle=col;cx.fillText(lab,6,yy-9)}};
+  S.pos.filter(x=>x.s===S.sym).forEach(x=>{line(x.e,AC,`ورود ${x.side==='long'?'لانگ':'شورت'} ${x.lev}x`,true);line(x.lq,WR,'لیکویید',true);if(x.tp)line(x.tp,UP,'TP',true);if(x.sl)line(x.sl,DN,'SL',true)});
+  S.ord.filter(o=>o.s===S.sym).forEach(o=>line(o.px,MU,'لیمیت',true));
+  const L=v[v.length-1],lc=L.c>=L.o?UP:DN;line(L.c,lc,'',false);
+  const yy=Math.min(Math.max(y(L.c),top+9),bot-27);cx.fillStyle=lc;cx.globalAlpha=.85;cx.fillRect(W-ax,yy+9,ax,18);cx.globalAlpha=1;cx.fillStyle='#fff';cx.textAlign='left';cx.fillText(mmss(left()),W-ax+5,yy+18)}
+new ResizeObserver(draw).observe(cv);
+$('#tfs').addEventListener('click',async e=>{const b=e.target.closest('button');if(!b)return;S.tf=b.dataset.tf;await load(S.sym,S.tf);save();drawAll()});
+
+/* ---------- UI: order ticket ---------- */
+function ticket(){const fut=S.mode==='fut';
+  document.querySelectorAll('#mode button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.m===S.mode));
+  $('#fut').style.display=fut?'contents':'none';$('#spot').style.display=fut?'none':'flex';
+  document.querySelectorAll('#side button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.s===S.side));
+  document.querySelectorAll('#sside button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.s===S.sside));
+  document.querySelectorAll('#otype button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.o===S.otype));
+  document.querySelectorAll('#levc button').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.l===S.lev));
+  $('#lev').value=S.lev;$('#levv').textContent=S.lev+'x';$('#pxf').style.display=S.otype==='limit'?'block':'none';
+  $('#sal').textContent=S.sside==='buy'?'مبلغ خرید (USDT)':`مقدار فروش (${S.sym})`;
+  const g=$('#go');if(fut){g.className='go '+S.side;g.textContent=`${S.otype==='limit'?'ثبت لیمیت':'باز کردن'} ${S.side==='long'?'لانگ':'شورت'} ${S.sym} · ${S.lev}x`}
+  else{g.className='go '+S.sside;g.textContent=`${S.sside==='buy'?'خرید':'فروش'} ${S.sym}`}
+  preview()}
+function preview(){const p=P[S.sym].p;$('#avl').textContent=fu(S.usdt)+' USDT';
+  if(S.mode==='fut'){const mg=num('#mg')||0,lev=S.lev,e=S.otype==='limit'?(num('#px')||p):p,nt=mg*lev,lq=liqP(S.side,e,lev),dist=Math.abs(lq-e)/e*100;
+    $('#fsum').innerHTML=`<div><dt>اندازهٔ پوزیشن</dt><dd class="n">${fu(nt)} USDT</dd></div><div><dt>مقدار</dt><dd class="n">${fq(nt/e)} ${S.sym}</dd></div><div><dt>قیمت لیکویید تخمینی</dt><dd class="n wr">${fp(lq)}</dd></div><div><dt>کارمزد ${S.otype==='limit'?'(میکر 0.02%)':'(تیکر 0.05%)'}</dt><dd class="n">${fu(nt*(S.otype==='limit'?FM:FT))} USDT</dd></div>`;
+    const col=dist>=10?'--up':dist>=3?'--wr':'--dn';$('#rb').style.width=Math.min(100,300/Math.max(dist,.5))+'%';$('#rb').style.background=`var(${col})`;
+    $('#rt').innerHTML=`با لوریج <b class="n">${lev}x</b> اگر قیمت فقط <b class="n" style="color:var(${col})">${dist.toFixed(2)}%</b> خلاف جهت تو برود، کل مارجین (<span class="n">${fu(mg)}</span> USDT) از دست می‌رود.${mg>S.usdt*.1&&S.usdt>0?' <b class="dn">این مارجین بیشتر از ۱۰٪ موجودی توست.</b>':''}`}
+  else{const h=S.spot[S.sym],a=num('#sa')||0;
+    $('#ssum').innerHTML=S.sside==='buy'?`<div><dt>دریافت تقریبی</dt><dd class="n">${fq(a*(1-FT)/p)} ${S.sym}</dd></div><div><dt>کارمزد</dt><dd class="n">${fu(a*FT)} USDT</dd></div>`
+      :`<div><dt>موجودی ${S.sym}</dt><dd class="n">${fq(h?h.q:0)}</dd></div><div><dt>دریافت تقریبی</dt><dd class="n">${fu(a*p*(1-FT))} USDT</dd></div>`}}
+const seg=(id,key,attr)=>$(id).addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;S[key]=b.dataset[attr];if(key==='otype'&&S.otype==='limit'&&!$('#px').value)$('#px').value=fp(P[S.sym].p).replace(/,/g,'');save();ticket();draw()});
+seg('#mode','mode','m');seg('#side','side','s');seg('#sside','sside','s');seg('#otype','otype','o');
+$('#lev').addEventListener('input',e=>{S.lev=+e.target.value;ticket()});
+$('#levc').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;S.lev=+b.dataset.l;ticket()});
+$('#pct').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const f=+b.dataset.p/100;$('#mg').value=Math.floor(S.usdt*f/(1+S.lev*FT)*100)/100;preview()});
+$('#spct').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const f=+b.dataset.p/100,h=S.spot[S.sym];$('#sa').value=S.sside==='buy'?Math.floor(S.usdt*f*100)/100:(h?+(h.q*f).toFixed(8):0);preview()});
+['#mg','#px','#sa'].forEach(i=>$(i).addEventListener('input',preview));
+$('#go').addEventListener('click',()=>{const s=S.sym,p=P[s].p;
+  if(S.mode==='fut'){const mg=num('#mg'),lev=S.lev,side=S.side,tp=num('#tp')||0,sl=num('#sl')||0;
+    if(!(mg>0))return toast('مقدار مارجین را وارد کن');if(mg<1)return toast('حداقل مارجین 1 USDT است');
+    if(S.otype==='limit'){const px=num('#px');if(!(px>0))return toast('قیمت لیمیت را وارد کن');if(mg+mg*lev*FM>S.usdt)return toast('موجودی کافی نیست');
+      if(!okTPSL(side,px,tp,sl,liqP(side,px,lev)))return;S.usdt-=mg;S.ord.push({id:S.id++,s,side,lev,mg,px,tp,sl,t:Date.now()});toast('سفارش لیمیت ثبت شد؛ وقتی قیمت برسد پر می‌شود');S.pt='ord'}
+    else{if(mg+mg*lev*FT>S.usdt)return toast('موجودی کافی نیست (مارجین + کارمزد)');if(!okTPSL(side,p,tp,sl,liqP(side,p,lev)))return;
+      openPos(s,side,lev,mg,p,tp,sl,FT,false);toast(`${side==='long'?'لانگ':'شورت'} ${s} با لوریج ${lev}x باز شد`);S.pt='pos'}
+    $('#tp').value='';$('#sl').value=''}
+  else{const a=num('#sa');if(!(a>0))return toast('مقدار را وارد کن');
+    if(S.sside==='buy'){if(a>S.usdt)return toast('موجودی کافی نیست');const h=S.spot[s]||{q:0,c:0};h.q+=a*(1-FT)/p;h.c+=a;S.spot[s]=h;S.usdt-=a;S.hist.unshift({s,k:'buy',lev:1,e:p,x:null,net:null,why:'buy',t:Date.now()});toast(`${fq(a*(1-FT)/p)} ${s} خریدی`)}
+    else{const h=S.spot[s];if(!h||a>h.q*1.000001)return toast(`موجودی ${s} کافی نیست`);const q=Math.min(a,h.q),val=q*p,fee=val*FT,cost=h.c/h.q*q,net=val-fee-cost;
+      S.usdt+=val-fee;h.q-=q;h.c-=cost;if(h.q<1e-10)delete S.spot[s];S.hist.unshift({s,k:'sell',lev:1,e:cost/q,x:p,net,why:'sell',t:Date.now()});toast(`فروختی: ${fu(net,1)} USDT سود/زیان`)}
+    S.pt='spot'}
+  save();drawAll()});
+
+/* ---------- UI: positions ---------- */
+let sig='';
+function psList(force){const k=S.pt+'|'+S.pos.map(x=>x.id)+'|'+S.ord.map(x=>x.id)+'|'+Object.keys(S.spot)+'|'+S.hist.length;
+  document.querySelectorAll('#tabs button').forEach(b=>{b.setAttribute('aria-pressed',b.dataset.t===S.pt);const c={pos:S.pos.length,ord:S.ord.length,spot:Object.keys(S.spot).length}[b.dataset.t];b.textContent={pos:'پوزیشن‌ها',ord:'سفارش‌های باز',spot:'کیف پول اسپات',hist:'تاریخچه'}[b.dataset.t]+(c?` (${c})`:'')});
+  const pc2=$('#pcnt');pc2.hidden=!S.pos.length;pc2.textContent=S.pos.length;
+  if(k===sig&&!force)return psVals();sig=k;let h='';
+  if(S.pt==='pos')h=S.pos.length?`<div class="pls">${S.pos.map(x=>`<div class="pc" data-id="${x.id}"><div class="ph"><b>${x.s}/USDT</b><span class="tag ${x.side}">${x.side==='long'?'لانگ':'شورت'} <span class="n">${x.lev}x</span></span><span class="pn n" data-k="pnl"></span></div>
+    <dl class="pg"><div><dt>ورود</dt><dd class="n">${fp(x.e)}</dd></div><div><dt>قیمت فعلی</dt><dd class="n" data-k="mark"></dd></div><div><dt>لیکویید</dt><dd class="n wr">${fp(x.lq)}</dd></div><div><dt>مارجین</dt><dd class="n">${fu(x.mg)}</dd></div><div><dt>بازده (ROE)</dt><dd class="n" data-k="roe"></dd></div><div><dt>تا لیکویید</dt><dd class="n" data-k="dist"></dd></div></dl>
+    <div class="pf"><span>TP <span class="n">${x.tp?fp(x.tp):'—'}</span> · SL <span class="n">${x.sl?fp(x.sl):'—'}</span></span><button class="cb" data-close="${x.id}">بستن پوزیشن</button></div></div>`).join('')}</div>`:'<p class="empty">پوزیشن بازی نداری. از بخش ترید یک لانگ یا شورت باز کن و ببین لوریج چطور سود و ضرر را بزرگ می‌کند.</p>';
+  if(S.pt==='ord')h=S.ord.length?`<div class="pls">${S.ord.map(o=>`<div class="pc"><div class="ph"><b>${o.s}/USDT</b><span class="tag ${o.side}">لیمیت ${o.side==='long'?'لانگ':'شورت'} <span class="n">${o.lev}x</span></span></div><dl class="pg"><div><dt>قیمت</dt><dd class="n">${fp(o.px)}</dd></div><div><dt>مارجین</dt><dd class="n">${fu(o.mg)}</dd></div><div><dt>لیکویید</dt><dd class="n wr">${fp(liqP(o.side,o.px,o.lev))}</dd></div></dl><div class="pf"><span></span><button class="cb" data-cancel="${o.id}">لغو سفارش</button></div></div>`).join('')}</div>`:'<p class="empty">سفارش لیمیت بازی نداری.</p>';
+  if(S.pt==='spot'){const ks=Object.keys(S.spot);h=ks.length?`<div class="pls">${ks.map(s=>{const o=S.spot[s];return `<div class="pc" data-sp="${s}"><div class="ph"><b>${s}</b><span class="tag buy">اسپات</span><span class="pn n" data-k="spnl"></span></div><dl class="pg"><div><dt>مقدار</dt><dd class="n">${fq(o.q)}</dd></div><div><dt>میانگین خرید</dt><dd class="n">${fp(o.c/o.q)}</dd></div><div><dt>ارزش فعلی</dt><dd class="n" data-k="sval"></dd></div></dl></div>`}).join('')}</div>`:'<p class="empty">کیف پول اسپات خالی است. در تب اسپات می‌توانی بدون لوریج کوین بخری.</p>'}
+  if(S.pt==='hist')h=S.hist.length?`<div class="scroll"><table class="stack"><thead><tr><th>نماد</th><th>نوع</th><th>ورود</th><th>خروج</th><th>سود/زیان</th><th>دلیل</th><th>زمان</th></tr></thead><tbody>${S.hist.slice(0,100).map(r=>{const t=new Date(r.t);return `<tr><td>${esc(r.s)}</td><td><span class="tag ${r.k}">${{long:'لانگ',short:'شورت',buy:'خرید',sell:'فروش'}[r.k]||''}${r.lev>1?` <span class="n">${r.lev}x</span>`:''}</span></td><td class="n">${fp(r.e)}</td><td class="n">${r.x==null?'—':fp(r.x)}</td><td class="n ${r.net==null?'':cls(r.net)}">${r.net==null?'—':fu(r.net,1)}</td><td>${WHY[r.why]||''}</td><td class="n">${t.getMonth()+1}/${t.getDate()} ${String(t.getHours()).padStart(2,'0')}:${String(t.getMinutes()).padStart(2,'0')}</td></tr>`}).join('')}</tbody></table></div>`:'<p class="empty">هنوز معامله‌ای نبسته‌ای.</p>';
+  $('#pl').innerHTML=h;psVals()}
+function setk(el,k,t,c){const e=el.querySelector(`[data-k="${k}"]`);if(!e)return;e.textContent=t;e.classList.remove('up','dn','wr');if(c)e.classList.add(c)}
+function psVals(){S.pos.forEach(x=>{const el=document.querySelector(`.pc[data-id="${x.id}"]`);if(!el)return;const u=upnl(x),r=u/x.mg*100,m=P[x.s].p,d=Math.abs(m-x.lq)/m*100;
+    setk(el,'pnl',fu(u,1)+' USDT',cls(u));setk(el,'mark',fp(m));setk(el,'roe',pc(r),cls(r));setk(el,'dist',d.toFixed(2)+'%',d<2?'dn':d<6?'wr':'')});
+  Object.keys(S.spot).forEach(s=>{const el=document.querySelector(`[data-sp="${s}"]`);if(!el)return;const o=S.spot[s],v=o.q*P[s].p;setk(el,'sval',fu(v));setk(el,'spnl',fu(v-o.c,1)+' USDT',cls(v-o.c))})}
+$('#pl').addEventListener('click',e=>{const c=e.target.closest('[data-close]'),x=e.target.closest('[data-cancel]');
+  if(c){const p=S.pos.find(z=>z.id==c.dataset.close);if(p)closePos(p,'close')}
+  if(x){const o=S.ord.find(z=>z.id==x.dataset.cancel);if(o){S.usdt+=o.mg;S.ord=S.ord.filter(z=>z!==o);toast('سفارش لغو شد');save();drawAll()}}});
+$('#tabs').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;S.pt=b.dataset.t;save();psList(true)});
+
+/* ---------- totals ---------- */
+function totals(){let u=0,eq=S.usdt;S.pos.forEach(x=>{const v=upnl(x);u+=v;eq+=Math.max(0,x.mg+v)});S.ord.forEach(o=>eq+=o.mg);for(const s in S.spot)eq+=S.spot[s].q*P[s].p;
+  $('#eq').textContent=fu(eq);const ue=$('#up');ue.textContent=fu(u,1);ue.className='n '+cls(u);
+  const cl=S.hist.filter(r=>r.net!=null),w=cl.filter(r=>r.net>0).length,re=cl.reduce((a,r)=>a+r.net,0),liq=S.hist.filter(r=>r.why==='liq').length,ret=(eq/START-1)*100;
+  $('#st').innerHTML=`<div><small>دارایی کل</small><b class="n">${fu(eq)}</b></div><div><small>بازده حساب</small><b class="n ${cls(ret)}">${pc(ret)}</b></div><div><small>سود/زیان بسته</small><b class="n ${cls(re)}">${fu(re,1)}</b></div><div><small>نرخ برد</small><b class="n">${cl.length?Math.round(w/cl.length*100)+'%':'—'}</b></div><div><small>معاملات بسته</small><b class="n">${cl.length}</b></div><div><small>لیکویید شده</small><b class="n ${liq?'dn':''}">${liq}</b></div>`}
+
+/* ---------- head, view, toast, dialogs ---------- */
+function head(){const p=P[S.sym].p,c=(p/P[S.sym].o-1)*100;$('#sym').textContent=S.sym+'/USDT';$('#cp').textContent=fp(p);$('#cp').className='chp n '+cls(c);$('#cc').textContent=pc(c)+' ۲۴h';$('#cc').className='chc n '+cls(c);
+  document.querySelectorAll('#tfs button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.tf===S.tf));
+  const l=left(),sec=TF[S.tf],nx=new Date(Date.now()+l*1000);
+  $('#cd').innerHTML=`<span>بسته شدن کندل <span class="n">${S.tf}</span></span><b class="n">${mmss(l)}</b><i><u style="width:${((sec-l)/sec*100).toFixed(1)}%"></u></i><span>ساعت <span class="n">${String(nx.getHours()).padStart(2,'0')}:${String(nx.getMinutes()).padStart(2,'0')}</span></span>`}
+function setView(v){document.body.dataset.v=v;document.querySelectorAll('#bn button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.v===v));requestAnimationFrame(draw)}
+$('#bn').addEventListener('click',e=>{const b=e.target.closest('button');if(b)setView(b.dataset.v)});
+let tt;function toast(m){const t=$('#toast');t.textContent=m;t.classList.add('on');clearTimeout(tt);tt=setTimeout(()=>t.classList.remove('on'),2800)}
+function dialog(html,btns){$('#dlgb').innerHTML=html+`<div class="bt">${btns.map((b,i)=>`<button data-i="${i}" class="${b.pr?'pr':''}">${b.t}</button>`).join('')}</div>`;$('#dlg').classList.add('on');
+  $('#dlgb .bt').onclick=e=>{const b=e.target.closest('button');if(!b)return;$('#dlg').classList.remove('on');const f=btns[+b.dataset.i].f;if(f)f()};$('#dlgb .bt button').focus()}
+function lesson(x){const d=Math.abs(x.lq-x.e)/x.e*100;
+  dialog(`<h2>پوزیشن لیکویید شد</h2><p><b class="n">${x.s}</b> ${x.side==='long'?'لانگ':'شورت'} با لوریج <b class="n">${x.lev}x</b> از قیمت <span class="n">${fp(x.e)}</span> باز شده بود. قیمت فقط <b class="n dn">${d.toFixed(2)}%</b> خلاف جهت رفت و به <span class="n">${fp(x.lq)}</span> رسید؛ کل مارجین <b class="n">${fu(x.mg)}</b> USDT از دست رفت.</p><ul><li>لوریج کمتر یعنی فاصلهٔ بیشتر تا لیکویید.</li><li>همیشه حد ضرر را قبل از قیمت لیکویید بگذار.</li><li>در هر معامله فقط بخش کوچکی از حساب را ریسک کن.</li></ul><p style="color:var(--mute);font-size:13px">خوشبختانه این پول مجازی بود. در بازار واقعی همین اتفاق پول واقعی را می‌برد.</p>`,[{t:'فهمیدم',pr:1}])}
+$('#rst').addEventListener('click',()=>dialog(`<h2>شروع دوباره؟</h2><p>همهٔ پوزیشن‌ها، سفارش‌ها و تاریخچه پاک می‌شود و موجودی به <b class="n">10,000</b> USDT مجازی برمی‌گردد.</p>`,[{t:'بله، از اول',pr:1,f:()=>{const sym=S.sym,tf=S.tf;S=def();S.sym=sym;S.tf=tf;save();sig='';mkList();ticket();drawAll();toast('حساب تمرینی از نو شروع شد')}},{t:'انصراف'}]));
+document.addEventListener('keydown',e=>{if(e.key==='Escape')$('#dlg').classList.remove('on')});
+
+function drawAll(){head();mkVals();totals();psList();preview();draw()}
+let n=0;
+setInterval(()=>{if(!live)SY.forEach(s=>tick(s,P[s].p*Math.exp(rn()*.00013*VOL[s])));engine();drawAll();if(++n%5===0)save()},1000);
+
+mkList();ticket();setView(document.body.dataset.v);
+load(S.sym,S.tf).then(drawAll);
+boot();
+}
+</script>
+</body>
+</html>
