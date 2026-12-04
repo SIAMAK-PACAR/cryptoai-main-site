@@ -1,0 +1,93 @@
+{
+  "id": "ep07",
+  "number": 7,
+  "level": "RISK",
+  "title": "Position size & the 1% rule",
+  "subtitle": "Exactly how much to buy, with a simple calculator",
+  "yt_title": "Position Size & the 1% Rule: How Much to Buy (Calculator) | Lesson 7 | حجم معامله",
+  "yt_short_title": "How much should you buy? The 1% rule | چقدر بخرم؟ قانون ۱٪ #shorts",
+  "summary_en": "Lesson 7 of the CryptoAI Academy course: position size and the 1% rule. How much of your account to risk per trade, how to turn risk and stop distance into an exact position size (with a worked example: account 1,000, risk 1% = 10, stop 2% away = position 500), why a wider stop means a smaller position, why leverage does not change your risk if you size correctly, how many losses in a row you can survive, and the most common sizing mistakes.",
+  "summary_fa": "درس هفتم دورهٔ آکادمی CryptoAI: حجم معامله و قانون ۱٪. در هر معامله چقدر از حساب را ریسک کنیم، چطور از ریسک و فاصلهٔ استاپ به حجم دقیق برسیم (مثال: حساب ۱۰۰۰ دلار، ریسک ۱٪ = ۱۰ دلار، استاپ ۲٪ پایین‌تر = حجم ۵۰۰ دلار)، چرا استاپ دورتر یعنی حجم کمتر، چرا اهرم با حجم درست ریسک را عوض نمی‌کند، چند ضرر پشت سر هم را تحمل می‌کنی، و اشتباه‌های رایج در حجم معامله.",
+  "thumb": {"lines": ["RISK ONLY", "1%"], "fa": "چقدر بخرم؟ قانون ۱٪", "icon": "shield", "color": "acc"},
+  "short_scenes": [3],
+  "short_hook": "How much should you buy? Use this formula",
+  "short_hook_fa": "چقدر بخرم؟ با این فرمول",
+  "scenes": [
+    {"type": "title", "chapter": "Intro", "lines": [
+      {"en": "Welcome back to CryptoAI Academy.", "fa": "دوباره به آکادمی CryptoAI خوش آمدی."},
+      {"en": "Lesson seven. Today you learn exactly how much to buy in every trade, with a simple calculator.", "fa": "درس هفتم: امروز یاد می‌گیری در هر معامله دقیقاً چقدر بخری، با یک ماشین‌حساب ساده."},
+      {"en": "This is the lesson that keeps traders alive.", "fa": "این همان درسی است که تریدرها را زنده نگه می‌دارد."}
+    ]},
+    {"type": "number", "chapter": "The 1% rule", "heading": "The 1% rule", "big": "$1,000 × 1% = $10", "caption": "Account 1,000 · max loss per trade = 10", "tag": "RISK PER TRADE", "big_color": "acc", "pill2": "RISK 1%, NOT 'BUY WITH 1%'", "big_size": 96, "lines": [
+      {"en": "The one percent rule says: never lose more than one percent of your account on a single trade.", "fa": "قانون یک درصد می‌گوید: در یک معامله هرگز بیشتر از یک درصد حسابت را از دست نده."},
+      {"en": "If your account is one thousand dollars, one percent is ten dollars. That is the most you may lose if your stop is hit.", "fa": "اگر حسابت هزار دلار باشد، یک درصد می‌شود ده دلار؛ این حداکثر چیزی است که اگر استاپ بخورد از دست می‌دهی."},
+      {"en": "Careful. It does not mean you buy with ten dollars. It means you lose ten dollars, at most. The position itself can be much bigger.", "fa": "دقت کن: یعنی با ده دلار خرید نکن نیست؛ یعنی حداکثر ده دلار ضرر کنی. خودِ پوزیشن می‌تواند خیلی بزرگ‌تر باشد."}
+    ]},
+    {"type": "ladder", "chapter": "Stop distance", "heading": "Step 2: stop distance", "range": [57000, 61000], "price": 60000, "levels": [
+      {"line": 1, "price": 60000, "label": "Entry", "color": "blue"},
+      {"line": 2, "price": 58800, "label": "Stop", "color": "dn", "note": "−1,200 = −2%"}
+    ], "notes": [{"line": 3, "text": "Stop distance = (60,000 − 58,800) ÷ 60,000 = 2%", "color": "acc", "y": 250}], "lines": [
+      {"en": "Step two. Decide where your stop goes, using the chart, not your wallet.", "fa": "قدم دوم: جای استاپ را با نمودار تعیین کن، نه با کیف پولت."},
+      {"en": "Say Bitcoin is at sixty thousand, and the stop belongs below support, at fifty eight thousand eight hundred.", "fa": "فرض کن بیت‌کوین روی ۶۰ هزار است و جای منطقی استاپ زیر حمایت، روی ۵۸ هزار و ۸۰۰ است."},
+      {"en": "The distance is one thousand two hundred dollars. Divided by sixty thousand, that is two percent.", "fa": "فاصله هزار و دویست دلار است؛ تقسیم بر ۶۰ هزار می‌شود دو درصد."}
+    ]},
+    {"type": "number", "chapter": "The formula", "heading": "Position size formula", "big": "$10 ÷ 2% = $500", "caption": "Position size = risk ÷ stop distance", "tag": "THE CALCULATOR", "big_color": "up", "pill2": "IF THE STOP HITS: 500 × 2% = 10", "big_size": 100, "lines": [
+      {"en": "Now the formula. Position size equals your risk, divided by the stop distance.", "fa": "حالا فرمول: حجم پوزیشن برابر است با ریسک تقسیم بر فاصلهٔ استاپ."},
+      {"en": "Ten dollars divided by two percent is five hundred dollars. So you buy five hundred dollars of Bitcoin.", "fa": "ده دلار تقسیم بر دو درصد می‌شود پانصد دلار؛ پس پانصد دلار بیت‌کوین می‌خری."},
+      {"en": "Check it. If the stop is hit, five hundred times two percent is exactly ten dollars. One percent of your account. Nothing more.", "fa": "امتحانش کن: اگر استاپ بخورد، پانصد ضرب در دو درصد دقیقاً ده دلار است؛ یعنی یک درصد حساب، نه بیشتر."}
+    ]},
+    {"type": "compare", "chapter": "Tight vs wide stop", "heading": "Same $10 risk, different stops", "columns": [
+      {"title": "Tight stop: 0.5% away", "color": "blue", "bullets": ["$10 ÷ 0.5% = $2,000", "Bigger position", "Stop hit = −$10"]},
+      {"title": "Wide stop: 4% away", "color": "acc", "bullets": ["$10 ÷ 4% = $250", "Smaller position", "Stop hit = −$10"]}
+    ], "column_lines": [1, 2], "verdict_line": 3, "verdict": "The stop sets the size, the risk stays the same", "lines": [
+      {"en": "Look what happens with different stops.", "fa": "ببین با استاپ‌های مختلف چه اتفاقی می‌افتد."},
+      {"en": "A tight stop, half a percent away: ten divided by half a percent is two thousand dollars. A bigger position.", "fa": "استاپ نزدیک، نیم درصد پایین‌تر: ده تقسیم بر نیم درصد می‌شود دو هزار دلار؛ پوزیشن بزرگ‌تر."},
+      {"en": "A wide stop, four percent away: ten divided by four percent is only two hundred fifty dollars. A smaller position.", "fa": "استاپ دور، چهار درصد پایین‌تر: ده تقسیم بر چهار درصد فقط دویست و پنجاه دلار می‌شود؛ پوزیشن کوچک‌تر."},
+      {"en": "Either way, if you are wrong, you lose the same ten dollars. The stop decides the size. Your risk never changes.", "fa": "در هر دو حالت اگر اشتباه کنی همان ده دلار را می‌بازی. استاپ حجم را تعیین می‌کند؛ ریسک تو ثابت می‌ماند."}
+    ]},
+    {"type": "points", "chapter": "Leverage", "heading": "What about leverage?", "items": [
+      ["Position $2,000 with a $1,000 account", "Needs 2× leverage", "blue"],
+      ["Stop hit = still −$10", "Leverage changes margin, not risk", "up"],
+      ["Danger: big size + no stop", "That is how accounts get liquidated", "dn"]
+    ], "lines": [
+      {"en": "What about leverage?", "fa": "اهرم چه می‌شود؟"},
+      {"en": "With a tight stop, the position was two thousand dollars, but your account is only one thousand. So you would need two times leverage.", "fa": "با استاپ نزدیک، پوزیشن دو هزار دلار بود ولی حسابت فقط هزار دلار است؛ پس به اهرم دو برابر نیاز داری."},
+      {"en": "If the stop is hit, you still lose only ten dollars. Leverage changes how much margin you use, not how much you risk.", "fa": "اگر استاپ بخورد، باز فقط ده دلار ضرر می‌کنی؛ اهرم مقدار مارجین را عوض می‌کند، نه مقدار ریسک را."},
+      {"en": "The danger is big leverage with no stop. That is how accounts get liquidated. We cover this in the futures lessons.", "fa": "خطر واقعی اهرم بالا بدون استاپ است؛ همین‌طور حساب‌ها لیکوئید می‌شوند. این را در درس‌های فیوچرز کامل می‌گوییم."}
+    ]},
+    {"type": "compare", "chapter": "Losing streaks", "heading": "10 losses in a row", "columns": [
+      {"title": "Risk 10% per trade", "color": "dn", "bullets": ["!After 10 losses: about −65%", "!Need about +187% to get back", "!Game over"]},
+      {"title": "Risk 1% per trade", "color": "up", "bullets": ["After 10 losses: about −10%", "Need about +11% to get back", "Still in the game"]}
+    ], "column_lines": [2, 3], "verdict_line": 4, "verdict": "Small risk = you survive the bad weeks", "lines": [
+      {"en": "Why only one percent? Because losing streaks always come.", "fa": "چرا فقط یک درصد؟ چون رشتهٔ ضررها همیشه می‌آید."},
+      {"en": "Even a good trader can lose ten trades in a row.", "fa": "حتی یک تریدر خوب هم می‌تواند ده معامله پشت سر هم ببازد."},
+      {"en": "Risking ten percent each time, ten losses leave you down about sixty five percent. You would need about one hundred eighty seven percent just to get back.", "fa": "با ریسک ده درصد در هر معامله، بعد از ده ضرر حدود ۶۵ درصد حسابت رفته؛ و برای برگشتن حدود ۱۸۷ درصد سود لازم داری."},
+      {"en": "Risking one percent, you are down only about ten percent, and eleven percent brings you back.", "fa": "با ریسک یک درصد فقط حدود ده درصد پایینی و با یازده درصد سود برمی‌گردی."},
+      {"en": "Small risk means you survive the bad weeks, and you are still here for the good ones.", "fa": "ریسک کم یعنی هفته‌های بد را دوام می‌آوری و برای هفته‌های خوب هنوز در بازی هستی."}
+    ]},
+    {"type": "warning", "chapter": "Mistakes", "heading": "Position size mistakes", "items": [
+      "Buying a fixed amount every time, ignoring the stop",
+      "Moving the stop to make the position bigger",
+      "Raising risk after a loss, to win it back"
+    ], "lines": [
+      {"en": "Three common mistakes.", "fa": "سه اشتباه رایج."},
+      {"en": "One. Buying the same amount every time, no matter where the stop is. Then your risk jumps around from trade to trade.", "fa": "یک: هر بار همان مقدار ثابت را خریدن، بدون توجه به جای استاپ؛ آن وقت ریسکت در هر معامله بالا و پایین می‌پرد."},
+      {"en": "Two. Moving the stop closer just so you can buy more. The stop must come from the chart, then the size follows.", "fa": "دو: نزدیک کردن استاپ فقط برای اینکه بیشتر بخری. استاپ باید از نمودار بیاید و حجم بعد از آن."},
+      {"en": "Three. Raising your risk after a loss to win it back fast. That is revenge trading, and it empties accounts.", "fa": "سه: بالا بردن ریسک بعد از ضرر برای جبران سریع؛ این ترید انتقامی است و حساب را خالی می‌کند."}
+    ]},
+    {"type": "points", "chapter": "Recap", "heading": "Recap: the 3-step calculator", "items": [
+      ["1. Risk = account × 1%", "$1,000 → $10", "acc"],
+      ["2. Stop distance from the chart", "60,000 → 58,800 = 2%", "dn"],
+      ["3. Size = risk ÷ stop distance", "$10 ÷ 2% = $500", "up"]
+    ], "lines": [
+      {"en": "Quick recap. Three steps, every trade.", "fa": "جمع‌بندی سریع: سه قدم، در هر معامله."},
+      {"en": "One. Your risk is one percent of the account. One thousand dollars gives ten.", "fa": "یک: ریسک یک درصد حساب است؛ هزار دلار یعنی ده دلار."},
+      {"en": "Two. Find the stop distance from the chart. Here, two percent.", "fa": "دو: فاصلهٔ استاپ را از نمودار پیدا کن؛ اینجا دو درصد."},
+      {"en": "Three. Position size is risk divided by stop distance. Five hundred dollars.", "fa": "سه: حجم پوزیشن برابر ریسک تقسیم بر فاصلهٔ استاپ است؛ پانصد دلار."}
+    ]},
+    {"type": "outro", "chapter": "Next lesson", "next": "Lesson 8: Support & resistance", "lines": [
+      {"en": "Next lesson: support and resistance. How to find the levels where price turns, and where your stops and targets belong.", "fa": "درس بعد: حمایت و مقاومت؛ چطور سطح‌هایی را پیدا کنی که قیمت از آن برمی‌گردد و استاپ و حد سود کجا باید باشد."},
+      {"en": "Subscribe so you don't miss it. This is education, not financial advice.", "fa": "سابسکرایب کن تا جا نمانی. این آموزش است، نه توصیهٔ مالی."}
+    ]}
+  ]
+}
