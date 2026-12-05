@@ -1,28 +1,29 @@
 voice: en-US-AndrewMultilingualNeural
-rendering ep07: 235.3s
-  ep07-long.mp4: 5007681 bytes > limit, re-encoding smaller
+rendering ep08: 273.4s
+  ep08-long.mp4: 6369771 bytes > limit, re-encoding smaller
+  ep08-long.mp4: 5330756 bytes > limit, re-encoding smaller
 {
- "id": "ep07",
- "duration": 235.3,
- "chapters": "0:00 Intro\n0:14 The 1% rule\n0:38 Stop distance\n0:59 The formula\n1:22 Tight vs wide stop\n1:50 Leverage\n2:19 Losing streaks\n2:50 Mistakes\n3:16 Recap\n3:38 Next lesson",
- "long_bytes": 4257240,
- "short_bytes": 387005
+ "id": "ep08",
+ "duration": 273.4,
+ "chapters": "0:00 Intro\n0:20 Support\n0:45 Resistance\n1:10 Finding levels\n1:46 Zones, not lines\n2:15 Role reversal\n2:43 Trade plan\n3:26 Mistakes\n3:52 Recap\n4:16 Next lesson",
+ "long_bytes": 4367545,
+ "short_bytes": 537282
 }
   github-release: rc=0 err=''
-  verify https://github.com/SIAMAK-PACAR/cryptoai-main-site/releases/download/academy-media/ep07-long-1796375826.mp4: 200 application/octet-stream ok=True
+  verify https://github.com/SIAMAK-PACAR/cryptoai-main-site/releases/download/academy-media/ep08-long-1796462966.mp4: 200 application/octet-stream ok=True
   github-release: rc=0 err=''
-  verify https://github.com/SIAMAK-PACAR/cryptoai-main-site/releases/download/academy-media/ep07-short-1796375829.mp4: 200 application/octet-stream ok=True
+  verify https://github.com/SIAMAK-PACAR/cryptoai-main-site/releases/download/academy-media/ep08-short-1796462968.mp4: 200 application/octet-stream ok=True
   github-release: rc=0 err=''
-  verify https://github.com/SIAMAK-PACAR/cryptoai-main-site/releases/download/academy-media/ep07-thumb-1796375831.jpg: 200 application/octet-stream ok=True
+  verify https://github.com/SIAMAK-PACAR/cryptoai-main-site/releases/download/academy-media/ep08-thumb-1796462970.jpg: 200 application/octet-stream ok=True
 {
- "id": "ep07",
- "duration": 235.3,
- "chapters": "0:00 Intro\n0:14 The 1% rule\n0:38 Stop distance\n0:59 The formula\n1:22 Tight vs wide stop\n1:50 Leverage\n2:19 Losing streaks\n2:50 Mistakes\n3:16 Recap\n3:38 Next lesson",
- "long_bytes": 4257240,
- "short_bytes": 387005,
- "long_url": "https://github.com/SIAMAK-PACAR/cryptoai-main-site/releases/download/academy-media/ep07-long-1796375826.mp4",
- "short_url": "https://github.com/SIAMAK-PACAR/cryptoai-main-site/releases/download/academy-media/ep07-short-1796375829.mp4",
- "thumb_url": "https://github.com/SIAMAK-PACAR/cryptoai-main-site/releases/download/academy-media/ep07-thumb-1796375831.jpg",
- "built_at": "2026-12-04T09:17:13+00:00",
+ "id": "ep08",
+ "duration": 273.4,
+ "chapters": "0:00 Intro\n0:20 Support\n0:45 Resistance\n1:10 Finding levels\n1:46 Zones, not lines\n2:15 Role reversal\n2:43 Trade plan\n3:26 Mistakes\n3:52 Recap\n4:16 Next lesson",
+ "long_bytes": 4367545,
+ "short_bytes": 537282,
+ "long_url": "https://github.com/SIAMAK-PACAR/cryptoai-main-site/releases/download/academy-media/ep08-long-1796462966.mp4",
+ "short_url": "https://github.com/SIAMAK-PACAR/cryptoai-main-site/releases/download/academy-media/ep08-short-1796462968.mp4",
+ "thumb_url": "https://github.com/SIAMAK-PACAR/cryptoai-main-site/releases/download/academy-media/ep08-thumb-1796462970.jpg",
+ "built_at": "2026-12-05T09:29:31+00:00",
  "published": false
 }
