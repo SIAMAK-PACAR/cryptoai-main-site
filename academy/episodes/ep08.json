@@ -1,0 +1,584 @@
+{
+ "id": "ep08",
+ "number": 8,
+ "level": "CHART",
+ "title": "Support & resistance",
+ "subtitle": "Find the levels where price turns, and where stops and targets belong",
+ "yt_title": "Support & Resistance Explained: Where Price Turns (with a Trade Plan) | Lesson 8 | حمایت و مقاومت",
+ "yt_short_title": "Old resistance becomes new support | مقاومت شکسته = حمایت جدید #shorts",
+ "summary_en": "Lesson 8 of the CryptoAI Academy course: support and resistance. What support and resistance are and why price turns there, how to find strong levels (several touches, long wicks, round numbers, higher timeframes), why levels are zones and not exact lines, how broken resistance becomes new support (the retest), and a full worked trade plan using the levels: entry near support, stop below the zone, take-profit before resistance, R:R about 1:3 and position size with the 1% rule. Plus the most common mistakes.",
+ "summary_fa": "درس هشتم دورهٔ آکادمی CryptoAI: حمایت و مقاومت. حمایت و مقاومت چیست و چرا قیمت آنجا برمی‌گردد، چطور سطح‌های قوی را پیدا کنیم (چند بار برخورد، فتیله‌های بلند، عددهای رُند، تایم‌فریم بالاتر)، چرا سطح‌ها «ناحیه» هستند نه یک خط دقیق، چطور مقاومت شکسته به حمایت جدید تبدیل می‌شود (پولبک)، و یک نقشهٔ معاملهٔ کامل با عدد: ورود نزدیک حمایت، استاپ زیر ناحیه، حد سود قبل از مقاومت، ریسک به ریوارد حدود ۱ به ۳ و حجم معامله با قانون ۱٪. به‌علاوهٔ اشتباه‌های رایج.",
+ "thumb": {
+  "lines": [
+   "SUPPORT &",
+   "RESISTANCE"
+  ],
+  "fa": "قیمت کجا برمی‌گردد؟",
+  "icon": "chain",
+  "color": "up"
+ },
+ "short_scenes": [
+  5
+ ],
+ "short_hook": "Old resistance becomes new support",
+ "short_hook_fa": "مقاومت شکسته = حمایت جدید",
+ "scenes": [
+  {
+   "type": "title",
+   "chapter": "Intro",
+   "lines": [
+    {
+     "en": "Welcome back to CryptoAI Academy.",
+     "fa": "دوباره به آکادمی CryptoAI خوش آمدی."
+    },
+    {
+     "en": "Lesson eight. Support and resistance. The levels where price turns, and where your stops and targets belong.",
+     "fa": "درس هشتم: حمایت و مقاومت؛ سطح‌هایی که قیمت از آنجا برمی‌گردد و جایی که استاپ و حد سودت باید باشد."
+    },
+    {
+     "en": "Every lesson so far said: put the stop below support, and the target before resistance. Today you learn how to find them.",
+     "fa": "تا اینجا هر درس گفت استاپ را زیر حمایت و حد سود را قبل از مقاومت بگذار؛ امروز یاد می‌گیری آن‌ها را پیدا کنی."
+    }
+   ]
+  },
+  {
+   "type": "ladder",
+   "chapter": "Support",
+   "heading": "Support: where buyers wait",
+   "range": [
+    56000,
+    62000
+   ],
+   "price": 60000,
+   "moves": [
+    {
+     "line": 1,
+     "to": 57650,
+     "dur": 1.6,
+     "delay": 0.3
+    },
+    {
+     "line": 1,
+     "to": 59400,
+     "dur": 1.4,
+     "delay": 2.1
+    },
+    {
+     "line": 2,
+     "to": 57600,
+     "dur": 1.4,
+     "delay": 0.3
+    },
+    {
+     "line": 2,
+     "to": 59800,
+     "dur": 1.4,
+     "delay": 1.9
+    }
+   ],
+   "levels": [
+    {
+     "line": 1,
+     "price": 57500,
+     "label": "Support",
+     "color": "up",
+     "note": "Buyers step in here"
+    }
+   ],
+   "notes": [
+    {
+     "line": 3,
+     "text": "Touched 2 times and held = a level traders watch",
+     "color": "up",
+     "y": 250
+    }
+   ],
+   "lines": [
+    {
+     "en": "Support is a price level where buying is strong enough to stop a fall.",
+     "fa": "حمایت سطحی است که در آن خرید آن‌قدر قوی است که ریزش را متوقف کند."
+    },
+    {
+     "en": "Watch. Bitcoin falls to fifty seven thousand five hundred, and buyers step in. Price bounces.",
+     "fa": "ببین: بیت‌کوین تا ۵۷ هزار و ۵۰۰ پایین می‌آید و خریدارها وارد می‌شوند؛ قیمت برمی‌گردد."
+    },
+    {
+     "en": "Later it comes back to the same level, and bounces again.",
+     "fa": "بعد دوباره به همان سطح برمی‌گردد و باز هم بالا می‌رود."
+    },
+    {
+     "en": "Why? Traders remember that price. People who missed the first bounce place buy orders there. So the level becomes self fulfilling.",
+     "fa": "چرا؟ تریدرها آن قیمت را یادشان است؛ کسانی که بار اول جا ماندند آنجا سفارش خرید می‌گذارند. پس سطح خودش را تأیید می‌کند."
+    }
+   ]
+  },
+  {
+   "type": "ladder",
+   "chapter": "Resistance",
+   "heading": "Resistance: where sellers wait",
+   "range": [
+    56000,
+    62000
+   ],
+   "price": 58000,
+   "moves": [
+    {
+     "line": 1,
+     "to": 61350,
+     "dur": 1.6,
+     "delay": 0.3
+    },
+    {
+     "line": 1,
+     "to": 59200,
+     "dur": 1.4,
+     "delay": 2.1
+    },
+    {
+     "line": 2,
+     "to": 61400,
+     "dur": 1.4,
+     "delay": 0.3
+    },
+    {
+     "line": 2,
+     "to": 58800,
+     "dur": 1.4,
+     "delay": 1.9
+    }
+   ],
+   "levels": [
+    {
+     "line": 1,
+     "price": 61500,
+     "label": "Resistance",
+     "color": "dn",
+     "note": "Sellers take profit here"
+    }
+   ],
+   "notes": [
+    {
+     "line": 3,
+     "text": "Resistance = a ceiling, support = a floor",
+     "color": "acc",
+     "y": 790
+    }
+   ],
+   "lines": [
+    {
+     "en": "Resistance is the opposite. A level where selling is strong enough to stop a rise.",
+     "fa": "مقاومت برعکس است؛ سطحی که فروش آن‌قدر قوی است که صعود را متوقف کند."
+    },
+    {
+     "en": "Price climbs to sixty one thousand five hundred, and sellers take profit. It drops.",
+     "fa": "قیمت تا ۶۱ هزار و ۵۰۰ بالا می‌رود و فروشنده‌ها سود می‌گیرند؛ قیمت پایین می‌آید."
+    },
+    {
+     "en": "It tries again, and gets rejected again.",
+     "fa": "دوباره تلاش می‌کند و دوباره پس زده می‌شود."
+    },
+    {
+     "en": "Think of resistance as a ceiling, and support as a floor. Price often moves between them, for days or weeks.",
+     "fa": "مقاومت را مثل سقف و حمایت را مثل کف در نظر بگیر؛ قیمت اغلب روزها یا هفته‌ها بینشان حرکت می‌کند."
+    }
+   ]
+  },
+  {
+   "type": "points",
+   "chapter": "Finding levels",
+   "heading": "How to find strong levels",
+   "items": [
+    [
+     "Several touches",
+     "2–3 bounces from the same area",
+     "up"
+    ],
+    [
+     "Long wicks",
+     "Fast rejections show strong orders",
+     "acc"
+    ],
+    [
+     "Round numbers",
+     "50,000 · 60,000 · 100,000",
+     "blue"
+    ],
+    [
+     "Higher timeframe first",
+     "Daily levels beat 15-minute levels",
+     "purp"
+    ]
+   ],
+   "lines": [
+    {
+     "en": "How do you find strong levels? Four clues.",
+     "fa": "سطح‌های قوی را چطور پیدا کنی؟ چهار نشانه."
+    },
+    {
+     "en": "One. Several touches. Two or three bounces from the same area make a level stronger.",
+     "fa": "یک: چند بار برخورد. دو یا سه بار برگشت از یک ناحیه، سطح را قوی‌تر می‌کند."
+    },
+    {
+     "en": "Two. Long wicks. A fast rejection, like we saw in lesson three, shows big orders waiting.",
+     "fa": "دو: فتیله‌های بلند. یک برگشت سریع، مثل درس سوم، نشان می‌دهد سفارش‌های بزرگی منتظرند."
+    },
+    {
+     "en": "Three. Round numbers. Fifty thousand, sixty thousand, one hundred thousand. Humans love them, so orders pile up there.",
+     "fa": "سه: عددهای رُند؛ ۵۰ هزار، ۶۰ هزار، ۱۰۰ هزار. آدم‌ها عاشقشان هستند، پس سفارش‌ها آنجا جمع می‌شوند."
+    },
+    {
+     "en": "Four. Start with the higher timeframe. A level on the daily chart is much stronger than one on fifteen minutes.",
+     "fa": "چهار: از تایم‌فریم بالاتر شروع کن. سطحی که روی نمودار روزانه است خیلی قوی‌تر از سطح ۱۵ دقیقه‌ای است."
+    }
+   ]
+  },
+  {
+   "type": "ladder",
+   "chapter": "Zones, not lines",
+   "heading": "Levels are zones, not exact lines",
+   "range": [
+    56000,
+    60000
+   ],
+   "price": 59000,
+   "moves": [
+    {
+     "line": 1,
+     "to": 57750,
+     "dur": 1.5,
+     "delay": 0.4
+    },
+    {
+     "line": 1,
+     "to": 58600,
+     "dur": 1.2,
+     "delay": 2.1
+    },
+    {
+     "line": 2,
+     "to": 57250,
+     "dur": 1.5,
+     "delay": 0.3
+    },
+    {
+     "line": 2,
+     "to": 58700,
+     "dur": 1.2,
+     "delay": 2.0
+    }
+   ],
+   "levels": [
+    {
+     "line": 1,
+     "price": 57700,
+     "label": "Zone top",
+     "color": "up"
+    },
+    {
+     "line": 1,
+     "price": 57300,
+     "label": "Zone bottom",
+     "color": "up"
+    }
+   ],
+   "notes": [
+    {
+     "line": 3,
+     "text": "Expect wicks inside the zone. Stop goes below it.",
+     "color": "acc",
+     "y": 250
+    }
+   ],
+   "lines": [
+    {
+     "en": "Important. A level is a zone, not one exact price.",
+     "fa": "نکتهٔ مهم: یک سطح «ناحیه» است، نه یک قیمت دقیق."
+    },
+    {
+     "en": "Here, the first bounce came at fifty seven thousand seven hundred.",
+     "fa": "اینجا برگشت اول از ۵۷ هزار و ۷۰۰ بود."
+    },
+    {
+     "en": "The second dipped to fifty seven thousand two hundred fifty, a little deeper, and still bounced.",
+     "fa": "دومی تا ۵۷ هزار و ۲۵۰ پایین رفت، کمی عمیق‌تر، و باز هم برگشت."
+    },
+    {
+     "en": "So draw a zone, from fifty seven thousand three hundred to fifty seven thousand seven hundred. Expect wicks inside it, and keep your stop below the whole zone.",
+     "fa": "پس یک ناحیه بکش، از ۵۷ هزار و ۳۰۰ تا ۵۷ هزار و ۷۰۰. انتظار فتیله داخلش را داشته باش و استاپ را زیر کل ناحیه بگذار."
+    }
+   ]
+  },
+  {
+   "type": "ladder",
+   "chapter": "Role reversal",
+   "heading": "Broken resistance becomes support",
+   "range": [
+    57000,
+    63000
+   ],
+   "price": 58500,
+   "moves": [
+    {
+     "line": 1,
+     "to": 59900,
+     "dur": 1.4,
+     "delay": 0.3
+    },
+    {
+     "line": 1,
+     "to": 59000,
+     "dur": 1.2,
+     "delay": 1.9
+    },
+    {
+     "line": 2,
+     "to": 61400,
+     "dur": 1.8,
+     "delay": 0.3
+    },
+    {
+     "line": 3,
+     "to": 60150,
+     "dur": 1.6,
+     "delay": 0.3
+    },
+    {
+     "line": 4,
+     "to": 62300,
+     "dur": 2.0,
+     "delay": 0.3
+    }
+   ],
+   "levels": [
+    {
+     "line": 1,
+     "price": 60000,
+     "label": "Resistance → new support",
+     "color": "acc"
+    }
+   ],
+   "notes": [
+    {
+     "line": 2,
+     "until": 3,
+     "text": "Breakout above 60,000",
+     "color": "up",
+     "y": 250
+    },
+    {
+     "line": 3,
+     "until": 4,
+     "text": "Retest: the old ceiling is now the floor",
+     "color": "acc",
+     "y": 250
+    },
+    {
+     "line": 4,
+     "text": "Many traders buy the retest, not the breakout",
+     "color": "up",
+     "y": 250
+    }
+   ],
+   "lines": [
+    {
+     "en": "Now one of the most useful patterns in trading.",
+     "fa": "حالا یکی از کاربردی‌ترین الگوهای ترید."
+    },
+    {
+     "en": "Sixty thousand is resistance. Price gets rejected there.",
+     "fa": "۶۰ هزار مقاومت است؛ قیمت آنجا پس زده می‌شود."
+    },
+    {
+     "en": "Then buyers break through, and price runs higher.",
+     "fa": "بعد خریدارها آن را می‌شکنند و قیمت بالاتر می‌رود."
+    },
+    {
+     "en": "Often it comes back down to test the level from above. This is the retest. The old ceiling is now the floor.",
+     "fa": "اغلب قیمت برمی‌گردد تا سطح را از بالا تست کند؛ این پولبک است. سقف قبلی حالا کف شده."
+    },
+    {
+     "en": "If it holds, price continues up. Many traders wait for this retest instead of chasing the breakout. It gives a much tighter stop.",
+     "fa": "اگر حفظ شود، قیمت به بالا ادامه می‌دهد. خیلی از تریدرها به‌جای دنبال کردن شکست، منتظر همین پولبک می‌مانند؛ استاپ خیلی نزدیک‌تری می‌دهد."
+    }
+   ]
+  },
+  {
+   "type": "ladder",
+   "chapter": "Trade plan",
+   "heading": "Worked trade plan with levels",
+   "range": [
+    56000,
+    62000
+   ],
+   "price": 58800,
+   "moves": [
+    {
+     "line": 1,
+     "to": 58000,
+     "dur": 1.4,
+     "delay": 0.4
+    },
+    {
+     "line": 4,
+     "to": 60900,
+     "dur": 2.2,
+     "delay": 0.4
+    }
+   ],
+   "levels": [
+    {
+     "line": 1,
+     "price": 57500,
+     "label": "Support zone",
+     "color": "up"
+    },
+    {
+     "line": 1,
+     "price": 61500,
+     "label": "Resistance",
+     "color": "dn"
+    },
+    {
+     "line": 2,
+     "price": 58000,
+     "label": "Entry",
+     "color": "blue"
+    },
+    {
+     "line": 2,
+     "price": 57100,
+     "label": "Stop",
+     "color": "dn",
+     "note": "Risk 900"
+    },
+    {
+     "line": 3,
+     "price": 61000,
+     "label": "Take profit",
+     "color": "acc",
+     "note": "Reward 3,000"
+    }
+   ],
+   "notes": [
+    {
+     "line": 3,
+     "until": 4,
+     "text": "R:R = 900 : 3,000 ≈ 1 : 3.3",
+     "color": "acc",
+     "y": 790
+    },
+    {
+     "line": 4,
+     "text": "Size: $10 ÷ 1.55% ≈ $645  ·  target hit ✓",
+     "color": "up",
+     "y": 790
+    }
+   ],
+   "lines": [
+    {
+     "en": "Let's put it all together, with numbers.",
+     "fa": "بیا همه را با عدد کنار هم بگذاریم."
+    },
+    {
+     "en": "Support zone around fifty seven thousand five hundred. Resistance at sixty one thousand five hundred. Price pulls back toward support.",
+     "fa": "ناحیهٔ حمایت حدود ۵۷ هزار و ۵۰۰ است و مقاومت روی ۶۱ هزار و ۵۰۰. قیمت به سمت حمایت پولبک می‌زند."
+    },
+    {
+     "en": "Entry at fifty eight thousand. Stop below the zone, at fifty seven thousand one hundred. Risk, nine hundred dollars per Bitcoin.",
+     "fa": "ورود روی ۵۸ هزار. استاپ زیر ناحیه، روی ۵۷ هزار و ۱۰۰. ریسک: ۹۰۰ دلار برای هر بیت‌کوین."
+    },
+    {
+     "en": "Take profit at sixty one thousand, just before resistance. Reward, three thousand. That is about one to three point three.",
+     "fa": "حد سود روی ۶۱ هزار، کمی قبل از مقاومت. ریوارد: سه هزار دلار؛ یعنی حدود یک به سه و سه دهم."
+    },
+    {
+     "en": "And the size, from lesson seven. Stop distance is about one point five five percent. Ten dollars risk divided by that is about six hundred forty five dollars.",
+     "fa": "و حجم، از درس هفتم: فاصلهٔ استاپ حدود ۱٫۵۵ درصد است؛ ده دلار ریسک تقسیم بر آن می‌شود حدود ۶۴۵ دلار."
+    }
+   ]
+  },
+  {
+   "type": "warning",
+   "chapter": "Mistakes",
+   "heading": "Support & resistance mistakes",
+   "items": [
+    "Drawing 20 lines until every price is a 'level'",
+    "Putting the stop exactly on the level",
+    "Thinking a level can never break"
+   ],
+   "lines": [
+    {
+     "en": "Three common mistakes.",
+     "fa": "سه اشتباه رایج."
+    },
+    {
+     "en": "One. Drawing twenty lines until every price is a level. Keep only the clearest two or three.",
+     "fa": "یک: کشیدن بیست خط تا جایی که هر قیمتی «سطح» شود. فقط دو یا سه سطح واضح را نگه دار."
+    },
+    {
+     "en": "Two. Putting the stop exactly on the level. Wicks love to poke through it. Stop goes below the zone.",
+     "fa": "دو: گذاشتن استاپ دقیقاً روی سطح؛ فتیله‌ها عاشق رد شدن از آن هستند. استاپ باید زیر ناحیه باشد."
+    },
+    {
+     "en": "Three. Believing a level can never break. Every level breaks eventually. That is exactly why you always use a stop.",
+     "fa": "سه: باور اینکه یک سطح هیچ‌وقت نمی‌شکند. هر سطحی بالاخره می‌شکند؛ دقیقاً به همین دلیل همیشه استاپ می‌گذاری."
+    }
+   ]
+  },
+  {
+   "type": "points",
+   "chapter": "Recap",
+   "heading": "Recap",
+   "items": [
+    [
+     "Support = floor, resistance = ceiling",
+     "Price often turns there",
+     "up"
+    ],
+    [
+     "Levels are zones",
+     "Several touches, wicks, round numbers",
+     "acc"
+    ],
+    [
+     "Broken resistance → new support",
+     "Buy the retest, stop below the zone",
+     "blue"
+    ]
+   ],
+   "lines": [
+    {
+     "en": "Quick recap.",
+     "fa": "جمع‌بندی سریع:"
+    },
+    {
+     "en": "Support is a floor where buyers wait. Resistance is a ceiling where sellers wait.",
+     "fa": "حمایت کفی است که خریدارها منتظرند؛ مقاومت سقفی است که فروشنده‌ها منتظرند."
+    },
+    {
+     "en": "Levels are zones. Find them with several touches, long wicks, round numbers and the higher timeframe.",
+     "fa": "سطح‌ها ناحیه هستند؛ با چند بار برخورد، فتیلهٔ بلند، عدد رُند و تایم‌فریم بالاتر پیدایشان کن."
+    },
+    {
+     "en": "Broken resistance often becomes new support. Stop below the zone, target before the next level.",
+     "fa": "مقاومت شکسته اغلب حمایت جدید می‌شود. استاپ زیر ناحیه، حد سود قبل از سطح بعدی."
+    }
+   ]
+  },
+  {
+   "type": "outro",
+   "chapter": "Next lesson",
+   "next": "Lesson 9: Trend & the EMA",
+   "lines": [
+    {
+     "en": "Next lesson: trends and the moving average. How to tell if the market is going up, down, or sideways, in one glance.",
+     "fa": "درس بعد: روند و میانگین متحرک؛ چطور با یک نگاه بفهمی بازار صعودی است، نزولی یا خنثی."
+    },
+    {
+     "en": "Subscribe so you don't miss it. This is education, not financial advice.",
+     "fa": "سابسکرایب کن تا جا نمانی. این آموزش است، نه توصیهٔ مالی."
+    }
+   ]
+  }
+ ]
+}
