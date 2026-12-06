@@ -66,7 +66,7 @@
         (rk.approved ? t("✓ تأیید شد", "✓ Approved") : t("⊘ رد شد: معامله متوقف شد", "⊘ Rejected: trade stopped")) + " · " + t("فاصلهٔ استاپ ", "stop ") + rk.stop_pct + "%"],
       ["06", t("بک‌تستر", "Backtester"), "#a855f7",
         t("بک‌تست " + d.years + " سال: ", d.years + "-year backtest: ") + t("برد ", "win ") + bt.win_rate + "% · " + t("بازده ", "return ") + (bt.ret > 0 ? "+" : "") + bt.ret + "% · " + t("افت ", "drawdown ") + "-" + bt.mdd + "%"],
-      ["✺", t("مغز مشترک", "Shared brain"), "#e8742a", t(d.chief.fa, d.chief.en)]
+      ["✺", t("مغز مشترک", "Shared brain"), "#22d3ee", t(d.chief.fa, d.chief.en)]
     ];
     box.innerHTML = "";
     cards.forEach(function (c) {
@@ -76,7 +76,7 @@
       name.style.cssText = "font-weight:700;font-size:13px;color:" + c[2] + ";margin-bottom:4px;display:flex;gap:6px;align-items:center;";
       var num = document.createElement("span");
       num.textContent = c[0];
-      num.style.cssText = "background:#e8742a;color:#fff;border-radius:5px;padding:0 5px;font:700 11px monospace;";
+      num.style.cssText = "background:#22d3ee;color:#04121a;border-radius:5px;padding:0 5px;font:700 11px monospace;";
       name.appendChild(num);
       name.appendChild(document.createTextNode(c[1]));
       var txt = document.createElement("div");
@@ -87,7 +87,7 @@
     var a = document.createElement("a");
     a.href = (EN ? "/en/lab" : "/lab") + "?coin=" + encodeURIComponent(d.sym);
     a.textContent = t("اتاق معاملات کامل با بک‌تست و نمودار ←", "Open the full trading room with backtest chart →");
-    a.style.cssText = "grid-column:1/-1;display:block;text-align:center;background:#e8742a;color:#fff;border-radius:10px;padding:9px;font-weight:700;text-decoration:none;";
+    a.style.cssText = "grid-column:1/-1;display:block;font-family:var(--f-body);text-align:center;background:#22d3ee;color:#04121a;border-radius:10px;padding:9px;font-weight:700;text-decoration:none;";
     box.appendChild(a);
     return true;
   }

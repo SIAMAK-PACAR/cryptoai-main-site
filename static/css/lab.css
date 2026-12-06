@@ -1,12 +1,12 @@
 /* AI Trading Room — "trading desk slides": warm paper panels with contour lines, orange accent,
    white cards with corner marks and dashed feature tiles. Sits inside the site's dark shell. */
-.lab{--or:#e8742a;--or-2:#f08a45;--paper:#f3f0ea;--ink:#16130f;--ink-2:#5e574d;--card:#fff;--hair:#e6e0d6;
-  --g:#2f9e6d;--r:#d6473d;max-width:1000px;margin-inline:auto;padding-block:22px 48px}
+.lab{--or:var(--brand);--or-2:rgba(34,211,238,.55);--paper:var(--panel);--ink:var(--fg);--ink-2:var(--muted);--card:var(--panel-2);--hair:var(--line);
+  --g:var(--up);--r:var(--down);max-width:1000px;margin-inline:auto;padding-block:22px 48px}
 
 /* slide */
 .lab-sec{position:relative;background-color:var(--paper);color:var(--ink);border-radius:26px;padding:22px clamp(16px,4vw,40px) 28px;overflow:hidden;
-  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='600' height='600' viewBox='0 0 600 600'%3E%3Cg fill='none' stroke='%23d9d2c6' stroke-width='1'%3E%3Cpath d='M-20 80c90-40 160 30 250 0s170-60 260-10 130 40 140 30'/%3E%3Cpath d='M-20 140c100-50 170 40 260 5s160-50 250 0 140 30 150 20'/%3E%3Cpath d='M-20 210c90-30 180 50 270 10s150-60 240-15 140 40 150 30'/%3E%3Cpath d='M-20 290c110-40 160 30 260 0s170-40 250 10 130 20 150 15'/%3E%3Cpath d='M-20 370c90-50 180 40 270 0s160-50 250-5 140 30 150 20'/%3E%3Cpath d='M-20 450c100-30 170 50 260 10s160-60 250-10 140 40 150 30'/%3E%3Cpath d='M-20 530c90-40 170 30 260 0s170-50 250 0 140 30 150 20'/%3E%3C/g%3E%3C/svg%3E");
-  background-size:600px 600px;box-shadow:0 1px 0 rgba(255,255,255,.04) inset;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='600' height='600' viewBox='0 0 600 600'%3E%3Cg fill='none' stroke='%231f2c44' stroke-width='1'%3E%3Cpath d='M-20 80c90-40 160 30 250 0s170-60 260-10 130 40 140 30'/%3E%3Cpath d='M-20 140c100-50 170 40 260 5s160-50 250 0 140 30 150 20'/%3E%3Cpath d='M-20 210c90-30 180 50 270 10s150-60 240-15 140 40 150 30'/%3E%3Cpath d='M-20 290c110-40 160 30 260 0s170-40 250 10 130 20 150 15'/%3E%3Cpath d='M-20 370c90-50 180 40 270 0s160-50 250-5 140 30 150 20'/%3E%3Cpath d='M-20 450c100-30 170 50 260 10s160-60 250-10 140 40 150 30'/%3E%3Cpath d='M-20 530c90-40 170 30 260 0s170-50 250 0 140 30 150 20'/%3E%3C/g%3E%3C/svg%3E");
+  background-size:600px 600px;border:1px solid var(--line);
   opacity:0;transform:translateY(12px);transition:opacity .5s ease,transform .5s ease}
 .lab-sec.in{opacity:1;transform:none}
 .lab-sec a{color:var(--or)}
@@ -15,9 +15,9 @@
 .lab-brand b{font:800 20px/1 "Space Grotesk","Inter",var(--f-body);letter-spacing:.02em}
 .lab-brand small{font:700 10.5px/1.4 var(--f-mono);letter-spacing:.14em;color:var(--ink)}
 .lab-desk{font:700 11.5px var(--f-mono);letter-spacing:.2em;color:var(--ink);opacity:.85}
-.lab-count{margin-inline-start:auto;background:#6b6863;color:#fff;border-radius:999px;padding:6px 14px;font-size:14px}
-.lab-tag{display:inline-block;background:var(--or);color:#fff;font-weight:700;font-size:13px;border-radius:8px;padding:5px 12px}
-.lab-sec h1,.lab-sec h2{font-family:var(--f-body);font-weight:800;letter-spacing:-.01em;line-height:1.22;text-wrap:balance;color:var(--ink)}
+.lab-count{margin-inline-start:auto;background:var(--panel-2);color:var(--muted);border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:14px}
+.lab-tag{display:inline-block;background:var(--or);color:var(--brand-ink);font-weight:700;font-size:13px;border-radius:8px;padding:5px 12px}
+.lab-sec h1,.lab-sec h2{font-family:var(--f-display);font-weight:400;letter-spacing:-.01em;line-height:1.22;text-wrap:balance;color:var(--ink)}
 .lab-sec h1{font-size:clamp(30px,5.4vw,54px);margin:4px 0 10px}
 .lab-sec h2{font-size:clamp(26px,4.4vw,44px);margin:12px 0 18px}
 .lab-sec h1 span,.lab-sec h2 span{color:var(--or)}
@@ -25,8 +25,8 @@
 .lab-lead b{color:var(--ink)}
 
 /* white cards with "+" corner marks */
-.lab-card{position:relative;background:var(--card);border-radius:18px;padding:16px 18px;margin-bottom:14px;box-shadow:0 1px 2px rgba(22,19,15,.05),0 8px 24px -16px rgba(22,19,15,.25)}
-.lab-card::before,.lab-card::after{content:"+";position:absolute;color:#c9c1b4;font:400 14px/1 var(--f-mono)}
+.lab-card{position:relative;background:var(--card);border-radius:18px;padding:16px 18px;margin-bottom:14px;box-shadow:0 0 0 1px var(--line)}
+.lab-card::before,.lab-card::after{content:"+";position:absolute;color:var(--line);font:400 14px/1 var(--f-mono)}
 .lab-card::before{top:8px;inset-inline-end:10px}
 .lab-card::after{bottom:8px;inset-inline-start:10px}
 .lab-card h3{font-size:17px;font-weight:800;margin-bottom:8px;display:flex;gap:10px;align-items:baseline;flex-wrap:wrap;justify-content:space-between}
@@ -38,7 +38,7 @@
 .lab-check,.lab-news{list-style:none;display:flex;flex-direction:column}
 .lab-check li,.lab-news li{display:flex;gap:12px;align-items:center;padding:10px 0;border-bottom:1px solid var(--hair);font-size:15px}
 .lab-check li:last-child,.lab-news li:last-child{border-bottom:0}
-.lab-check li>b,.lab-news li>b{flex:none;width:24px;height:24px;border-radius:50%;display:grid;place-items:center;font-size:12px;border:1.6px solid #b9b2a7;color:#8b8478}
+.lab-check li>b,.lab-news li>b{flex:none;width:24px;height:24px;border-radius:50%;display:grid;place-items:center;font-size:12px;border:1.6px solid var(--muted);color:var(--muted)}
 .lab-check li.ok>b,.lab-news li.ok>b{border-color:var(--g);color:var(--g)}
 .lab-check li.no>b,.lab-news li.no>b{border-color:var(--r);color:var(--r)}
 .lab-check li>span:not(.num){flex:1;font-weight:600}
@@ -47,7 +47,7 @@
 .lab-news a:hover{text-decoration:underline}
 .lab-result{margin-top:12px;border-radius:12px;padding:11px 14px;font-weight:800;text-align:center;border:2px solid}
 .lab-result.good{border-color:var(--g);color:var(--g)}
-.lab-result.wait{border-color:#cfc7bb;color:var(--ink-2)}
+.lab-result.wait{border-color:var(--line);color:var(--ink-2)}
 .lab-result.bad{border-color:var(--r);color:var(--r)}
 
 /* thesis */
@@ -58,7 +58,7 @@
 .lab-row{display:flex;justify-content:space-between;gap:14px;padding:10px 0;border-bottom:1px solid var(--hair);font-size:14.5px}
 .lab-row span{color:var(--ink-2);flex:none;font-weight:700}
 .lab-row b{font-weight:600;text-align:end}
-.lab-pill{display:inline-block;margin-top:12px;border-radius:999px;padding:4px 12px;font-size:13px;border:1.5px solid #cfc7bb;color:var(--ink-2);font-weight:700}
+.lab-pill{display:inline-block;margin-top:12px;border-radius:999px;padding:4px 12px;font-size:13px;border:1.5px solid var(--line);color:var(--ink-2);font-weight:700}
 .lab-pill.good{border-color:var(--g);color:var(--g)}
 
 /* bull vs bear */
@@ -72,13 +72,13 @@
 .lab-vs li:last-child{border-bottom:0}
 .lab-vs .bull li::before{content:"✓";color:var(--g);flex:none;width:20px;height:20px;border:1.5px solid var(--g);border-radius:50%;display:grid;place-items:center;font-size:11px}
 .lab-vs .bear li::before{content:"⊘";color:var(--r);flex:none;width:20px;height:20px;display:grid;place-items:center}
-.lab-vs-badge{width:58px;height:58px;margin-inline:-14px;z-index:1;border-radius:50%;background:var(--or);color:#fff;display:grid;place-items:center;font:800 18px var(--f-mono);box-shadow:0 0 0 6px var(--paper)}
-.lab-note{margin-top:14px;border:1.6px dashed var(--or-2);border-radius:16px;padding:14px 16px;font-size:15px;font-weight:700;background:rgba(255,255,255,.55)}
+.lab-vs-badge{width:58px;height:58px;margin-inline:-14px;z-index:1;border-radius:50%;background:var(--or);color:var(--brand-ink);display:grid;place-items:center;font:800 18px var(--f-mono);box-shadow:0 0 0 6px var(--paper)}
+.lab-note{margin-top:14px;border:1.6px dashed var(--or-2);border-radius:16px;padding:14px 16px;font-size:15px;font-weight:700;background:var(--brand-soft)}
 .lab-note.warn{color:var(--ink)}
 
 /* feature tiles (dashed, like the reference slides) */
 .lab-feats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:18px}
-.lab-feat{position:relative;border:1.6px dashed var(--or-2);border-radius:16px;padding:18px 12px;text-align:center;font-weight:800;font-size:14.5px;background:rgba(255,255,255,.35)}
+.lab-feat{position:relative;border:1.6px dashed var(--or-2);border-radius:16px;padding:18px 12px;text-align:center;font-weight:800;font-size:14.5px;background:transparent}
 .lab-feat i{display:block;font-style:normal;color:var(--or);font-size:24px;line-height:1.3;margin-bottom:6px}
 
 .lab-size p{margin-top:8px;font-size:12.5px}
@@ -86,14 +86,14 @@
 
 /* backtest */
 .lab-chart svg{width:100%;height:210px;display:block}
-.lab-chart .oos{fill:rgba(232,116,42,.08)}
-.lab-chart .base{stroke:#ddd5c9;stroke-dasharray:4 4}
+.lab-chart .oos{fill:rgba(34,211,238,.07)}
+.lab-chart .base{stroke:var(--line);stroke-dasharray:4 4}
 .lab-chart .eq{fill:none;stroke-width:2.4;stroke-linejoin:round}
 .lab-chart .eq.up{stroke:var(--g)}
 .lab-chart .eq.dn{stroke:var(--r)}
 .lab-chart .lbl{fill:var(--or);font-size:12px;font-family:var(--f-body);font-weight:700}
 .lab-stats{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;margin-top:12px}
-.lab-stat{background:#f4f1eb;border-radius:12px;padding:10px 12px}
+.lab-stat{background:var(--panel);border-radius:12px;padding:10px 12px}
 .lab-stat small{display:block;color:var(--ink-2);font-size:12px}
 .lab-stat b{font-size:18px}
 .lab-stat.up b{color:var(--g)}
@@ -108,19 +108,19 @@
 .lab-table td.hot{color:var(--or)}
 .lab-scan{overflow-x:auto}
 .lab-scan tr[role="button"]{cursor:pointer}
-.lab-scan tr[role="button"]:hover td,.lab-scan tr[role="button"]:focus-visible td{background:#faf7f2}
+.lab-scan tr[role="button"]:hover td,.lab-scan tr[role="button"]:focus-visible td{background:var(--panel)}
 
 /* intro slide: numbered agent tiles + shared brain */
 .lab-roster{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:16px 14px;margin:26px 0 16px}
 .lab-roster li{position:relative;background:var(--card);border-radius:16px;padding:22px 10px 16px;text-align:center;font-weight:800;font-size:15px;
-  box-shadow:0 1px 2px rgba(22,19,15,.05),0 8px 24px -16px rgba(22,19,15,.25);transition:box-shadow .3s,transform .3s}
-.lab-roster li b{position:absolute;top:-11px;inset-inline-start:14px;background:var(--or);color:#fff;font:700 12px var(--f-mono);border-radius:6px;padding:3px 7px}
+  box-shadow:0 0 0 1px var(--line);transition:box-shadow .3s,transform .3s}
+.lab-roster li b{position:absolute;top:-11px;inset-inline-start:14px;background:var(--or);color:var(--brand-ink);font:700 12px var(--f-mono);border-radius:6px;padding:3px 7px}
 .lab-roster li i{display:block;font-style:normal;font-size:24px;line-height:1.3;color:var(--ink);margin-bottom:4px}
-.lab-roster li.work{box-shadow:0 0 0 2px var(--or),0 8px 24px -12px rgba(232,116,42,.6);transform:translateY(-2px)}
+.lab-roster li.work{box-shadow:0 0 0 2px var(--or),0 8px 24px -12px rgba(34,211,238,.45);transform:translateY(-2px)}
 .lab-roster li.done{box-shadow:0 0 0 2px var(--g)}
 .lab-roster li.done i{color:var(--g)}
 .lab-brain{display:flex;gap:10px;align-items:center;justify-content:center;margin:6px auto 0;width:max-content;max-width:100%;background:var(--card);border-radius:14px;padding:12px 22px;
-  box-shadow:0 1px 2px rgba(22,19,15,.05),0 8px 24px -16px rgba(22,19,15,.25)}
+  box-shadow:0 0 0 1px var(--line)}
 .lab-brain span{color:var(--ink-2);font-size:13.5px}
 .lab-brain b{font:800 18px "Space Grotesk","Inter",var(--f-body);color:var(--ink)}
 .lab-brain b::first-letter{color:var(--ink)}
@@ -129,10 +129,10 @@
 .lab-controls{display:flex;flex-wrap:wrap;gap:12px;align-items:end;background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:14px;margin:18px 0 6px}
 .lab-coins{display:flex;flex-wrap:wrap;gap:6px;flex:1 1 100%}
 .lab-coins button{border:1px solid var(--line);background:var(--panel-2);color:var(--muted);border-radius:999px;padding:6px 13px;font:600 13px var(--f-mono);min-height:38px}
-.lab-coins button[aria-checked="true"]{background:rgba(232,116,42,.16);border-color:var(--or);color:var(--fg)}
+.lab-coins button[aria-checked="true"]{background:var(--brand-soft);border-color:var(--or);color:var(--fg)}
 .lab-field{display:flex;flex-direction:column;gap:4px;font-size:13px;color:var(--muted)}
 .lab-field input{width:150px;background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:8px 10px;font-family:var(--f-mono);min-height:42px}
-.lab-run{margin-inline-start:auto;background:var(--or);color:#fff;border:0;border-radius:12px;padding:10px 24px;font-weight:800;min-height:46px;transition:transform .15s ease,filter .15s ease}
+.lab-run{margin-inline-start:auto;background:var(--or);color:var(--brand-ink);border:0;border-radius:12px;padding:10px 24px;font-weight:800;min-height:46px;transition:transform .15s ease,filter .15s ease}
 .lab-run:hover{filter:brightness(1.07)}
 .lab-run:active{transform:scale(.97)}
 .lab-status{color:var(--muted);font-size:14px;margin:6px 4px 10px;min-height:1.7em}
