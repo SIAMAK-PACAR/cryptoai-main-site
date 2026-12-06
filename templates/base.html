@@ -32,6 +32,7 @@
     <div class="nav-links">
       <a href="{{ link('home') }}" {% if page=='home' %}aria-current="page"{% endif %}>{{ 'Desk' if EN else 'میز تحلیل' }}</a>
       <a href="{{ link('forecast') }}" {% if page=='forecast' %}aria-current="page"{% endif %}>🔒 {{ 'AI Forecast' if EN else 'پیش‌بینی' }}</a>
+      <a href="{{ link('lab') }}" {% if page=='lab' %}aria-current="page"{% endif %}>🤖 {{ 'AI Trading Room' if EN else 'اتاق معاملات AI' }}</a>
       <a href="{{ link('traders') }}" {% if page=='traders' %}aria-current="page"{% endif %}>🏆 {{ 'Top Traders' if EN else 'تریدرهای برتر' }}</a>
       <a href="{{ link('radio') }}" {% if page=='radio' %}aria-current="page"{% endif %}>{{ 'Radio Globe' if EN else 'کره رادیو' }}</a>
       <a href="{{ link('trader') }}" {% if page=='trader' %}aria-current="page"{% endif %}>{{ 'Market Intel' if EN else 'هوش بازار' }}</a>

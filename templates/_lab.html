@@ -1,0 +1,90 @@
+{# AI Trading Room: six agents scan, research, debate, check risk and backtest a strategy. Educational only: no orders, no exchange accounts. #}
+{% set EN = lang == 'en' %}
+<link rel="stylesheet" href="{{ asset('css/lab.css') }}">
+<div class="wrap lab" dir="{{ 'ltr' if EN else 'rtl' }}">
+  <header class="lab-hero">
+    <span class="lab-kicker">{% if EN %}AI TRADING ROOM{% else %}اتاق معاملات هوش مصنوعی{% endif %}</span>
+    <h1>{% if EN %}6 AI agents. <span>One complete trading room.</span>{% else %}۶ ایجنت هوش مصنوعی. <span>یه اتاق معاملات کامل.</span>{% endif %}</h1>
+    <p>{% if EN %}Each agent has one job, like a real desk at a brokerage: scan, research, argue both sides, check the risk and backtest the strategy on years of real prices. You make the final decision.{% else %}هر ایجنت یه نقش داره؛ دقیقاً مثل یه تیم واقعی توی کارگزاری: اسکن، تحقیق، بحث دو طرف، کنترل ریسک و بک‌تست استراتژی روی چند سال قیمت واقعی. <b>تو فقط تصمیم آخر رو می‌گیری.</b>{% endif %}</p>
+  </header>
+
+  <form class="lab-controls" id="lab-form" onsubmit="return false">
+    <div class="lab-coins" role="radiogroup" aria-label="{{ 'Coin' if EN else 'ارز' }}" id="lab-coins">
+      {% for c in coins %}<button type="button" role="radio" data-s="{{ c }}" aria-checked="{{ 'true' if loop.first else 'false' }}">{{ c }}</button>{% endfor %}
+    </div>
+    <label class="lab-field"><span>{{ 'Account ($)' if EN else 'سرمایه (دلار)' }}</span>
+      <input id="lab-cap" type="number" inputmode="decimal" min="10" step="10" value="1000"></label>
+    <label class="lab-field"><span>{{ 'Risk per trade (%)' if EN else 'ریسک هر معامله (٪)' }}</span>
+      <input id="lab-risk" type="number" inputmode="decimal" min="0.1" max="5" step="0.1" value="1"></label>
+    <button type="button" class="lab-run" id="lab-run">{{ '▶ Run the room' if EN else '▶ اجرای اتاق' }}</button>
+  </form>
+
+  <ol class="lab-roster" id="lab-roster" aria-label="{{ 'Agents' if EN else 'ایجنت‌ها' }}">
+    <li data-a="1"><b>01</b><i>⌕</i><span>{{ 'Market scanner' if EN else 'اسکنر بازار' }}</span></li>
+    <li data-a="2"><b>02</b><i>▤</i><span>{{ 'Fundamental analyst' if EN else 'تحلیلگر بنیادی' }}</span></li>
+    <li data-a="3"><b>03</b><i>↗</i><span>{{ 'Bull analyst' if EN else 'تحلیلگر خوش‌بین' }}</span></li>
+    <li data-a="4"><b>04</b><i>↘</i><span>{{ 'Bear analyst' if EN else 'تحلیلگر بدبین' }}</span></li>
+    <li data-a="5"><b>05</b><i>⛨</i><span>{{ 'Risk manager' if EN else 'مدیر ریسک' }}</span></li>
+    <li data-a="6"><b>06</b><i>◷</i><span>{{ 'Backtester' if EN else 'بک‌تستر' }}</span></li>
+  </ol>
+
+  <p class="lab-status" id="lab-status" aria-live="polite">{{ 'Pick a coin and run the room.' if EN else 'یک ارز انتخاب کن و اتاق را اجرا کن.' }}</p>
+
+  <div id="lab-out" class="lab-out" hidden>
+    <section class="lab-sec" data-a="1">
+      <span class="lab-tag">{{ 'Agent 1 · Market scanner' if EN else 'ایجنت ۱ · اسکنر بازار' }}</span>
+      <h2>{% if EN %}Finds the trade <span>before you do.</span>{% else %}معامله رو <span>قبل از تو</span> پیدا می‌کنه.{% endif %}</h2>
+      <div class="lab-card"><h3>{{ 'Market scan' if EN else 'اسکن بازار' }} <small id="s1-sym"></small></h3><ul class="lab-check" id="s1-checks"></ul><div class="lab-result" id="s1-result"></div></div>
+      <div class="lab-card"><h3>{{ 'All coins at once' if EN else 'همهٔ ارزها هم‌زمان' }} <small>{{ 'tap a row to analyse it' if EN else 'روی هر ردیف بزن تا تحلیل شود' }}</small></h3><div id="s1-scan" class="lab-scan"></div></div>
+    </section>
+
+    <section class="lab-sec" data-a="2">
+      <span class="lab-tag">{{ 'Agent 2 · Fundamental analyst' if EN else 'ایجنت ۲ · تحلیلگر بنیادی' }}</span>
+      <h2>{% if EN %}Examines every opportunity <span>in detail.</span>{% else %}هر فرصت رو <span>ریز به ریز</span> بررسی می‌کنه.{% endif %}</h2>
+      <div class="lab-grid2">
+        <div class="lab-card"><h3>{{ 'Research report' if EN else 'گزارش تحقیق' }}</h3><ul class="lab-news" id="s2-news"></ul></div>
+        <div class="lab-card lab-thesis" id="s2-thesis"></div>
+      </div>
+    </section>
+
+    <section class="lab-sec" data-a="3">
+      <span class="lab-tag">{{ 'Agents 3 & 4 · Bull vs bear' if EN else 'ایجنت‌های ۳ و ۴ · خوش‌بین و بدبین' }}</span>
+      <h2>{% if EN %}They argue <span>over every trade.</span>{% else %}سر هر معامله <span>با هم بحث می‌کنن.</span>{% endif %}</h2>
+      <div class="lab-vs">
+        <div class="lab-card bull"><h3>↗ {{ 'Bull' if EN else 'خوش‌بین' }}</h3><ul id="s3-bull"></ul></div>
+        <div class="lab-vs-badge" aria-hidden="true">VS</div>
+        <div class="lab-card bear"><h3>↘ {{ 'Bear' if EN else 'بدبین' }}</h3><ul id="s3-bear"></ul></div>
+      </div>
+      <div class="lab-note" id="s3-verdict"></div>
+    </section>
+
+    <section class="lab-sec" data-a="5">
+      <span class="lab-tag">{{ 'Agent 5 · Risk manager' if EN else 'ایجنت ۵ · مدیر ریسک' }}</span>
+      <h2>{% if EN %}Stops the <span>bad trades.</span>{% else %}جلوی <span>معامله‌های بد</span> رو می‌گیره.{% endif %}</h2>
+      <div class="lab-grid2">
+        <div class="lab-card"><h3>⛨ {{ 'Risk checklist' if EN else 'چک‌لیست ریسک' }}</h3><ul class="lab-check" id="s5-checks"></ul><div class="lab-result" id="s5-result"></div></div>
+        <div class="lab-card lab-size" id="s5-size"></div>
+      </div>
+    </section>
+
+    <section class="lab-sec" data-a="6">
+      <span class="lab-tag">{{ 'Agent 6 · Backtester' if EN else 'ایجنت ۶ · بک‌تستر' }}</span>
+      <h2>{% if EN %}Backtests the strategy <span>for you.</span>{% else %}استراتژی رو <span>برات بک‌تست</span> می‌کنه.{% endif %}</h2>
+      <div class="lab-card"><h3>{{ 'Backtest result' if EN else 'نتیجهٔ بک‌تست' }} <small id="s6-years"></small></h3>
+        <div class="lab-chart" id="s6-chart"></div>
+        <div class="lab-stats" id="s6-stats"></div>
+        <div class="lab-compare" id="s6-compare"></div>
+      </div>
+      <div class="lab-note warn">⚠ {% if EN %}A good backtest means the strategy is logical, not that profit is guaranteed. The final decision is always yours.{% else %}بک‌تست خوب یعنی استراتژی منطقیه، نه تضمین سود. تصمیم آخر همیشه با خودته.{% endif %}</div>
+    </section>
+
+    <section class="lab-sec lab-chief" data-a="7">
+      <span class="lab-tag">{{ 'Shared brain · Final summary' if EN else 'مغز مشترک · جمع‌بندی' }}</span>
+      <div class="lab-card"><p id="s7-text"></p><a class="lab-tg" href="{{ channel or 'https://t.me/CryptoAI_FARSI' }}" target="_blank" rel="noopener">{{ 'Get live top-trader alerts on Telegram →' if EN else 'هشدار زندهٔ تریدرهای برتر در تلگرام ←' }}</a></div>
+    </section>
+  </div>
+
+  <p class="lab-foot">{% if EN %}Educational tool. Data: public daily prices (Binance market data) and our news brief. The room never places orders and never connects to your exchange account. Past results do not predict future results. Not financial advice.{% else %}ابزار آموزشی. داده: قیمت‌های روزانهٔ عمومی (دادهٔ بازار بایننس) و خلاصهٔ خبری سایت. این اتاق هیچ سفارشی ثبت نمی‌کند و به حساب صرافی تو وصل نمی‌شود. نتیجهٔ گذشته تضمین آینده نیست. توصیهٔ مالی نیست.{% endif %}</p>
+</div>
+<script>window.LAB_EN = {{ 'true' if EN else 'false' }};</script>
+<script src="{{ asset('js/lab.js') }}" defer></script>
