@@ -664,6 +664,157 @@ def sc_frames(im, c, t):
         fade(im, pnl, a)
 
 
+# ------------------------------------------------------------------ trend scene: candles + live EMA lines
+_REG: dict = {}
+
+
+def make_regime(kind, n=96, warm=240, seed=11):
+    key = (kind, n, warm, seed)
+    if key not in _REG:
+        _REG[key] = _make_regime(kind, n, warm, seed)
+    return _REG[key]
+
+
+def _make_regime(kind, n=96, warm=240, seed=11):
+    """Hidden warm-up bars (so EMA 200 is meaningful) + n visible bars of a regime."""
+    rnd = random.Random(seed); p = 100.0; out = []
+    total = warm + n
+    for i in range(total):
+        j = i - warm
+        if j < 0:
+            dd = 0.05 if kind in ("up", "cross_up") else -0.05 if kind in ("down", "cross_down") else 0.0
+            if kind == "cross_up":
+                dd = 0.08
+            if kind == "cross_down":
+                dd = -0.08
+        elif kind == "up":
+            dd = 0.75 if (j % 10) < 6 else -0.55
+        elif kind == "down":
+            dd = -0.75 if (j % 10) < 6 else 0.55
+        elif kind == "side":
+            dd = 0.9 * math.sin(j / 4.0) - (p - 100.0) * 0.12
+        elif kind == "cross_up":
+            dd = -0.55 if j < n * 0.45 else 0.85
+        else:  # cross_down
+            dd = 0.55 if j < n * 0.45 else -0.85
+        o = p; c_ = o + dd + rnd.uniform(-0.8, 0.8)
+        h = max(o, c_) + rnd.uniform(0.15, 0.9); l = min(o, c_) - rnd.uniform(0.15, 0.9)
+        out.append((o, h, l, c_)); p = c_
+    return out, warm
+
+
+def _ema(vals, n):
+    k = 2 / (n + 1); e = None; out = []
+    for v in vals:
+        e = v if e is None else v * k + e * (1 - k); out.append(e)
+    return out
+
+
+def sc_trend(im, c, t):
+    heading(im, c, t)
+    sc = c.sc
+    allc, warm = make_regime(sc.get("regime", "up"), seed=sc.get("seed", 11))
+    vis = allc[warm:]
+    closes = [x[3] for x in allc]
+    emas = {e["n"]: _ema(closes, e["n"])[warm:] for e in sc.get("emas", [])}
+    pb = (110, 230, 1640, 800)
+    vals = [v for x in vis for v in (x[1], x[2])]
+    for e in emas.values():
+        vals += e
+    lo = min(vals) - 2; hi = max(vals) + 2
+    Y = lambda v: s(pb[3] - (v - lo) / (hi - lo) * (pb[3] - pb[1]))
+    step = (pb[2] - pb[0]) / len(vis); X = lambda i: s(pb[0] + step * i + step / 2); cw = s(step * 0.56)
+    d = ImageDraw.Draw(im)
+    d.rounded_rectangle((s(pb[0] - 30), s(pb[1] - 30), s(pb[2] + 30), s(pb[3] + 30)), radius=s(16), fill=PANEL)
+    for k in range(1, 6):
+        yy = s(pb[1] + (pb[3] - pb[1]) * k / 6); d.line((s(pb[0]), yy, s(pb[2]), yy), fill=GRID, width=1)
+    total = c.t1 - c.t0
+    grow = sc.get("grow", 0.75)                 # candles finish drawing at 75% of the scene
+    N = min(len(vis), 6 + (len(vis) - 6) * min(1.0, t / max(1.0, total * grow)))
+    k = int(N)
+    for i in range(min(k, len(vis))):
+        o, h, l, cc = vis[i]; col = UP if cc >= o else DN
+        d.line((X(i), Y(h), X(i), Y(l)), fill=col, width=max(1, s(2)))
+        tp, bt = sorted((Y(o), Y(cc))); d.rectangle((X(i) - cw / 2, tp, X(i) + cw / 2, max(bt, tp + 1)), fill=col)
+    d.text((s(pb[0]), s(pb[1] - 26)), sc.get("label", "BTC / USDT  ·  example chart (daily)"), font=F("Inter-SemiBold.otf", 18), fill=MUTE)
+    # EMA lines: each one draws itself from its line on, following the candles
+    leg_x = s(pb[2] - 10)
+    leg_y0 = pb[1] + 8 if sc.get("legend", "bottom" if sc.get("regime", "up") in ("up", "cross_up") else "top") == "top" else pb[3] - 30 - 36 * (len(sc.get("emas", [])) - 1)
+    for q, e in enumerate(sc.get("emas", [])):
+        ln = e.get("line", 0)
+        if ln >= len(c.starts):
+            continue
+        a = appear(t, c.L(ln), 0.6)
+        if a <= 0.01:
+            continue
+        col = COL.get(e.get("color", "acc"), ACC)
+        ser = emas[e["n"]][:max(2, k)]
+        upto = max(2, int(len(ser) * min(1.0, (t - c.L(ln)) / 1.2 + 0.05)))
+        pts = [(X(i), Y(v)) for i, v in enumerate(ser[:upto])]
+        def ln_(ov, pts=pts, col=col, e=e, q=q):
+            dd = ImageDraw.Draw(ov)
+            dd.line(pts, fill=col, width=s(4), joint="curve")
+            tw = dd.textlength(f"EMA {e['n']}", font=F("Inter-Bold.otf", 18))
+            dd.rounded_rectangle((leg_x - tw - s(24), s(leg_y0 + q * 36), leg_x, s(leg_y0 + 30 + q * 36)), radius=s(8), fill=(12, 16, 26))
+            dd.text((leg_x - tw - s(12), s(leg_y0 + 4 + q * 36)), f"EMA {e['n']}", font=F("Inter-Bold.otf", 18), fill=col)
+        fade(im, ln_, a)
+    # swing points: HH/HL (uptrend) or LH/LL (downtrend)
+    sw = sc.get("swings")
+    if sw and sw.get("line", 99) < len(c.starts):
+        a = min(appear(t, c.L(sw["line"]), 0.5), 1 - appear(t, (c.starts[sw["until"]] if sw.get("until") is not None and sw["until"] < len(c.starts) else total) - 0.3, 0.3))
+        if a > 0.01:
+            piv = []; W_ = 4
+            for i in range(W_, min(k, len(vis)) - W_):
+                if vis[i][1] == max(x[1] for x in vis[i - W_:i + W_ + 1]):
+                    piv.append(("H", i, vis[i][1]))
+                elif vis[i][2] == min(x[2] for x in vis[i - W_:i + W_ + 1]):
+                    piv.append(("L", i, vis[i][2]))
+            def swd(ov):
+                dd = ImageDraw.Draw(ov); last = {}
+                pts = [(X(i), Y(v)) for _, i, v in piv]
+                if len(pts) > 1:
+                    dd.line(pts, fill=(255, 255, 255, 150), width=s(2))
+                for kind, i, v in piv:
+                    prev = last.get(kind); last[kind] = v
+                    if prev is None:
+                        continue
+                    tag = ("H" if v > prev else "L") + kind
+                    good = tag in ("HH", "HL")
+                    col = UP if good else DN
+                    y = Y(v) - s(34) if kind == "H" else Y(v) + s(10)
+                    pill(dd, (X(i) - s(22), y), tag, F("Inter-Bold.otf", 16), BG, col, (8, 3))
+            fade(im, swd, a)
+    # EMA cross marker
+    cr = sc.get("cross")
+    if cr and cr.get("line", 99) < len(c.starts):
+        a = appear(t, c.L(cr["line"]), 0.5)
+        f_, s_ = emas.get(cr.get("fast", 20)), emas.get(cr.get("slow", 50))
+        if a > 0.01 and f_ and s_:
+            want = cr.get("kind", "golden")
+            xs = [i for i in range(1, min(k, len(vis))) if (f_[i - 1] - s_[i - 1]) * (f_[i] - s_[i]) < 0
+                  and ((f_[i] > s_[i]) == (want == "golden"))]
+            xi = xs[-1] if xs else None
+            if xi is not None:
+                golden = f_[xi] > s_[xi]
+                col = UP if golden else DN
+                def crd(ov):
+                    dd = ImageDraw.Draw(ov); cx, cy = X(xi), Y(f_[xi]); r = s(26)
+                    dd.ellipse((cx - r, cy - r, cx + r, cy + r), outline=col, width=s(4))
+                    pill(dd, (cx - s(90), cy + (s(40) if golden else -s(78))), "GOLDEN CROSS ▲" if golden else "DEATH CROSS ▼", F("Inter-Bold.otf", 20), BG, col, (12, 6))
+                fade(im, crd, a)
+    # badges / notes
+    for nt in sc.get("notes", []):
+        ln = nt["line"]
+        if ln >= len(c.starts):
+            continue
+        until = nt.get("until"); end = c.starts[until] if until is not None and until < len(c.starts) else total
+        a = min(appear(t, c.L(ln)), 1 - appear(t, end - 0.3, 0.3))
+        def nd(ov, nt=nt):
+            dd = ImageDraw.Draw(ov); col = COL.get(nt.get("color", "acc"), ACC)
+            pill(dd, (s(160), s(nt.get("y", 262))), nt["text"], F("Inter-Bold.otf", 26), BG if nt.get("color", "acc") in ("up", "acc") else (255, 255, 255), col, (16, 8))
+        fade(im, nd, a)
+
+
 def sc_outro(im, c, t):
     def nx(ov):
         dd = ImageDraw.Draw(ov)
@@ -684,7 +835,7 @@ def sc_outro(im, c, t):
 
 
 RENDER = {"title": sc_title, "flow": sc_flow, "network": sc_network, "chain": sc_chain, "number": sc_number,
-          "points": sc_points, "compare": sc_compare, "candle": sc_candle, "frames": sc_frames, "ladder": sc_ladder, "warning": sc_warning, "chart": sc_chart, "outro": sc_outro}
+          "points": sc_points, "compare": sc_compare, "candle": sc_candle, "frames": sc_frames, "ladder": sc_ladder, "warning": sc_warning, "chart": sc_chart, "trend": sc_trend, "outro": sc_outro}
 
 
 # ------------------------------------------------------------------ chrome: brand, Persian subtitle, chapter bar

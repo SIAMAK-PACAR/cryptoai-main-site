@@ -1,0 +1,487 @@
+{
+ "id": "ep09",
+ "number": 9,
+ "level": "CHART",
+ "title": "Trend & the EMA",
+ "subtitle": "Up, down or sideways in one glance",
+ "yt_title": "Trend & EMA Explained: Up, Down or Sideways in One Glance (EMA 20/50/200) | Lesson 9 | روند و میانگین متحرک",
+ "yt_short_title": "Is the market going up? Check this in 3 seconds | روند بازار را در ۳ ثانیه بفهم #shorts",
+ "summary_en": "Lesson 9 of the CryptoAI Academy course: trend and the moving average (EMA). How to tell an uptrend, a downtrend and a sideways market from highs and lows (HH/HL, LH/LL), what an EMA is and how EMA 20, 50 and 200 work, what price above or below the EMA means, golden cross vs death cross, why crosses fail in sideways markets, a 3-step one-glance checklist with a worked example, and the most common trend mistakes.",
+ "summary_fa": "درس نهم دورهٔ آکادمی CryptoAI: روند و میانگین متحرک (EMA). چطور روند صعودی، نزولی و خنثی را از سقف‌ها و کف‌ها تشخیص بدهیم (HH/HL و LH/LL)، EMA چیست و EMA 20، 50 و 200 چطور کار می‌کنند، قیمت بالا یا زیر EMA یعنی چه، کراس طلایی در برابر کراس مرگ، چرا کراس‌ها در بازار خنثی شکست می‌خورند، چک‌لیست سه‌قدمی یک‌نگاه با مثال عددی، و اشتباه‌های رایج در تشخیص روند.",
+ "thumb": {
+  "lines": [
+   "TREND",
+   "IN 1 GLANCE"
+  ],
+  "fa": "روند بازار را در یک نگاه بفهم",
+  "icon": "chain",
+  "color": "up"
+ },
+ "short_scenes": [
+  5
+ ],
+ "short_hook": "Is the market going up? Check this in 3 seconds",
+ "short_hook_fa": "روند بازار را در ۳ ثانیه بفهم",
+ "scenes": [
+  {
+   "type": "title",
+   "chapter": "Intro",
+   "lines": [
+    {
+     "en": "Welcome back to CryptoAI Academy.",
+     "fa": "دوباره به آکادمی CryptoAI خوش آمدی."
+    },
+    {
+     "en": "Lesson nine. Trend and the moving average. How to tell, in one glance, if the market is going up, down, or sideways.",
+     "fa": "درس نهم: روند و میانگین متحرک؛ اینکه با یک نگاه بفهمی بازار صعودی است، نزولی یا خنثی."
+    },
+    {
+     "en": "There is an old saying: the trend is your friend. Today you learn to see it.",
+     "fa": "یک جملهٔ قدیمی هست: روند دوست توست. امروز یاد می‌گیری ببینی‌اش."
+    }
+   ]
+  },
+  {
+   "type": "trend",
+   "chapter": "Uptrend",
+   "heading": "Uptrend: higher highs, higher lows",
+   "regime": "up",
+   "swings": {
+    "line": 1
+   },
+   "notes": [
+    {
+     "line": 3,
+     "text": "UPTREND ▲  HH + HL",
+     "color": "up"
+    }
+   ],
+   "lines": [
+    {
+     "en": "The simplest way to read a trend is to look at the highs and the lows.",
+     "fa": "ساده‌ترین راه خواندن روند، نگاه کردن به سقف‌ها و کف‌هاست."
+    },
+    {
+     "en": "In an uptrend, each peak is higher than the last. A higher high. And each dip stops above the previous dip. A higher low.",
+     "fa": "در روند صعودی هر قله از قبلی بالاتر است، یعنی سقف بالاتر؛ و هر اصلاح بالاتر از کف قبلی می‌ایستد، یعنی کف بالاتر."
+    },
+    {
+     "en": "Buyers are stepping in earlier every time. They are willing to pay more.",
+     "fa": "خریدارها هر بار زودتر وارد می‌شوند؛ حاضرند گران‌تر بخرند."
+    },
+    {
+     "en": "Higher highs plus higher lows. That is an uptrend.",
+     "fa": "سقف بالاتر به‌اضافهٔ کف بالاتر؛ این یعنی روند صعودی."
+    }
+   ]
+  },
+  {
+   "type": "trend",
+   "chapter": "Downtrend",
+   "heading": "Downtrend: lower highs, lower lows",
+   "regime": "down",
+   "seed": 5,
+   "swings": {
+    "line": 1
+   },
+   "notes": [
+    {
+     "line": 2,
+     "text": "DOWNTREND ▼  LH + LL",
+     "color": "dn",
+     "y": 748
+    }
+   ],
+   "lines": [
+    {
+     "en": "A downtrend is the mirror image.",
+     "fa": "روند نزولی برعکس همین است."
+    },
+    {
+     "en": "Each bounce fails below the last peak, a lower high. And each drop breaks the previous low, a lower low.",
+     "fa": "هر برگشت زیر قلهٔ قبلی شکست می‌خورد، یعنی سقف پایین‌تر؛ و هر ریزش کف قبلی را می‌شکند، یعنی کف پایین‌تر."
+    },
+    {
+     "en": "Sellers are in control. Buying here means swimming against the current.",
+     "fa": "کنترل دست فروشنده‌هاست. خرید اینجا یعنی شنا خلاف جهت آب."
+    }
+   ]
+  },
+  {
+   "type": "trend",
+   "chapter": "Sideways",
+   "heading": "Sideways: no clear direction",
+   "regime": "side",
+   "seed": 3,
+   "notes": [
+    {
+     "line": 1,
+     "text": "SIDEWAYS ↔  stand aside or trade the range",
+     "color": "acc"
+    }
+   ],
+   "lines": [
+    {
+     "en": "And sometimes the market goes nowhere. Highs and lows at roughly the same level.",
+     "fa": "و گاهی بازار هیچ جا نمی‌رود؛ سقف‌ها و کف‌ها تقریباً هم‌سطح‌اند."
+    },
+    {
+     "en": "That is a sideways market, or a range. Trend tools work badly here. Either stand aside, or trade between support and resistance, like lesson eight.",
+     "fa": "این بازار خنثی یا رنج است. ابزارهای روند اینجا بد کار می‌کنند؛ یا کنار بایست، یا بین حمایت و مقاومت معامله کن، مثل درس هشتم."
+    }
+   ]
+  },
+  {
+   "type": "points",
+   "chapter": "What is an EMA",
+   "heading": "EMA: the average that follows price",
+   "items": [
+    [
+     "EMA 20",
+     "Short-term trend (about a month on daily)",
+     "acc"
+    ],
+    [
+     "EMA 50",
+     "Medium-term trend",
+     "blue"
+    ],
+    [
+     "EMA 200",
+     "The big picture: bull or bear market",
+     "purp"
+    ]
+   ],
+   "lines": [
+    {
+     "en": "Reading highs and lows by eye takes practice. A moving average makes it faster.",
+     "fa": "خواندن سقف و کف با چشم تمرین می‌خواهد؛ میانگین متحرک کار را سریع‌تر می‌کند."
+    },
+    {
+     "en": "The EMA, exponential moving average, is the average of recent closing prices, with newer prices counting more. It draws a smooth line that follows price.",
+     "fa": "EMA یا میانگین متحرک نمایی، میانگین قیمت‌های بسته‌شدن اخیر است که قیمت‌های جدیدتر در آن وزن بیشتری دارند؛ یک خط نرم می‌کشد که دنبال قیمت می‌رود."
+    },
+    {
+     "en": "EMA twenty shows the short term trend, about a month on a daily chart.",
+     "fa": "EMA 20 روند کوتاه‌مدت را نشان می‌دهد؛ روی نمودار روزانه حدود یک ماه."
+    },
+    {
+     "en": "EMA fifty shows the medium term.",
+     "fa": "EMA 50 روند میان‌مدت را."
+    },
+    {
+     "en": "And EMA two hundred is the big picture. Many traders call price above it a bull market, and below it a bear market.",
+     "fa": "و EMA 200 تصویر بزرگ است؛ خیلی از تریدرها قیمت بالای آن را بازار گاوی و زیرش را بازار خرسی می‌دانند."
+    }
+   ]
+  },
+  {
+   "type": "trend",
+   "chapter": "Price vs EMA",
+   "heading": "Price above the EMAs = buyers in control",
+   "regime": "up",
+   "seed": 21,
+   "emas": [
+    {
+     "n": 20,
+     "color": "acc",
+     "line": 1
+    },
+    {
+     "n": 50,
+     "color": "blue",
+     "line": 2
+    },
+    {
+     "n": 200,
+     "color": "purp",
+     "line": 3
+    }
+   ],
+   "notes": [
+    {
+     "line": 4,
+     "text": "PRICE > EMA 20 > EMA 50 > EMA 200  =  strong uptrend",
+     "color": "up"
+    }
+   ],
+   "lines": [
+    {
+     "en": "Watch them on a real trend.",
+     "fa": "حالا روی یک روند ببینیمشان."
+    },
+    {
+     "en": "Here is EMA twenty, hugging price closely.",
+     "fa": "این EMA 20 است که از نزدیک دنبال قیمت می‌رود."
+    },
+    {
+     "en": "EMA fifty, slower, below it.",
+     "fa": "EMA 50 کندتر و پایین‌تر از آن."
+    },
+    {
+     "en": "And EMA two hundred, far below. The slowest line of all.",
+     "fa": "و EMA 200 خیلی پایین‌تر؛ کندترین خط."
+    },
+    {
+     "en": "Price above twenty, twenty above fifty, fifty above two hundred. Everything stacked in order. That is a strong uptrend, and dips toward the EMA twenty or fifty often get bought.",
+     "fa": "قیمت بالای ۲۰، ۲۰ بالای ۵۰، ۵۰ بالای ۲۰۰؛ همه به ترتیب روی هم. این یعنی روند صعودی قوی، و اصلاح‌ها تا EMA 20 یا 50 اغلب خریده می‌شوند."
+    }
+   ]
+  },
+  {
+   "type": "trend",
+   "chapter": "Golden cross",
+   "heading": "Crosses: when the trend changes",
+   "regime": "cross_up",
+   "seed": 8,
+   "emas": [
+    {
+     "n": 20,
+     "color": "acc",
+     "line": 0
+    },
+    {
+     "n": 50,
+     "color": "blue",
+     "line": 0
+    }
+   ],
+   "cross": {
+    "line": 2,
+    "fast": 20,
+    "slow": 50,
+    "kind": "golden"
+   },
+   "lines": [
+    {
+     "en": "When the trend turns, the fast EMA crosses the slow one.",
+     "fa": "وقتی روند عوض می‌شود، EMA سریع از EMA کند عبور می‌کند."
+    },
+    {
+     "en": "Here price was falling, then buyers came back. Watch the orange line, EMA twenty, climb toward the blue one.",
+     "fa": "اینجا قیمت در حال ریزش بود و بعد خریدارها برگشتند. ببین خط نارنجی، EMA 20، چطور به سمت خط آبی بالا می‌رود."
+    },
+    {
+     "en": "It crosses above. That is a golden cross. The short term trend is now stronger than the medium term.",
+     "fa": "از آن عبور می‌کند؛ این کراس طلایی است. حالا روند کوتاه‌مدت از میان‌مدت قوی‌تر است."
+    },
+    {
+     "en": "The opposite, fast crossing below slow, is a death cross.",
+     "fa": "برعکسش، یعنی عبور سریع به زیر کند، کراس مرگ است."
+    }
+   ]
+  },
+  {
+   "type": "compare",
+   "chapter": "Golden vs death",
+   "heading": "Golden cross vs death cross",
+   "columns": [
+    {
+     "title": "Golden cross ▲",
+     "color": "up",
+     "bullets": [
+      "EMA 20 crosses above EMA 50",
+      "Momentum turning up",
+      "Confirm: higher low + price above EMA 200"
+     ]
+    },
+    {
+     "title": "Death cross ▼",
+     "color": "dn",
+     "bullets": [
+      "!EMA 20 crosses below EMA 50",
+      "!Momentum turning down",
+      "!Confirm: lower high + price below EMA 200"
+     ]
+    }
+   ],
+   "column_lines": [
+    1,
+    2
+   ],
+   "verdict_line": 3,
+   "verdict": "A cross is a signal to look, not a signal to buy",
+   "lines": [
+    {
+     "en": "Side by side.",
+     "fa": "کنار هم:"
+    },
+    {
+     "en": "Golden cross: fast above slow. Momentum is turning up. Best when price also makes a higher low and sits above EMA two hundred.",
+     "fa": "کراس طلایی: سریع بالای کند؛ قدرت حرکت رو به بالا می‌چرخد. بهترین حالت وقتی است که قیمت کف بالاتر هم ساخته باشد و بالای EMA 200 باشد."
+    },
+    {
+     "en": "Death cross: fast below slow. Momentum turning down, best confirmed by a lower high and price below EMA two hundred.",
+     "fa": "کراس مرگ: سریع زیر کند؛ قدرت حرکت رو به پایین می‌چرخد و با سقف پایین‌تر و قیمت زیر EMA 200 تأیید می‌شود."
+    },
+    {
+     "en": "Remember. A cross is a reason to look closer, not a reason to buy or sell on its own.",
+     "fa": "یادت باشد: کراس دلیلی برای دقیق‌تر نگاه کردن است، نه دلیلی برای خرید یا فروش به‌تنهایی."
+    }
+   ]
+  },
+  {
+   "type": "trend",
+   "chapter": "The chop trap",
+   "heading": "The trap: EMAs tangled in a range",
+   "regime": "side",
+   "seed": 14,
+   "emas": [
+    {
+     "n": 20,
+     "color": "acc",
+     "line": 0
+    },
+    {
+     "n": 50,
+     "color": "blue",
+     "line": 0
+    }
+   ],
+   "notes": [
+    {
+     "line": 1,
+     "text": "EMAs flat & tangled = fake crosses",
+     "color": "dn"
+    }
+   ],
+   "lines": [
+    {
+     "en": "Now the most expensive lesson. Moving averages lag. They are built from the past.",
+     "fa": "حالا گران‌ترین نکته: میانگین‌های متحرک عقب‌اند؛ از گذشته ساخته می‌شوند."
+    },
+    {
+     "en": "In a sideways market the lines go flat and tangle, and they cross again and again. Every cross looks like a signal, and almost every one fails.",
+     "fa": "در بازار خنثی خط‌ها صاف و در هم می‌شوند و بارها از هم عبور می‌کنند؛ هر کراس شبیه سیگنال است و تقریباً همه شکست می‌خورند."
+    },
+    {
+     "en": "Rule of thumb. If the EMAs are flat and close together, there is no trend. Don't trade the crosses.",
+     "fa": "قانون سرانگشتی: اگر EMAها صاف و نزدیک به هم‌اند، روندی وجود ندارد؛ با کراس‌ها معامله نکن."
+    }
+   ]
+  },
+  {
+   "type": "points",
+   "chapter": "One-glance checklist",
+   "heading": "The 3-step one-glance check",
+   "items": [
+    [
+     "1. Highs & lows",
+     "HH + HL = up · LH + LL = down",
+     "up"
+    ],
+    [
+     "2. Price vs EMA 200",
+     "60,000 vs 52,000 → above = bull bias",
+     "purp"
+    ],
+    [
+     "3. EMA 20 vs EMA 50",
+     "58,500 > 56,000 → short term agrees",
+     "acc"
+    ]
+   ],
+   "lines": [
+    {
+     "en": "Put it together. Three questions, every chart.",
+     "fa": "همه را کنار هم بگذار: سه سؤال، برای هر نمودار."
+    },
+    {
+     "en": "One. Highs and lows. Higher highs and higher lows, or lower highs and lower lows?",
+     "fa": "یک: سقف‌ها و کف‌ها. سقف و کف بالاتر، یا سقف و کف پایین‌تر؟"
+    },
+    {
+     "en": "Two. Where is price against EMA two hundred? Example. Bitcoin at sixty thousand, EMA two hundred at fifty two thousand. Price is above, so the big picture is bullish.",
+     "fa": "دو: قیمت نسبت به EMA 200 کجاست؟ مثال: بیت‌کوین ۶۰ هزار و EMA 200 روی ۵۲ هزار. قیمت بالاتر است، پس تصویر بزرگ صعودی است."
+    },
+    {
+     "en": "Three. EMA twenty against EMA fifty. Fifty eight thousand five hundred above fifty six thousand. The short term agrees. All three say up, so you only look for long setups.",
+     "fa": "سه: EMA 20 نسبت به EMA 50. ۵۸ هزار و ۵۰۰ بالای ۵۶ هزار؛ کوتاه‌مدت هم موافق است. هر سه می‌گویند صعودی، پس فقط دنبال ستاپ خرید می‌گردی."
+    }
+   ]
+  },
+  {
+   "type": "warning",
+   "chapter": "Mistakes",
+   "heading": "Trend mistakes",
+   "items": [
+    "Trading against the trend because 'it's too high'",
+    "Treating the EMA as an exact line, not a zone",
+    "Trading every cross in a sideways market"
+   ],
+   "lines": [
+    {
+     "en": "Three common mistakes.",
+     "fa": "سه اشتباه رایج."
+    },
+    {
+     "en": "One. Shorting a strong uptrend just because the price feels too high. Trends last longer than people expect.",
+     "fa": "یک: فروش در روند صعودی قوی فقط چون قیمت «خیلی بالا» به نظر می‌رسد. روندها بیشتر از انتظار ادامه پیدا می‌کنند."
+    },
+    {
+     "en": "Two. Treating the EMA as an exact line. Price often pokes through it a little. Like support and resistance, think of it as a zone.",
+     "fa": "دو: EMA را خط دقیق دیدن. قیمت اغلب کمی از آن رد می‌شود؛ مثل حمایت و مقاومت، آن را یک ناحیه ببین."
+    },
+    {
+     "en": "Three. Trading every cross in a sideways market. That is how the lag eats your account.",
+     "fa": "سه: معامله با هر کراس در بازار خنثی. همین‌طور است که عقب‌ماندگی میانگین‌ها حسابت را می‌خورد."
+    }
+   ]
+  },
+  {
+   "type": "points",
+   "chapter": "Recap",
+   "heading": "Recap",
+   "items": [
+    [
+     "Up = HH + HL, down = LH + LL",
+     "Sideways = stand aside",
+     "up"
+    ],
+    [
+     "EMA 20 / 50 / 200",
+     "Stacked in order = strong trend",
+     "acc"
+    ],
+    [
+     "Golden / death cross",
+     "A reason to look, confirm first",
+     "purp"
+    ]
+   ],
+   "lines": [
+    {
+     "en": "Quick recap.",
+     "fa": "جمع‌بندی سریع:"
+    },
+    {
+     "en": "Uptrend means higher highs and higher lows. Downtrend, lower highs and lower lows. Sideways, stand aside.",
+     "fa": "روند صعودی یعنی سقف و کف بالاتر؛ نزولی یعنی سقف و کف پایین‌تر؛ خنثی یعنی کنار بایست."
+    },
+    {
+     "en": "EMAs twenty, fifty and two hundred stacked in order show a strong trend.",
+     "fa": "EMAهای ۲۰، ۵۰ و ۲۰۰ وقتی به ترتیب روی هم باشند، روند قوی را نشان می‌دهند."
+    },
+    {
+     "en": "A cross is a reason to look, never a signal on its own.",
+     "fa": "کراس دلیلی برای نگاه کردن است، هرگز سیگنال به‌تنهایی."
+    }
+   ]
+  },
+  {
+   "type": "outro",
+   "chapter": "Next lesson",
+   "next": "Lesson 10: RSI & volume",
+   "lines": [
+    {
+     "en": "Next lesson: RSI and volume. How to tell if a move is strong, or running out of fuel.",
+     "fa": "درس بعد: RSI و حجم معاملات؛ اینکه بفهمی یک حرکت قوی است یا سوختش تمام شده."
+    },
+    {
+     "en": "Live top trader positions are free on our Telegram, link in the description. This is education, not financial advice.",
+     "fa": "پوزیشن‌های زندهٔ تریدرهای برتر رایگان در تلگرام ماست؛ لینک در توضیحات. این آموزش است، نه توصیهٔ مالی."
+    }
+   ]
+  }
+ ]
+}
