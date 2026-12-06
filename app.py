@@ -46,10 +46,10 @@ app.config.update(SESSION_COOKIE_HTTPONLY=True, SESSION_COOKIE_SAMESITE="Lax",
 if trader_engine.trader_bp is not None:
     app.register_blueprint(trader_engine.trader_bp)      # /api/trader/scan, /api/trader/setup/<coin>
 
-PAGES = {"traders": "/traders", "buy": "/buy", "forecast": "/forecast", "search": "/search", "home": "/", "pro": "/pro", "radio": "/radio", "trader": "/trader", "analysis": "/analysis", "sales": "/sales", "admin": "/admin"}
-PAGES_EN = {"traders": "/en/traders", "buy": "/en/buy", "forecast": "/en/forecast", "search": "/en/search", "home": "/en", "pro": "/en/pro", "radio": "/en/radio", "trader": "/en/trader", "analysis": "/en/analysis",
+PAGES = {"lab": "/lab", "traders": "/traders", "buy": "/buy", "forecast": "/forecast", "search": "/search", "home": "/", "pro": "/pro", "radio": "/radio", "trader": "/trader", "analysis": "/analysis", "sales": "/sales", "admin": "/admin"}
+PAGES_EN = {"lab": "/en/lab", "traders": "/en/traders", "buy": "/en/buy", "forecast": "/en/forecast", "search": "/en/search", "home": "/en", "pro": "/en/pro", "radio": "/en/radio", "trader": "/en/trader", "analysis": "/en/analysis",
             "sales": "/sales", "admin": "/admin"}
-PUBLIC = ("traders", "buy", "forecast", "home", "pro", "radio", "trader", "analysis", "search")
+PUBLIC = ("lab", "traders", "buy", "forecast", "home", "pro", "radio", "trader", "analysis", "search")
 
 
 # ---------- admin login (password lives only in Render: ADMIN_PASSWORD) ----------
@@ -533,6 +533,38 @@ def api_forecast():
     r = jsonify({"ok": bool(d), "forecast": d})
     r.headers["Cache-Control"] = "no-store"
     return r
+
+
+# ---------- AI Trading Room: six agents build and backtest a strategy (educational) ----------
+@app.route("/lab")
+def lab_page():
+    import lab
+    return page("lab", "lab.html", coins=lab.COINS)
+
+
+@app.route("/en/lab")
+def lab_page_en():
+    import lab
+    return page("lab", "lab.html", "en", coins=lab.COINS)
+
+
+@app.route("/api/lab/scan")
+def api_lab_scan():
+    import lab
+    try:
+        return jsonify(lab.scan_all())
+    except Exception as e:
+        return jsonify({"ok": False, "error": str(e)[:200]}), 500
+
+
+@app.route("/api/lab/<sym>")
+def api_lab(sym):
+    import lab
+    try:
+        d = lab.run(sym)
+        return jsonify(d), (200 if d.get("ok") else 400)
+    except Exception as e:
+        return jsonify({"ok": False, "error": str(e)[:200], "sym": (sym or "").upper()}), 500
 
 
 @app.route("/traders")
