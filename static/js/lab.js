@@ -195,7 +195,7 @@
 
   function reveal(d) {
     $("lab-out").hidden = false;
-    document.querySelectorAll(".lab-sec").forEach(function (s) { s.classList.remove("in"); });
+    document.querySelectorAll("#lab-out .lab-sec").forEach(function (s) { s.classList.remove("in"); });
     var i = 0;
     (function next() {
       if (i >= steps.length) { roster(6); setStatus(T("اتاق کارش را تمام کرد. تصمیم آخر با توست.", "The room is done. The final decision is yours.")); busy = false; return; }

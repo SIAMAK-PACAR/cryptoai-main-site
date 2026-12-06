@@ -322,16 +322,16 @@ def run(sym: str = "BTC") -> dict[str, Any]:
         entry, stop = res, low_m
         target = res + rr * (res - stop)
         th = {"dir": "long", "fa_dir": "خرید (صعودی)", "en_dir": "Long (bullish)",
-              "entry_fa": f"بعد از بسته شدن روزانه بالای {_fmt(res)} (سقف {n} روزه)", "entry_en": f"After a daily close above {_fmt(res)} ({n}-day high)",
-              "target_fa": f"{_fmt(target)} ({rr:g} برابر ریسک)", "target_en": f"{_fmt(target)} ({rr:g}x the risk)",
-              "stop_fa": f"زیر کف {m} روزه: {_fmt(stop)}", "stop_en": f"Below the {m}-day low: {_fmt(stop)}"}
+              "entry_fa": f"بعد از شکست مقاومت (بسته شدن روزانه بالای سقف {n} روزه)", "entry_en": f"After a resistance break (daily close above the {n}-day high)",
+              "target_fa": f"سقف قبلی؛ {rr:g} برابر ریسک", "target_en": f"Previous ceiling; {rr:g}x the risk",
+              "stop_fa": f"زیر کف {m} روزه", "stop_en": f"Below the {m}-day low"}
     else:
         entry, stop = sup, high_m
         target = sup - rr * (stop - sup)
         th = {"dir": "short", "fa_dir": "فروش (نزولی)", "en_dir": "Short (bearish)",
-              "entry_fa": f"بعد از بسته شدن روزانه زیر {_fmt(sup)} (کف {n} روزه)", "entry_en": f"After a daily close below {_fmt(sup)} ({n}-day low)",
-              "target_fa": f"{_fmt(target)} ({rr:g} برابر ریسک)", "target_en": f"{_fmt(target)} ({rr:g}x the risk)",
-              "stop_fa": f"بالای سقف {m} روزه: {_fmt(high_m)}", "stop_en": f"Above the {m}-day high: {_fmt(high_m)}"}
+              "entry_fa": f"بعد از شکست حمایت (بسته شدن روزانه زیر کف {n} روزه)", "entry_en": f"After a support break (daily close below the {n}-day low)",
+              "target_fa": f"کف قبلی؛ {rr:g} برابر ریسک", "target_en": f"Previous floor; {rr:g}x the risk",
+              "stop_fa": f"بالای سقف {m} روزه", "stop_en": f"Above the {m}-day high"}
     stop_pct = abs(entry - stop) / entry * 100 if entry else 0
     th.update({"entry": entry, "stop": stop, "target": target, "stop_pct": round(stop_pct, 2), "rr": rr,
                "status_fa": "شرط ورود برقرار است" if (broke_up if direction > 0 else broke_dn) else "منتظر شرط ورود",
@@ -370,9 +370,34 @@ def run(sym: str = "BTC") -> dict[str, Any]:
         },
     }
     data["chief"] = _chief(data)
+    data["debate"] = dict(data["debate"])
+    _persian_digits(data)
     with _lock:
         _cache[sym] = {"at": now, "data": data}
     return data
+
+
+_FA = str.maketrans("0123456789%", "۰۱۲۳۴۵۶۷۸۹٪")
+_FA_KEYS = ("fa", "fa_dir", "entry_fa", "target_fa", "stop_fa", "status_fa", "bull", "bear", "verdict")
+
+
+def _fa(t: str) -> str:
+    import re
+    return re.sub(r"(?<=\d)\.(?=\d)", "٫", t).translate(_FA)
+
+
+def _persian_digits(o):
+    """Persian strings get Persian digits (English strings and numbers are left alone)."""
+    if isinstance(o, dict):
+        for k, v in o.items():
+            if k in _FA_KEYS:
+                o[k] = [_fa(x) for x in v] if isinstance(v, list) else _fa(v) if isinstance(v, str) else v
+            else:
+                _persian_digits(v)
+    elif isinstance(o, list):
+        for x in o:
+            _persian_digits(x)
+    return o
 
 
 def _chief(d):
