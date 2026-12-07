@@ -1,30 +1,29 @@
 voice: en-US-AndrewMultilingualNeural
-rendering ep09: 326.1s
-  ep09-long.mp4: 7137443 bytes > limit, re-encoding smaller
-  ep09-long.mp4: 6060724 bytes > limit, re-encoding smaller
-  ep09-long.mp4: 4999297 bytes > limit, re-encoding smaller
+rendering ep10: 252.1s
+  ep10-long.mp4: 5723445 bytes > limit, re-encoding smaller
+  ep10-long.mp4: 4851733 bytes > limit, re-encoding smaller
 {
- "id": "ep09",
- "duration": 326.1,
- "chapters": "0:00 Intro\n0:18 Uptrend\n0:40 Downtrend\n0:57 Sideways\n1:15 What is an EMA\n1:50 Price vs EMA\n2:18 Golden cross\n2:44 Golden vs death\n3:14 The chop trap\n3:39 One-glance checklist\n4:18 Mistakes\n4:45 Recap\n5:07 Next lesson",
- "long_bytes": 4406917,
- "short_bytes": 511859
+ "id": "ep10",
+ "duration": 252.1,
+ "chapters": "0:00 Intro\n0:15 What is RSI\n0:40 Overbought is not a sell\n1:04 Bearish divergence\n1:29 Bullish divergence\n1:43 What volume tells you\n2:03 Real breakout\n2:19 The fakeout\n2:34 Worked example\n3:05 Mistakes\n3:31 Recap\n3:53 Next lesson",
+ "long_bytes": 3964247,
+ "short_bytes": 289080
 }
   github-release: rc=0 err=''
-  verify https://github.com/SIAMAK-PACAR/cryptoai-main-site/releases/download/academy-media/ep09-long-1796549698.mp4: 200 application/octet-stream ok=True
+  verify https://github.com/SIAMAK-PACAR/cryptoai-main-site/releases/download/academy-media/ep10-long-1796635486.mp4: 200 application/octet-stream ok=True
   github-release: rc=0 err=''
-  verify https://github.com/SIAMAK-PACAR/cryptoai-main-site/releases/download/academy-media/ep09-short-1796549700.mp4: 200 application/octet-stream ok=True
+  verify https://github.com/SIAMAK-PACAR/cryptoai-main-site/releases/download/academy-media/ep10-short-1796635488.mp4: 200 application/octet-stream ok=True
   github-release: rc=0 err=''
-  verify https://github.com/SIAMAK-PACAR/cryptoai-main-site/releases/download/academy-media/ep09-thumb-1796549701.jpg: 200 application/octet-stream ok=True
+  verify https://github.com/SIAMAK-PACAR/cryptoai-main-site/releases/download/academy-media/ep10-thumb-1796635490.jpg: 200 application/octet-stream ok=True
 {
- "id": "ep09",
- "duration": 326.1,
- "chapters": "0:00 Intro\n0:18 Uptrend\n0:40 Downtrend\n0:57 Sideways\n1:15 What is an EMA\n1:50 Price vs EMA\n2:18 Golden cross\n2:44 Golden vs death\n3:14 The chop trap\n3:39 One-glance checklist\n4:18 Mistakes\n4:45 Recap\n5:07 Next lesson",
- "long_bytes": 4406917,
- "short_bytes": 511859,
- "long_url": "https://github.com/SIAMAK-PACAR/cryptoai-main-site/releases/download/academy-media/ep09-long-1796549698.mp4",
- "short_url": "https://github.com/SIAMAK-PACAR/cryptoai-main-site/releases/download/academy-media/ep09-short-1796549700.mp4",
- "thumb_url": "https://github.com/SIAMAK-PACAR/cryptoai-main-site/releases/download/academy-media/ep09-thumb-1796549701.jpg",
- "built_at": "2026-12-06T09:35:03+00:00",
+ "id": "ep10",
+ "duration": 252.1,
+ "chapters": "0:00 Intro\n0:15 What is RSI\n0:40 Overbought is not a sell\n1:04 Bearish divergence\n1:29 Bullish divergence\n1:43 What volume tells you\n2:03 Real breakout\n2:19 The fakeout\n2:34 Worked example\n3:05 Mistakes\n3:31 Recap\n3:53 Next lesson",
+ "long_bytes": 3964247,
+ "short_bytes": 289080,
+ "long_url": "https://github.com/SIAMAK-PACAR/cryptoai-main-site/releases/download/academy-media/ep10-long-1796635486.mp4",
+ "short_url": "https://github.com/SIAMAK-PACAR/cryptoai-main-site/releases/download/academy-media/ep10-short-1796635488.mp4",
+ "thumb_url": "https://github.com/SIAMAK-PACAR/cryptoai-main-site/releases/download/academy-media/ep10-thumb-1796635490.jpg",
+ "built_at": "2026-12-07T09:24:51+00:00",
  "published": false
 }
