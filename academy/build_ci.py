@@ -97,17 +97,20 @@ def main():
         print(f"{st.stem} thumb: {d['thumb_url']}", flush=True)
     if not todo:
         print("nothing to build"); return
-    ep = todo[0]
-    subprocess.run([sys.executable, str(ROOT / "render.py"), ep], check=True)
-    meta = json.loads((ROOT / "out" / f"{ep}-meta.json").read_text())
-    meta["long_url"] = upload(ROOT / "out" / f"{ep}-long.mp4")
-    meta["short_url"] = upload(ROOT / "out" / f"{ep}-short.mp4")
-    meta["thumb_url"] = upload(ROOT / "out" / f"{ep}-thumb.jpg")
-    meta["built_at"] = datetime.now(timezone.utc).isoformat(timespec="seconds")
-    meta["published"] = False
-    (ROOT / "status").mkdir(exist_ok=True)
-    (ROOT / "status" / f"{ep}.json").write_text(json.dumps(meta, ensure_ascii=False, indent=1))
-    print(json.dumps(meta, ensure_ascii=False, indent=1))
+    # a lesson in parts (ep11a, ep11b, ep11c) is built in one run; otherwise one lesson per run
+    base = todo[0].rstrip("abcdefgh")
+    batch = [e for e in todo if e.rstrip("abcdefgh") == base] if todo[0] != base else [todo[0]]
+    for ep in batch:
+        subprocess.run([sys.executable, str(ROOT / "render.py"), ep], check=True)
+        meta = json.loads((ROOT / "out" / f"{ep}-meta.json").read_text())
+        meta["long_url"] = upload(ROOT / "out" / f"{ep}-long.mp4")
+        meta["short_url"] = upload(ROOT / "out" / f"{ep}-short.mp4")
+        meta["thumb_url"] = upload(ROOT / "out" / f"{ep}-thumb.jpg")
+        meta["built_at"] = datetime.now(timezone.utc).isoformat(timespec="seconds")
+        meta["published"] = False
+        (ROOT / "status").mkdir(exist_ok=True)
+        (ROOT / "status" / f"{ep}.json").write_text(json.dumps(meta, ensure_ascii=False, indent=1))
+        print(json.dumps(meta, ensure_ascii=False, indent=1), flush=True)
 
 
 if __name__ == "__main__":

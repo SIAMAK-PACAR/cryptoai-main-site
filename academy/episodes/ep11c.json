@@ -1,0 +1,201 @@
+{
+ "id": "ep11c",
+ "number": 11,
+ "level": "BASICS",
+ "part": "3/3",
+ "title": "Spot vs futures, long & short (part 3)",
+ "subtitle": "Mistakes, practice and the rules",
+ "yt_title": "Long & Short Mistakes + Practice Risk-Free (Part 3/3) | Lesson 11 | اشتباه‌ها و تمرین",
+ "summary_en": "Lesson 11 of the CryptoAI Academy course: spot vs futures, long and short. What you actually own on spot, what a futures contract is, how a long profits when price rises and a short profits when price falls (worked examples with entry, stop and target), what leverage really changes, the course's fixed safety rules (1% risk, always a stop, max 5x isolated), the most common mistakes, and how to practise it risk-free in the CryptoAI practice app.",
+ "summary_fa": "درس یازدهم دورهٔ آکادمی CryptoAI: اسپات و فیوچرز، لانگ و شورت. در اسپات واقعاً چه چیزی مال توست، قرارداد فیوچرز چیست، لانگ چطور با بالا رفتن قیمت و شورت چطور با پایین آمدن قیمت سود می‌کند (با مثال ورود، استاپ و هدف)، اهرم واقعاً چه چیزی را عوض می‌کند، قانون‌های ثابت امنیت دوره (ریسک ۱٪، همیشه استاپ، حداکثر اهرم ۵ با Isolated)، اشتباه‌های رایج، و تمرین بدون ریسک در اپ تمرینی CryptoAI.",
+ "thumb": {
+  "lines": [
+   "LONG & SHORT",
+   "PART 3/3"
+  ],
+  "fa": "اسپات یا فیوچرز؟ لانگ و شورت",
+  "icon": "coin",
+  "color": "up"
+ },
+ "short_scenes": [
+  1
+ ],
+ "short_hook": "3 futures mistakes that empty accounts",
+ "short_hook_fa": "۳ اشتباه فیوچرز که حساب را خالی می‌کند",
+ "scenes": [
+  {
+   "type": "title",
+   "chapter": "Hook",
+   "lines": [
+    {
+     "en": "Part three. Most beginners who lose money on futures make the same three mistakes.",
+     "fa": "قسمت سوم: بیشتر تازه‌کارهایی که در فیوچرز ضرر می‌کنند، همان سه اشتباه را تکرار می‌کنند."
+    },
+    {
+     "en": "Let's make sure you never do.",
+     "fa": "بیا مطمئن شویم تو هیچ‌وقت انجامشان نمی‌دهی."
+    }
+   ]
+  },
+  {
+   "type": "warning",
+   "chapter": "Mistakes",
+   "heading": "3 mistakes that empty accounts",
+   "items": [
+    "Using 20x–100x because the exchange allows it",
+    "Shorting a strong uptrend 'because it's too high'",
+    "Cross margin: one bad trade can drain the whole account"
+   ],
+   "lines": [
+    {
+     "en": "Mistake one. Using twenty, fifty, one hundred times leverage just because the exchange allows it. At one hundred times, a one percent move against you liquidates the position.",
+     "fa": "اشتباه یک: استفاده از اهرم ۲۰، ۵۰ یا ۱۰۰ فقط چون صرافی اجازه می‌دهد. با اهرم ۱۰۰، یک درصد حرکت خلاف تو پوزیشن را لیکوئید می‌کند."
+    },
+    {
+     "en": "Mistake two. Shorting a strong uptrend because the price feels too high. Remember lesson nine. Trade with the trend.",
+     "fa": "اشتباه دو: شورت گرفتن در روند صعودی قوی چون قیمت «خیلی بالا» به نظر می‌رسد. درس نهم یادت باشد: هم‌جهت با روند معامله کن."
+    },
+    {
+     "en": "Mistake three. Cross margin. Your whole balance backs every trade, so one bad position can drain everything. Isolated margin limits the damage to that one trade.",
+     "fa": "اشتباه سه: مارجین Cross. کل موجودی‌ات پشت هر معامله است، پس یک پوزیشن بد می‌تواند همه‌چیز را خالی کند. مارجین Isolated آسیب را به همان یک معامله محدود می‌کند."
+    }
+   ]
+  },
+  {
+   "type": "points",
+   "chapter": "Practice in the app",
+   "heading": "Practise it free: CryptoAI practice app",
+   "items": [
+    [
+     "1. Open the app",
+     "Website → 🎮 Practice trading",
+     "blue"
+    ],
+    [
+     "2. Futures · 5x · isolated",
+     "Open one long and one short",
+     "acc"
+    ],
+    [
+     "3. Stop first, then size",
+     "Risk 1% of the 10,000 test USDT",
+     "up"
+    ]
+   ],
+   "lines": [
+    {
+     "en": "Now practise, with zero risk.",
+     "fa": "حالا تمرین، با صفر ریسک."
+    },
+    {
+     "en": "Open the CryptoAI practice app from our website. You get ten thousand test dollars and live prices.",
+     "fa": "اپ تمرینی CryptoAI را از سایت ما باز کن. ده هزار دلار تمرینی و قیمت‌های زنده می‌گیری."
+    },
+    {
+     "en": "Choose futures, five times leverage at most, isolated. Open one long and one short this week.",
+     "fa": "فیوچرز را انتخاب کن، حداکثر اهرم پنج، Isolated. این هفته یک لانگ و یک شورت باز کن."
+    },
+    {
+     "en": "Set the stop first, then the size, so a stop out costs one percent. Write each trade in a journal: why you entered, and what happened.",
+     "fa": "اول استاپ را بگذار، بعد حجم را، طوری که خوردن استاپ یک درصد هزینه داشته باشد. هر معامله را در یک دفترچه بنویس: چرا وارد شدی و چه شد."
+    }
+   ]
+  },
+  {
+   "type": "points",
+   "chapter": "The fixed rules",
+   "heading": "The 5 rules of this course",
+   "items": [
+    [
+     "1% max risk per trade",
+     "Size comes from the stop",
+     "acc"
+    ],
+    [
+     "No trade without a stop",
+     "Ever",
+     "dn"
+    ],
+    [
+     "Max 5x, isolated only",
+     "Leverage is a tool, not a goal",
+     "purp"
+    ],
+    [
+     "Practice app first",
+     "Every strategy, before real money",
+     "blue"
+    ]
+   ],
+   "lines": [
+    {
+     "en": "These rules come back in every lesson of this course.",
+     "fa": "این قانون‌ها در همهٔ درس‌های این دوره تکرار می‌شوند."
+    },
+    {
+     "en": "One percent maximum risk per trade. No trade without a stop. Ever.",
+     "fa": "حداکثر یک درصد ریسک در هر معامله. هیچ معامله‌ای بدون استاپ، هرگز."
+    },
+    {
+     "en": "Leverage at most five times, isolated margin only. And every strategy is tested first in the practice app, before real money.",
+     "fa": "اهرم حداکثر پنج برابر، فقط مارجین Isolated. و هر استراتژی اول در اپ تمرینی امتحان می‌شود، قبل از پول واقعی."
+    },
+    {
+     "en": "And remember, this is education, not buy or sell signals.",
+     "fa": "و یادت باشد: این آموزش است، نه سیگنال خرید و فروش."
+    }
+   ]
+  },
+  {
+   "type": "points",
+   "chapter": "Recap",
+   "heading": "Recap",
+   "items": [
+    [
+     "Spot = you own the coin",
+     "Profit only when price rises",
+     "up"
+    ],
+    [
+     "Futures = a contract",
+     "Long profits up · short profits down",
+     "acc"
+    ],
+    [
+     "Leverage = less margin, same risk",
+     "Max 5x isolated, stop always",
+     "purp"
+    ]
+   ],
+   "lines": [
+    {
+     "en": "Quick recap of lesson eleven.",
+     "fa": "جمع‌بندی سریع درس یازدهم:"
+    },
+    {
+     "en": "Spot means you own the coin and profit only when it rises. Futures is a contract, where a long profits when price rises and a short when it falls.",
+     "fa": "اسپات یعنی مالک ارزی و فقط با صعود سود می‌کنی. فیوچرز یک قرارداد است: لانگ با صعود و شورت با نزول سود می‌کند."
+    },
+    {
+     "en": "Leverage means less margin, not more safety. Maximum five times, isolated, with a stop every time.",
+     "fa": "اهرم یعنی مارجین کمتر، نه امنیت بیشتر. حداکثر پنج برابر، Isolated، و هر بار با استاپ."
+    }
+   ]
+  },
+  {
+   "type": "outro",
+   "chapter": "Next lesson",
+   "next": "Lesson 12: Fees, spread & slippage",
+   "lines": [
+    {
+     "en": "Next lesson: fees, spread and slippage. The hidden costs that quietly eat small accounts.",
+     "fa": "درس بعد: کارمزد، اسپرد و اسلیپیج؛ هزینه‌های پنهانی که بی‌صدا حساب‌های کوچک را می‌خورند."
+    },
+    {
+     "en": "Free lessons and live top trader alerts are on our Telegram, and the practice app is on our website. Links in the description. This is education, not financial advice.",
+     "fa": "درس‌های رایگان و هشدار زندهٔ تریدرهای برتر در تلگرام ماست و اپ تمرینی روی سایت ما؛ لینک‌ها در توضیحات. این آموزش است، نه توصیهٔ مالی."
+    }
+   ]
+  }
+ ]
+}

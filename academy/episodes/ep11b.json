@@ -1,0 +1,274 @@
+{
+ "id": "ep11b",
+ "number": 11,
+ "level": "BASICS",
+ "part": "2/3",
+ "title": "Spot vs futures, long & short (part 2)",
+ "subtitle": "A long and a short, step by step",
+ "yt_title": "How to Go Long and Short: Step by Step with Numbers (Part 2/3) | Lesson 11 | لانگ و شورت",
+ "summary_en": "Lesson 11 of the CryptoAI Academy course: spot vs futures, long and short. What you actually own on spot, what a futures contract is, how a long profits when price rises and a short profits when price falls (worked examples with entry, stop and target), what leverage really changes, the course's fixed safety rules (1% risk, always a stop, max 5x isolated), the most common mistakes, and how to practise it risk-free in the CryptoAI practice app.",
+ "summary_fa": "درس یازدهم دورهٔ آکادمی CryptoAI: اسپات و فیوچرز، لانگ و شورت. در اسپات واقعاً چه چیزی مال توست، قرارداد فیوچرز چیست، لانگ چطور با بالا رفتن قیمت و شورت چطور با پایین آمدن قیمت سود می‌کند (با مثال ورود، استاپ و هدف)، اهرم واقعاً چه چیزی را عوض می‌کند، قانون‌های ثابت امنیت دوره (ریسک ۱٪، همیشه استاپ، حداکثر اهرم ۵ با Isolated)، اشتباه‌های رایج، و تمرین بدون ریسک در اپ تمرینی CryptoAI.",
+ "thumb": {
+  "lines": [
+   "LONG & SHORT",
+   "PART 2/3"
+  ],
+  "fa": "اسپات یا فیوچرز؟ لانگ و شورت",
+  "icon": "coin",
+  "color": "up"
+ },
+ "short_scenes": [
+  1
+ ],
+ "short_hook": "Can you make money when crypto falls?",
+ "short_hook_fa": "وقتی کریپتو می‌ریزد هم می‌شود سود کرد؟",
+ "scenes": [
+  {
+   "type": "title",
+   "chapter": "Hook",
+   "lines": [
+    {
+     "en": "Part two. Same chart, two trades. One makes money when price rises, the other when price falls.",
+     "fa": "قسمت دوم: یک نمودار، دو معامله. یکی با بالا رفتن قیمت سود می‌کند، دیگری با پایین آمدنش."
+    },
+    {
+     "en": "Watch the entry, the stop and the target. That trio is the whole game.",
+     "fa": "به ورود، استاپ و هدف دقت کن؛ همین سه‌تایی کل بازی است."
+    }
+   ]
+  },
+  {
+   "type": "ladder",
+   "chapter": "A short trade",
+   "heading": "▼ SHORT: profit when price falls",
+   "range": [
+    57000,
+    63000
+   ],
+   "price": 60000,
+   "moves": [
+    {
+     "line": 2,
+     "to": 60500,
+     "dur": 1.2,
+     "delay": 0.3
+    },
+    {
+     "line": 3,
+     "to": 58250,
+     "dur": 2.2,
+     "delay": 0.3
+    }
+   ],
+   "levels": [
+    {
+     "line": 1,
+     "price": 60000,
+     "label": "▼ Short entry",
+     "color": "dn"
+    },
+    {
+     "line": 1,
+     "price": 61000,
+     "label": "Stop",
+     "color": "acc",
+     "note": "+1,000 = -$10"
+    },
+    {
+     "line": 2,
+     "price": 58000,
+     "label": "Target",
+     "color": "up",
+     "note": "-2,000 = +$20"
+    }
+   ],
+   "notes": [
+    {
+     "line": 3,
+     "text": "Price fell 3.3% → the short made money",
+     "color": "up",
+     "y": 790
+    }
+   ],
+   "lines": [
+    {
+     "en": "First, the surprise. A short.",
+     "fa": "اول، غافلگیری: یک شورت."
+    },
+    {
+     "en": "Bitcoin at sixty thousand is failing at resistance. You open a short with a stop above, at sixty one thousand.",
+     "fa": "بیت‌کوین روی ۶۰ هزار زیر مقاومت گیر کرده. یک شورت باز می‌کنی و استاپ را بالاتر، روی ۶۱ هزار، می‌گذاری."
+    },
+    {
+     "en": "The target is below, at fifty eight thousand. Price bounces up a little first. Don't panic, the stop has not been touched.",
+     "fa": "هدف پایین‌تر است، روی ۵۸ هزار. قیمت اول کمی بالا می‌زند؛ نترس، استاپ هنوز نخورده."
+    },
+    {
+     "en": "Then it falls to fifty eight thousand. Target hit. Price went down, and you made money. That is a short.",
+     "fa": "بعد تا ۵۸ هزار پایین می‌آید؛ هدف خورد. قیمت پایین رفت و تو سود کردی. این یعنی شورت."
+    }
+   ]
+  },
+  {
+   "type": "ladder",
+   "chapter": "A long trade",
+   "heading": "▲ LONG: profit when price rises",
+   "range": [
+    57000,
+    63000
+   ],
+   "price": 58600,
+   "moves": [
+    {
+     "line": 2,
+     "to": 59000,
+     "dur": 1.2,
+     "delay": 0.3
+    },
+    {
+     "line": 3,
+     "to": 61900,
+     "dur": 2.2,
+     "delay": 0.3
+    }
+   ],
+   "levels": [
+    {
+     "line": 1,
+     "price": 59000,
+     "label": "▲ Long entry",
+     "color": "up"
+    },
+    {
+     "line": 1,
+     "price": 58000,
+     "label": "Stop",
+     "color": "dn",
+     "note": "-1,000 = -$10"
+    },
+    {
+     "line": 2,
+     "price": 61000,
+     "label": "Target",
+     "color": "acc",
+     "note": "+2,000 = +$20"
+    }
+   ],
+   "notes": [
+    {
+     "line": 3,
+     "text": "Same risk, same reward: only the direction changed",
+     "color": "acc",
+     "y": 250
+    }
+   ],
+   "lines": [
+    {
+     "en": "Now the long, the trade most people know.",
+     "fa": "حالا لانگ؛ معامله‌ای که بیشتر آدم‌ها می‌شناسند."
+    },
+    {
+     "en": "Price bounces from support. You go long at fifty nine thousand, with a stop below support at fifty eight thousand.",
+     "fa": "قیمت از حمایت برمی‌گردد. روی ۵۹ هزار لانگ می‌گیری و استاپ را زیر حمایت، روی ۵۸ هزار، می‌گذاری."
+    },
+    {
+     "en": "Target sixty one thousand. Risk one thousand, reward two thousand. One to two.",
+     "fa": "هدف ۶۱ هزار: ریسک هزار، ریوارد دو هزار؛ یک به دو."
+    },
+    {
+     "en": "Price climbs to the target. Look at both trades. Same risk, same reward. Only the direction changed.",
+     "fa": "قیمت تا هدف بالا می‌رود. هر دو معامله را ببین: همان ریسک، همان ریوارد؛ فقط جهت عوض شد."
+    }
+   ]
+  },
+  {
+   "type": "number",
+   "chapter": "The money",
+   "heading": "How much did each trade make?",
+   "big": "+$20 · −$10",
+   "caption": "Position $600 (0.01 BTC) · account $1,000",
+   "tag": "EACH TRADE",
+   "big_color": "up",
+   "pill2": "WIN = +2% · LOSS = −1% OF THE ACCOUNT",
+   "big_size": 92,
+   "lines": [
+    {
+     "en": "In dollars. Both positions were zero point zero one Bitcoin, about six hundred dollars, on a one thousand dollar account.",
+     "fa": "به دلار: هر دو پوزیشن ۰٫۰۱ بیت‌کوین بودند، حدود ششصد دلار، روی حسابی هزار دلاری."
+    },
+    {
+     "en": "A two thousand dollar move times zero point zero one is twenty dollars of profit. If the stop had hit instead, a one thousand dollar move is ten dollars lost.",
+     "fa": "حرکت دو هزار دلاری ضرب در ۰٫۰۱ یعنی بیست دلار سود. اگر به‌جایش استاپ می‌خورد، حرکت هزار دلاری یعنی ده دلار ضرر."
+    },
+    {
+     "en": "Ten dollars is one percent of the account. That is rule number one of this course. The size comes from the stop, like lesson seven.",
+     "fa": "ده دلار یعنی یک درصد حساب؛ قانون شمارهٔ یک این دوره. حجم از روی استاپ می‌آید، مثل درس هفتم."
+    }
+   ]
+  },
+  {
+   "type": "compare",
+   "chapter": "What leverage changes",
+   "heading": "Leverage changes the margin, not the risk",
+   "columns": [
+    {
+     "title": "1x (no leverage)",
+     "color": "up",
+     "bullets": [
+      "Margin locked: $600",
+      "Stop hit: −$10",
+      "Liquidation: far away"
+     ]
+    },
+    {
+     "title": "5x isolated",
+     "color": "acc",
+     "bullets": [
+      "Margin locked: $120",
+      "Stop hit: −$10",
+      "!Liquidation: about 20% away"
+     ]
+    }
+   ],
+   "column_lines": [
+    1,
+    2
+   ],
+   "verdict_line": 3,
+   "verdict": "Max 5x · isolated · stop always placed",
+   "lines": [
+    {
+     "en": "Where does leverage fit in?",
+     "fa": "اهرم کجای کار است؟"
+    },
+    {
+     "en": "Without leverage, that six hundred dollar position locks six hundred dollars. Stop hit, you lose ten.",
+     "fa": "بدون اهرم، آن پوزیشن ششصد دلاری ششصد دلار را قفل می‌کند. استاپ بخورد، ده دلار از دست می‌دهی."
+    },
+    {
+     "en": "With five times leverage on isolated margin, it locks only one hundred twenty. Stop hit, you still lose ten. Same size, same risk.",
+     "fa": "با اهرم پنج و مارجین Isolated فقط صد و بیست دلار قفل می‌شود. استاپ بخورد، باز هم ده دلار ضرر می‌کنی؛ همان حجم، همان ریسک."
+    },
+    {
+     "en": "What changes is how close liquidation is. That is why this course has a hard limit. Maximum five times, always isolated, never without a stop.",
+     "fa": "چیزی که عوض می‌شود فاصلهٔ لیکوئید است. برای همین این دوره یک سقف سفت دارد: حداکثر پنج برابر، همیشه Isolated، هیچ‌وقت بدون استاپ."
+    }
+   ]
+  },
+  {
+   "type": "outro",
+   "chapter": "Next part",
+   "next": "Part 3: mistakes, practice & the rules",
+   "lines": [
+    {
+     "en": "In part three: the mistakes that wipe out accounts, and how to practise all of this for free in our practice app.",
+     "fa": "در قسمت سوم: اشتباه‌هایی که حساب‌ها را خالی می‌کنند، و اینکه چطور همهٔ این‌ها را رایگان در اپ تمرینی‌مان تمرین کنی."
+    },
+    {
+     "en": "This is education, not financial advice.",
+     "fa": "این آموزش است، نه توصیهٔ مالی."
+    }
+   ]
+  }
+ ]
+}
