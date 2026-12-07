@@ -1,29 +1,81 @@
 voice: en-US-AndrewMultilingualNeural
-rendering ep10: 252.1s
-  ep10-long.mp4: 5723445 bytes > limit, re-encoding smaller
-  ep10-long.mp4: 4851733 bytes > limit, re-encoding smaller
+rendering ep11a: 139.7s
 {
- "id": "ep10",
- "duration": 252.1,
- "chapters": "0:00 Intro\n0:15 What is RSI\n0:40 Overbought is not a sell\n1:04 Bearish divergence\n1:29 Bullish divergence\n1:43 What volume tells you\n2:03 Real breakout\n2:19 The fakeout\n2:34 Worked example\n3:05 Mistakes\n3:31 Recap\n3:53 Next lesson",
- "long_bytes": 3964247,
- "short_bytes": 289080
+ "id": "ep11a",
+ "duration": 139.7,
+ "chapters": "0:00 Hook\n0:20 Spot vs futures\n0:52 How spot works\n1:14 How futures works\n1:45 Long & short\n2:06 Next part",
+ "long_bytes": 2820942,
+ "short_bytes": 592200
 }
   github-release: rc=0 err=''
-  verify https://github.com/SIAMAK-PACAR/cryptoai-main-site/releases/download/academy-media/ep10-long-1796635486.mp4: 200 application/octet-stream ok=True
+  verify https://github.com/SIAMAK-PACAR/cryptoai-main-site/releases/download/academy-media/ep11a-long-1796673492.mp4: 200 application/octet-stream ok=True
   github-release: rc=0 err=''
-  verify https://github.com/SIAMAK-PACAR/cryptoai-main-site/releases/download/academy-media/ep10-short-1796635488.mp4: 200 application/octet-stream ok=True
+  verify https://github.com/SIAMAK-PACAR/cryptoai-main-site/releases/download/academy-media/ep11a-short-1796673494.mp4: 200 application/octet-stream ok=True
   github-release: rc=0 err=''
-  verify https://github.com/SIAMAK-PACAR/cryptoai-main-site/releases/download/academy-media/ep10-thumb-1796635490.jpg: 200 application/octet-stream ok=True
+  verify https://github.com/SIAMAK-PACAR/cryptoai-main-site/releases/download/academy-media/ep11a-thumb-1796673496.jpg: 200 application/octet-stream ok=True
 {
- "id": "ep10",
- "duration": 252.1,
- "chapters": "0:00 Intro\n0:15 What is RSI\n0:40 Overbought is not a sell\n1:04 Bearish divergence\n1:29 Bullish divergence\n1:43 What volume tells you\n2:03 Real breakout\n2:19 The fakeout\n2:34 Worked example\n3:05 Mistakes\n3:31 Recap\n3:53 Next lesson",
- "long_bytes": 3964247,
- "short_bytes": 289080,
- "long_url": "https://github.com/SIAMAK-PACAR/cryptoai-main-site/releases/download/academy-media/ep10-long-1796635486.mp4",
- "short_url": "https://github.com/SIAMAK-PACAR/cryptoai-main-site/releases/download/academy-media/ep10-short-1796635488.mp4",
- "thumb_url": "https://github.com/SIAMAK-PACAR/cryptoai-main-site/releases/download/academy-media/ep10-thumb-1796635490.jpg",
- "built_at": "2026-12-07T09:24:51+00:00",
+ "id": "ep11a",
+ "duration": 139.7,
+ "chapters": "0:00 Hook\n0:20 Spot vs futures\n0:52 How spot works\n1:14 How futures works\n1:45 Long & short\n2:06 Next part",
+ "long_bytes": 2820942,
+ "short_bytes": 592200,
+ "long_url": "https://github.com/SIAMAK-PACAR/cryptoai-main-site/releases/download/academy-media/ep11a-long-1796673492.mp4",
+ "short_url": "https://github.com/SIAMAK-PACAR/cryptoai-main-site/releases/download/academy-media/ep11a-short-1796673494.mp4",
+ "thumb_url": "https://github.com/SIAMAK-PACAR/cryptoai-main-site/releases/download/academy-media/ep11a-thumb-1796673496.jpg",
+ "built_at": "2026-12-07T19:58:17+00:00",
+ "published": false
+}
+voice: en-US-AndrewMultilingualNeural
+rendering ep11b: 141.5s
+{
+ "id": "ep11b",
+ "duration": 141.5,
+ "chapters": "0:00 Hook\n0:14 A short trade\n0:41 A long trade\n1:07 The money\n1:36 What leverage changes\n2:07 Next part",
+ "long_bytes": 3081848,
+ "short_bytes": 506893
+}
+  github-release: rc=0 err=''
+  verify https://github.com/SIAMAK-PACAR/cryptoai-main-site/releases/download/academy-media/ep11b-long-1796673883.mp4: 200 application/octet-stream ok=True
+  github-release: rc=0 err=''
+  verify https://github.com/SIAMAK-PACAR/cryptoai-main-site/releases/download/academy-media/ep11b-short-1796673885.mp4: 200 application/octet-stream ok=True
+  github-release: rc=0 err=''
+  verify https://github.com/SIAMAK-PACAR/cryptoai-main-site/releases/download/academy-media/ep11b-thumb-1796673887.jpg: 200 application/octet-stream ok=True
+{
+ "id": "ep11b",
+ "duration": 141.5,
+ "chapters": "0:00 Hook\n0:14 A short trade\n0:41 A long trade\n1:07 The money\n1:36 What leverage changes\n2:07 Next part",
+ "long_bytes": 3081848,
+ "short_bytes": 506893,
+ "long_url": "https://github.com/SIAMAK-PACAR/cryptoai-main-site/releases/download/academy-media/ep11b-long-1796673883.mp4",
+ "short_url": "https://github.com/SIAMAK-PACAR/cryptoai-main-site/releases/download/academy-media/ep11b-short-1796673885.mp4",
+ "thumb_url": "https://github.com/SIAMAK-PACAR/cryptoai-main-site/releases/download/academy-media/ep11b-thumb-1796673887.jpg",
+ "built_at": "2026-12-07T20:04:48+00:00",
+ "published": false
+}
+voice: en-US-AndrewMultilingualNeural
+rendering ep11c: 140.6s
+{
+ "id": "ep11c",
+ "duration": 140.6,
+ "chapters": "0:00 Hook\n0:09 Mistakes\n0:43 Practice in the app\n1:12 The fixed rules\n1:36 Recap\n1:58 Next lesson",
+ "long_bytes": 2858590,
+ "short_bytes": 610132
+}
+  github-release: rc=0 err=''
+  verify https://github.com/SIAMAK-PACAR/cryptoai-main-site/releases/download/academy-media/ep11c-long-1796674220.mp4: 200 application/octet-stream ok=True
+  github-release: rc=0 err=''
+  verify https://github.com/SIAMAK-PACAR/cryptoai-main-site/releases/download/academy-media/ep11c-short-1796674222.mp4: 200 application/octet-stream ok=True
+  github-release: rc=0 err=''
+  verify https://github.com/SIAMAK-PACAR/cryptoai-main-site/releases/download/academy-media/ep11c-thumb-1796674224.jpg: 200 application/octet-stream ok=True
+{
+ "id": "ep11c",
+ "duration": 140.6,
+ "chapters": "0:00 Hook\n0:09 Mistakes\n0:43 Practice in the app\n1:12 The fixed rules\n1:36 Recap\n1:58 Next lesson",
+ "long_bytes": 2858590,
+ "short_bytes": 610132,
+ "long_url": "https://github.com/SIAMAK-PACAR/cryptoai-main-site/releases/download/academy-media/ep11c-long-1796674220.mp4",
+ "short_url": "https://github.com/SIAMAK-PACAR/cryptoai-main-site/releases/download/academy-media/ep11c-short-1796674222.mp4",
+ "thumb_url": "https://github.com/SIAMAK-PACAR/cryptoai-main-site/releases/download/academy-media/ep11c-thumb-1796674224.jpg",
+ "built_at": "2026-12-07T20:10:25+00:00",
  "published": false
 }
