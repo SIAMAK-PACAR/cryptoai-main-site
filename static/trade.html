@@ -70,7 +70,7 @@ button:focus-visible,input:focus-visible{outline:2px solid var(--ac);outline-off
 .cd i{flex:1;max-width:220px;height:5px;border-radius:9px;background:var(--line);overflow:hidden}.cd i u{display:block;height:100%;background:var(--ac)}
 .tfs{display:flex;gap:4px;margin-inline-start:auto}.tfs button{padding:6px 10px;border-radius:8px;font:600 13px Inter;color:var(--mute);min-height:36px}
 .tfs button[aria-pressed=true]{background:var(--card2);color:var(--ink);box-shadow:inset 0 0 0 1px var(--line)}
-.fig{position:relative;min-height:360px;flex:1;direction:ltr}.fig>canvas{position:absolute;inset:0;width:100%;height:100%;touch-action:none;cursor:crosshair}
+.fig{position:relative;min-height:360px;flex:1;direction:ltr}.fig>canvas{position:absolute;inset:0;width:100%;height:100%;touch-action:pan-y;cursor:crosshair}
 .ctl{display:flex;align-items:center;gap:6px;margin-top:6px;flex-wrap:wrap}.ctl button{min-width:40px;min-height:36px;border-radius:8px;border:1px solid var(--line);font:700 16px Inter;padding:0 10px}#lb{font:600 13px Vazirmatn;color:var(--ac);border-color:var(--ac)}
 .hint{font-size:13px;color:var(--mute);margin-inline-start:auto}
 .xb{display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin-top:8px;padding:8px;border-radius:12px;background:var(--card2);border:1px solid var(--line);font-size:14px}.xb[hidden]{display:none}
@@ -212,7 +212,7 @@ const esc=t=>String(t).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'
 function gen(s,tf){const sec=TF[tf],n=500,now=Math.floor(Date.now()/1000/sec)*sec,vol=.00013*VOL[s]*Math.sqrt(sec);let p=P[s].p;const a=[];
   for(let i=0;i<n;i++){const c=p,o=c*Math.exp(-rn()*vol),h=Math.max(o,c)*(1+Math.abs(rn())*vol*.45),l=Math.min(o,c)*(1-Math.abs(rn())*vol*.45);a.unshift({t:now-i*sec,o,h,l,c});p=o}return a}
 async function load(s,tf){const k=s+'|'+tf;if(C[k])return;
-  if(live){try{const r=await fetch(`https://data-api.binance.vision/api/v3/klines?symbol=${s}USDT&interval=${tf}&limit=500`);if(!r.ok)throw 0;const a=await r.json();C[k]=a.map(x=>({t:x[0]/1000,o:+x[1],h:+x[2],l:+x[3],c:+x[4]}));return}catch(e){}}
+  if(live){for(let n=0;n<3;n++){try{const r=await fetch(`https://data-api.binance.vision/api/v3/klines?symbol=${s}USDT&interval=${tf}&limit=500`);if(!r.ok)throw 0;const a=await r.json();if(!a.length)throw 0;C[k]=a.map(x=>({t:x[0]/1000,o:+x[1],h:+x[2],l:+x[3],c:+x[4]}));return}catch(e){await new Promise(f=>setTimeout(f,700*(n+1)))}}}
   genAll(s)}
 /* simulation: one 1-minute market per coin; 5m/15m/1h are built from it, so every timeframe shows the same moves */
 function genAll(s){const n=30000,now=Math.floor(Date.now()/60000)*60,vol=.00013*VOL[s]*Math.sqrt(60);let p=P[s].p;const b=new Array(n);
@@ -312,11 +312,15 @@ cv.addEventListener('pointerdown',e=>{try{cv.setPointerCapture(e.pointerId)}catc
 cv.addEventListener('pointermove',e=>{const p=pts.get(e.pointerId);if(p){p.x=e.offsetX;p.y=e.offsetY}
   if(pinch&&pts.size===2){const [a,b]=[...pts.values()];zoom(pinch.bw*Math.hypot(a.x-b.x,a.y-b.y)/pinch.d);return}
   if(drag){drag.lx=e.offsetX;drag.ly=e.offsetY;if(drag.ch)return setX(e.offsetX,e.offsetY);
-    const dx=e.offsetX-drag.x,dy=e.offsetY-drag.y;if(!drag.moved&&Math.hypot(dx,dy)>5){drag.moved=true;clearTimeout(hold);if(!Z.lock)Z.lock={hi:Z.hi,lo:Z.lo};drag.l0={...Z.lock}}
-    if(drag.moved){Z.off=Math.max(0,drag.off+dx/Z.bw);const r=(drag.l0.hi-drag.l0.lo)/Z.ph;Z.lock={hi:drag.l0.hi+dy*r,lo:drag.l0.lo+dy*r};if(drag.touch)Z.cx=null;else{Z.cx=e.offsetX;Z.cy=e.offsetY}draw()}return}
+    const dx=e.offsetX-drag.x,dy=e.offsetY-drag.y;if(!drag.moved&&Math.hypot(dx,dy)>5){drag.moved=true;clearTimeout(hold);if(!drag.touch){if(!Z.lock)Z.lock={hi:Z.hi,lo:Z.lo};drag.l0={...Z.lock}}}
+    if(drag.moved){Z.off=Math.max(0,drag.off+dx/Z.bw);
+      if(drag.touch){Z.lock=null;Z.cx=null}   /* phone: finger drag only moves time; prices refit; vertical swipes scroll the page */
+      else{const r=(drag.l0.hi-drag.l0.lo)/Z.ph;Z.lock={hi:drag.l0.hi+dy*r,lo:drag.l0.lo+dy*r};Z.cx=e.offsetX;Z.cy=e.offsetY}draw()}return}
   if(e.pointerType==='mouse')setX(e.offsetX,e.offsetY)});
 const up=e=>{pts.delete(e.pointerId);clearTimeout(hold);if(pts.size<2)pinch=null;if(drag&&drag.touch&&!drag.moved&&!drag.ch)setX(e.offsetX,e.offsetY);drag=null};
-cv.addEventListener('pointerup',up);cv.addEventListener('pointercancel',up);
+cv.addEventListener('pointerup',up);
+/* the browser took the gesture (page scroll): just forget it, don't move the chart or the crosshair */
+cv.addEventListener('pointercancel',e=>{pts.delete(e.pointerId);clearTimeout(hold);if(pts.size<2)pinch=null;drag=null});
 cv.addEventListener('wheel',e=>{e.preventDefault();zoom(Z.bw*(e.deltaY<0?1.12:0.89))},{passive:false});
 $('#zi').addEventListener('click',()=>zoom(Z.bw*1.25));$('#zo').addEventListener('click',()=>zoom(Z.bw*.8));
 $('#lb').addEventListener('click',()=>{resetView();draw()});
