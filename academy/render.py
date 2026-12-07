@@ -815,6 +815,148 @@ def sc_trend(im, c, t):
         fade(im, nd, a)
 
 
+# ------------------------------------------------------------------ momentum scene: candles + volume + RSI panel
+_MOM: dict = {}
+
+
+def make_momentum(kind, n=90, warm=60, seed=4):
+    key = (kind, n, warm, seed)
+    if key in _MOM:
+        return _MOM[key]
+    rnd = random.Random(seed); p = 100.0; out = []; vols = []
+    for i in range(warm + n):
+        j = i - warm; vm = 1.0
+        if j < 0:
+            dd = 0.1
+        elif kind == "up":
+            dd = 1.0 if (j % 9) < 7 else -0.35
+        elif kind == "down":
+            dd = -1.0 if (j % 9) < 7 else 0.35
+        elif kind == "div_top":
+            dd = (1.1 if j < 32 else -0.9 if j < 42 else 0.42 if j < 74 else -1.0)
+            vm = 1.3 if j < 32 else 0.7 if 42 <= j < 74 else 1.0
+        elif kind == "div_bottom":
+            dd = (-1.1 if j < 32 else 0.9 if j < 42 else -0.42 if j < 74 else 1.0)
+            vm = 1.3 if j < 32 else 0.7 if 42 <= j < 74 else 1.0
+        elif kind == "breakout":
+            dd = (0.9 * math.sin(j / 3.2) - (p - 100.0) * 0.25) if j < 60 else (4.5 if j == 60 else 0.9 if j < 72 else 0.3)
+            vm = 3.4 if j == 60 else 1.8 if 60 < j < 66 else 0.8
+        else:  # fakeout
+            dd = (0.9 * math.sin(j / 3.2) - (p - 100.0) * 0.25) if j < 60 else (2.6 if j == 60 else -1.0 if j < 70 else -0.2)
+            vm = 0.55 if j == 60 else 1.3 if 61 <= j < 68 else 0.8
+        o = p; c_ = o + dd + rnd.uniform(-0.7, 0.7)
+        h = max(o, c_) + rnd.uniform(0.15, 0.8); l = min(o, c_) - rnd.uniform(0.15, 0.8)
+        out.append((o, h, l, c_)); p = c_
+        vols.append(vm * rnd.uniform(0.7, 1.3) * (1.15 if c_ >= o else 0.9))
+    closes = [x[3] for x in out]
+    rs = [50.0] * len(closes); ag = al = 0.0; N_ = 14
+    for i in range(1, len(closes)):
+        d_ = closes[i] - closes[i - 1]; g_, l_ = max(d_, 0), max(-d_, 0)
+        if i <= N_:
+            ag += g_ / N_; al += l_ / N_
+        else:
+            ag = (ag * (N_ - 1) + g_) / N_; al = (al * (N_ - 1) + l_) / N_
+        if i >= N_:
+            rs[i] = 100.0 if al == 0 else 100 - 100 / (1 + ag / al)
+    _MOM[key] = (out[warm:], vols[warm:], rs[warm:])
+    return _MOM[key]
+
+
+def sc_momentum(im, c, t):
+    heading(im, c, t)
+    sc = c.sc
+    vis, vols, rs = make_momentum(sc.get("regime", "up"), seed=sc.get("seed", 4))
+    PX0, PX1 = 110, 1640
+    PP = (215, 520); VP = (535, 600); RP = (640, 800)
+    lo = min(x[2] for x in vis) - 1; hi = max(x[1] for x in vis) + 1
+    Y = lambda v: s(PP[1] - (v - lo) / (hi - lo) * (PP[1] - PP[0]))
+    step = (PX1 - PX0) / len(vis); X = lambda i: s(PX0 + step * i + step / 2); cw = s(step * 0.56)
+    vmax = max(vols)
+    YV = lambda v: s(VP[1] - v / vmax * (VP[1] - VP[0]))
+    YR = lambda r: s(RP[1] - r / 100 * (RP[1] - RP[0]))
+    d = ImageDraw.Draw(im)
+    d.rounded_rectangle((s(PX0 - 30), s(PP[0] - 22), s(PX1 + 30), s(RP[1] + 16)), radius=s(16), fill=PANEL)
+    total = c.t1 - c.t0
+    N = min(len(vis), 6 + (len(vis) - 6) * min(1.0, t / max(1.0, total * sc.get("grow", 0.7))))
+    k = min(int(N), len(vis))
+    for i in range(k):
+        o, h, l, cc = vis[i]; col = UP if cc >= o else DN
+        d.line((X(i), Y(h), X(i), Y(l)), fill=col, width=max(1, s(2)))
+        tp, bt = sorted((Y(o), Y(cc))); d.rectangle((X(i) - cw / 2, tp, X(i) + cw / 2, max(bt, tp + 1)), fill=col)
+    vl = sc.get("vol_line", 0); rl = sc.get("rsi_line", 0)
+    va = appear(t, c.L(vl), 0.5) if vl < len(c.starts) else 0
+    ra = appear(t, c.L(rl), 0.5) if rl < len(c.starts) else 0
+    if va > 0.01:
+        def vd(ov):
+            dd = ImageDraw.Draw(ov)
+            dd.text((s(PX0), s(VP[0] - 4)), "VOLUME", font=F("Inter-SemiBold.otf", 15), fill=MUTE)
+            for i in range(k):
+                col = (38, 166, 154, 170) if vis[i][3] >= vis[i][0] else (239, 83, 80, 170)
+                dd.rectangle((X(i) - cw / 2, YV(vols[i]), X(i) + cw / 2, s(VP[1])), fill=col)
+        fade(im, vd, va)
+    if ra > 0.01:
+        def rd(ov):
+            dd = ImageDraw.Draw(ov)
+            dd.rectangle((s(PX0), YR(100), s(PX1), YR(70)), fill=(239, 83, 80, 28))
+            dd.rectangle((s(PX0), YR(30), s(PX1), YR(0)), fill=(38, 166, 154, 28))
+            for lv in (70, 30):
+                yy = YR(lv)
+                for x0 in range(int(s(PX0)), int(s(PX1)), int(s(16))):
+                    dd.line((x0, yy, x0 + s(8), yy), fill=(122, 133, 153, 200), width=1)
+                dd.text((s(PX1 + 6), yy - s(10)), str(lv), font=F("Inter-SemiBold.otf", 15), fill=MUTE)
+            dd.text((s(PX0), s(RP[0] - 22)), "RSI 14", font=F("Inter-SemiBold.otf", 15), fill=PURP)
+            pts = [(X(i), YR(rs[i])) for i in range(k)]
+            if len(pts) > 1:
+                dd.line(pts, fill=PURP, width=s(3), joint="curve")
+                last = rs[k - 1]
+                pill(dd, (s(PX1 - 70), YR(last) - s(14)), f"{last:.0f}", F("Inter-Bold.otf", 16), BG, PURP, (8, 3))
+        fade(im, rd, ra)
+    # divergence: two highest price pivots (or two lowest for div_bottom), price line vs RSI line
+    dv = sc.get("div")
+    if dv and dv.get("line", 99) < len(c.starts):
+        a = appear(t, c.L(dv["line"]), 0.6)
+        top = sc.get("regime") != "div_bottom"
+        W_ = 4
+        piv = [i for i in range(W_, k - W_) if (vis[i][1] == max(x[1] for x in vis[i - W_:i + W_ + 1]) if top else vis[i][2] == min(x[2] for x in vis[i - W_:i + W_ + 1]))]
+        piv = sorted(piv, key=lambda i: -vis[i][1] if top else vis[i][2])[:2]
+        if a > 0.01 and len(piv) == 2:
+            i1, i2 = sorted(piv)
+            col = DN if top else UP
+            def dvd(ov):
+                dd = ImageDraw.Draw(ov)
+                v1 = vis[i1][1] if top else vis[i1][2]; v2 = vis[i2][1] if top else vis[i2][2]
+                dd.line((X(i1), Y(v1), X(i2), Y(v2)), fill=col, width=s(4))
+                dd.line((X(i1), YR(rs[i1]), X(i2), YR(rs[i2])), fill=col, width=s(4))
+                for i in (i1, i2):
+                    dd.ellipse((X(i) - s(7), YR(rs[i]) - s(7), X(i) + s(7), YR(rs[i]) + s(7)), outline=col, width=s(3))
+                lab = "BEARISH DIVERGENCE" if top else "BULLISH DIVERGENCE"
+                pill(dd, (X(i2) - s(330), YR(rs[i2]) + (s(16) if top else -s(52))), lab, F("Inter-Bold.otf", 18), BG if not top else (255, 255, 255), col, (10, 5))
+            fade(im, dvd, a)
+    # highlight one bar (breakout / fakeout) with a ring on price and volume
+    hb = sc.get("bar")
+    if hb and hb.get("line", 99) < len(c.starts) and hb["i"] < k:
+        a = appear(t, c.L(hb["line"]), 0.5)
+        col = COL.get(hb.get("color", "up"), UP)
+        def hbd(ov):
+            dd = ImageDraw.Draw(ov); i = hb["i"]; cx = X(i)
+            cy = (Y(vis[i][1]) + Y(vis[i][2])) / 2; r = s(34)
+            dd.ellipse((cx - r, cy - r, cx + r, cy + r), outline=col, width=s(4))
+            dd.ellipse((cx - s(16), YV(vols[i]) - s(12), cx + s(16), s(VP[1]) + s(4)), outline=col, width=s(3))
+            if hb.get("text"):
+                pill(dd, (cx - s(120), Y(vis[i][1]) - s(70)), hb["text"], F("Inter-Bold.otf", 20), BG if hb.get("color", "up") in ("up", "acc") else (255, 255, 255), col, (12, 6))
+        fade(im, hbd, a)
+    for nt in sc.get("notes", []):
+        ln = nt["line"]
+        if ln >= len(c.starts):
+            continue
+        until = nt.get("until"); end = c.starts[until] if until is not None and until < len(c.starts) else total
+        a = min(appear(t, c.L(ln)), 1 - appear(t, end - 0.3, 0.3))
+        def nd(ov, nt=nt):
+            dd = ImageDraw.Draw(ov); col = COL.get(nt.get("color", "acc"), ACC)
+            pill(dd, (s(nt.get("x", 150)), s(nt.get("y", 232))), nt["text"], F("Inter-Bold.otf", 24), BG if nt.get("color", "acc") in ("up", "acc") else (255, 255, 255), col, (14, 7))
+        fade(im, nd, a)
+
+
 def sc_outro(im, c, t):
     def nx(ov):
         dd = ImageDraw.Draw(ov)
@@ -835,7 +977,7 @@ def sc_outro(im, c, t):
 
 
 RENDER = {"title": sc_title, "flow": sc_flow, "network": sc_network, "chain": sc_chain, "number": sc_number,
-          "points": sc_points, "compare": sc_compare, "candle": sc_candle, "frames": sc_frames, "ladder": sc_ladder, "warning": sc_warning, "chart": sc_chart, "trend": sc_trend, "outro": sc_outro}
+          "points": sc_points, "compare": sc_compare, "candle": sc_candle, "frames": sc_frames, "ladder": sc_ladder, "warning": sc_warning, "chart": sc_chart, "trend": sc_trend, "momentum": sc_momentum, "outro": sc_outro}
 
 
 # ------------------------------------------------------------------ chrome: brand, Persian subtitle, chapter bar

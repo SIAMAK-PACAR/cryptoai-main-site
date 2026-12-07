@@ -1,0 +1,395 @@
+{
+ "id": "ep10",
+ "number": 10,
+ "level": "CHART",
+ "title": "RSI & volume",
+ "subtitle": "Is the move strong, or running out of fuel?",
+ "yt_title": "RSI & Volume Explained: Strong Move or Running Out of Fuel? | Lesson 10 | آر‌اس‌آی و حجم",
+ "yt_short_title": "Is this breakout real? Check the volume | این شکست واقعیه؟ حجم رو ببین #shorts",
+ "summary_en": "Lesson 10 of the CryptoAI Academy course: RSI and volume. What RSI measures (0 to 100, 14 candles), what overbought above 70 and oversold below 30 really mean, why RSI can stay high in a strong trend, bullish and bearish divergence, why volume confirms a breakout and how low-volume fakeouts trap traders, a worked example with numbers, the most common mistakes and a recap.",
+ "summary_fa": "درس دهم دورهٔ آکادمی CryptoAI: RSI و حجم معاملات. RSI چه چیزی را اندازه می‌گیرد (۰ تا ۱۰۰، روی ۱۴ کندل)، اشباع خرید بالای ۷۰ و اشباع فروش زیر ۳۰ واقعاً یعنی چه، چرا RSI در روند قوی بالا می‌ماند، واگرایی صعودی و نزولی، چرا حجم شکست را تأیید می‌کند و شکست‌های فیک با حجم کم چطور تریدرها را به دام می‌اندازند، یک مثال عددی، اشتباه‌های رایج و جمع‌بندی.",
+ "thumb": {
+  "lines": [
+   "STRONG MOVE",
+   "OR FAKE?"
+  ],
+  "fa": "RSI و حجم: حرکت قوی یا فیک؟",
+  "icon": "chain",
+  "color": "acc"
+ },
+ "short_scenes": [
+  6
+ ],
+ "short_hook": "Is this breakout real? Check the volume",
+ "short_hook_fa": "این شکست واقعیه؟ حجم رو ببین",
+ "scenes": [
+  {
+   "type": "title",
+   "chapter": "Intro",
+   "lines": [
+    {
+     "en": "Welcome back to CryptoAI Academy.",
+     "fa": "دوباره به آکادمی CryptoAI خوش آمدی."
+    },
+    {
+     "en": "Lesson ten. RSI and volume. How to tell if a move is strong, or running out of fuel.",
+     "fa": "درس دهم: RSI و حجم معاملات؛ اینکه بفهمی یک حرکت قوی است یا سوختش دارد تمام می‌شود."
+    },
+    {
+     "en": "Price tells you where the market went. These two tell you how much power was behind it.",
+     "fa": "قیمت می‌گوید بازار کجا رفت؛ این دو ابزار می‌گویند چقدر قدرت پشتش بود."
+    }
+   ]
+  },
+  {
+   "type": "points",
+   "chapter": "What is RSI",
+   "heading": "RSI: the speedometer of price",
+   "items": [
+    [
+     "RSI 0 – 100",
+     "Speed of recent gains vs losses (14 candles)",
+     "purp"
+    ],
+    [
+     "Above 70",
+     "Overbought: buyers pushed very fast",
+     "dn"
+    ],
+    [
+     "Below 30",
+     "Oversold: sellers pushed very fast",
+     "up"
+    ]
+   ],
+   "lines": [
+    {
+     "en": "RSI, the relative strength index, is like a speedometer for price.",
+     "fa": "RSI یا شاخص قدرت نسبی، مثل کیلومترشمار قیمت است."
+    },
+    {
+     "en": "It compares the size of recent up moves with recent down moves, usually over fourteen candles, and gives a number from zero to one hundred.",
+     "fa": "اندازهٔ حرکت‌های صعودی اخیر را با حرکت‌های نزولی اخیر، معمولاً روی ۱۴ کندل، مقایسه می‌کند و عددی بین صفر تا صد می‌دهد."
+    },
+    {
+     "en": "Above seventy is called overbought. Buyers pushed very fast.",
+     "fa": "بالای ۷۰ را اشباع خرید می‌گویند؛ خریدارها خیلی سریع هل داده‌اند."
+    },
+    {
+     "en": "Below thirty is oversold. Sellers pushed very fast.",
+     "fa": "زیر ۳۰ اشباع فروش است؛ فروشنده‌ها خیلی سریع فشار آورده‌اند."
+    }
+   ]
+  },
+  {
+   "type": "momentum",
+   "chapter": "Overbought is not a sell",
+   "heading": "Overbought does not mean sell",
+   "regime": "up",
+   "seed": 4,
+   "rsi_line": 1,
+   "vol_line": 99,
+   "notes": [
+    {
+     "line": 3,
+     "text": "STRONG TREND: RSI CAN STAY ABOVE 70",
+     "color": "acc"
+    }
+   ],
+   "lines": [
+    {
+     "en": "Here is a strong uptrend.",
+     "fa": "این یک روند صعودی قوی است."
+    },
+    {
+     "en": "Below the chart, the purple line is RSI, with the seventy and thirty levels.",
+     "fa": "زیر نمودار، خط بنفش RSI است، با سطح‌های ۷۰ و ۳۰."
+    },
+    {
+     "en": "Look how often it sits above seventy, while price keeps climbing.",
+     "fa": "ببین چقدر بالای ۷۰ می‌ماند، در حالی که قیمت همچنان بالا می‌رود."
+    },
+    {
+     "en": "This is the classic beginner mistake. Overbought does not mean sell. In a strong trend, RSI can stay high for weeks.",
+     "fa": "این اشتباه کلاسیک تازه‌کارهاست: اشباع خرید یعنی فروش نیست. در روند قوی RSI می‌تواند هفته‌ها بالا بماند."
+    }
+   ]
+  },
+  {
+   "type": "momentum",
+   "chapter": "Bearish divergence",
+   "heading": "Divergence: price up, power down",
+   "regime": "div_top",
+   "seed": 6,
+   "rsi_line": 0,
+   "vol_line": 0,
+   "div": {
+    "line": 2
+   },
+   "lines": [
+    {
+     "en": "The most useful RSI signal is divergence.",
+     "fa": "مفیدترین سیگنال RSI، واگرایی است."
+    },
+    {
+     "en": "Price makes a new higher high. But look at RSI underneath, and at the volume.",
+     "fa": "قیمت یک سقف بالاتر جدید می‌سازد. ولی به RSI زیرش و به حجم نگاه کن."
+    },
+    {
+     "en": "RSI makes a lower high. Price went up, but with less power. That is a bearish divergence.",
+     "fa": "RSI سقف پایین‌تر ساخته؛ قیمت بالا رفته، ولی با قدرت کمتر. این واگرایی نزولی است."
+    },
+    {
+     "en": "It is a warning, not a sell button. It says the fuel is running low. Tighten your stop, or wait before buying more.",
+     "fa": "این یک هشدار است، نه دکمهٔ فروش. می‌گوید سوخت در حال تمام شدن است؛ استاپت را نزدیک‌تر کن یا برای خرید بیشتر صبر کن."
+    }
+   ]
+  },
+  {
+   "type": "momentum",
+   "chapter": "Bullish divergence",
+   "heading": "And the opposite: bullish divergence",
+   "regime": "div_bottom",
+   "seed": 9,
+   "rsi_line": 0,
+   "vol_line": 99,
+   "div": {
+    "line": 1
+   },
+   "lines": [
+    {
+     "en": "The mirror image happens at the bottom.",
+     "fa": "برعکسش در کف‌ها اتفاق می‌افتد."
+    },
+    {
+     "en": "Price makes a lower low, but RSI makes a higher low. Sellers are getting tired. Combined with support, it is one of the best early clues of a bounce.",
+     "fa": "قیمت کف پایین‌تر می‌سازد ولی RSI کف بالاتر؛ فروشنده‌ها خسته شده‌اند. همراه با یک حمایت، یکی از بهترین نشانه‌های زودهنگام برگشت است."
+    }
+   ]
+  },
+  {
+   "type": "points",
+   "chapter": "What volume tells you",
+   "heading": "Volume: how many people agree",
+   "items": [
+    [
+     "High volume",
+     "Many traders agree with the move",
+     "up"
+    ],
+    [
+     "Low volume",
+     "Few traders: the move is weak",
+     "dn"
+    ],
+    [
+     "Compare to average",
+     "e.g. 20-day average volume",
+     "acc"
+    ]
+   ],
+   "lines": [
+    {
+     "en": "Now volume. The bars under the chart show how much was traded in each candle.",
+     "fa": "حالا حجم. میله‌های زیر نمودار نشان می‌دهند در هر کندل چقدر معامله شده."
+    },
+    {
+     "en": "High volume means many traders agree with the move. Low volume means only a few pushed it.",
+     "fa": "حجم بالا یعنی معامله‌گرهای زیادی با حرکت موافق‌اند؛ حجم کم یعنی فقط عدهٔ کمی هلش داده‌اند."
+    },
+    {
+     "en": "Always compare to the average. For example, today's volume against the last twenty days.",
+     "fa": "همیشه با میانگین مقایسه کن؛ مثلاً حجم امروز را با میانگین ۲۰ روز گذشته."
+    }
+   ]
+  },
+  {
+   "type": "momentum",
+   "chapter": "Real breakout",
+   "heading": "A real breakout comes with volume",
+   "regime": "breakout",
+   "seed": 3,
+   "vol_line": 0,
+   "rsi_line": 99,
+   "bar": {
+    "i": 60,
+    "line": 1,
+    "text": "BREAKOUT + 3x VOLUME",
+    "color": "up"
+   },
+   "lines": [
+    {
+     "en": "Price moves sideways in a range. Volume is quiet.",
+     "fa": "قیمت در یک محدوده خنثی حرکت می‌کند و حجم آرام است."
+    },
+    {
+     "en": "Then it breaks out, and look at the volume bar. More than three times the normal size.",
+     "fa": "بعد سقف محدوده را می‌شکند؛ به میلهٔ حجم نگاه کن: بیش از سه برابر اندازهٔ معمول."
+    },
+    {
+     "en": "That is real buying. Big players are in. Breakouts like this tend to follow through.",
+     "fa": "این خرید واقعی است؛ بازیگرهای بزرگ وارد شده‌اند. شکست‌هایی مثل این معمولاً ادامه پیدا می‌کنند."
+    }
+   ]
+  },
+  {
+   "type": "momentum",
+   "chapter": "The fakeout",
+   "heading": "The trap: breakout on low volume",
+   "regime": "fakeout",
+   "seed": 3,
+   "vol_line": 0,
+   "rsi_line": 99,
+   "bar": {
+    "i": 60,
+    "line": 1,
+    "text": "BREAKOUT ON LOW VOLUME",
+    "color": "dn"
+   },
+   "notes": [
+    {
+     "line": 2,
+     "text": "FAKEOUT: back inside the range",
+     "color": "dn"
+    }
+   ],
+   "lines": [
+    {
+     "en": "Same range. Price pokes above the top.",
+     "fa": "همان محدوده؛ قیمت کمی از سقف بالا می‌زند."
+    },
+    {
+     "en": "But the volume bar is smaller than normal. Nobody is really buying.",
+     "fa": "ولی میلهٔ حجم از معمول کوچک‌تر است؛ کسی واقعاً نمی‌خرد."
+    },
+    {
+     "en": "Price falls back inside the range, and everyone who bought the breakout is trapped. This is a fakeout.",
+     "fa": "قیمت به داخل محدوده برمی‌گردد و هر کسی که شکست را خریده، گیر می‌افتد. این یک شکست فیک است."
+    }
+   ]
+  },
+  {
+   "type": "points",
+   "chapter": "Worked example",
+   "heading": "Worked example: should you trust it?",
+   "items": [
+    [
+     "Breakout above 62,000",
+     "Volume 2.8x the 20-day average ✓",
+     "up"
+    ],
+    [
+     "RSI 64",
+     "Strong, but not stretched ✓",
+     "purp"
+    ],
+    [
+     "Same break, volume 0.7x, RSI 86",
+     "Weak and stretched: wait ✕",
+     "dn"
+    ]
+   ],
+   "lines": [
+    {
+     "en": "Let's use both, with numbers.",
+     "fa": "بیا هر دو را با عدد استفاده کنیم."
+    },
+    {
+     "en": "Bitcoin breaks resistance at sixty two thousand. Volume is two point eight times the twenty day average. Real participation.",
+     "fa": "بیت‌کوین مقاومت ۶۲ هزار را می‌شکند؛ حجم ۲٫۸ برابر میانگین ۲۰ روزه است. مشارکت واقعی."
+    },
+    {
+     "en": "RSI is sixty four. Strong, but not stretched. There is room to run.",
+     "fa": "RSI روی ۶۴ است؛ قوی ولی نه کشیده. هنوز جا برای حرکت دارد."
+    },
+    {
+     "en": "Now the same break with volume at zero point seven times average and RSI at eighty six. Weak participation, already stretched. That one you wait on.",
+     "fa": "حالا همان شکست با حجم ۰٫۷ برابر میانگین و RSI روی ۸۶: مشارکت ضعیف و از قبل کشیده. برای این یکی صبر می‌کنی."
+    }
+   ]
+  },
+  {
+   "type": "warning",
+   "chapter": "Mistakes",
+   "heading": "RSI & volume mistakes",
+   "items": [
+    "Selling just because RSI is above 70",
+    "Trading a divergence without support or a trigger",
+    "Buying a breakout without checking volume"
+   ],
+   "lines": [
+    {
+     "en": "Three common mistakes.",
+     "fa": "سه اشتباه رایج."
+    },
+    {
+     "en": "One. Selling just because RSI is above seventy. In strong trends that costs you the best part of the move.",
+     "fa": "یک: فروختن فقط چون RSI بالای ۷۰ است. در روندهای قوی این کار بهترین بخش حرکت را از تو می‌گیرد."
+    },
+    {
+     "en": "Two. Trading a divergence by itself. Wait for a level, like support or resistance, and a trigger candle.",
+     "fa": "دو: معامله با واگرایی به‌تنهایی. منتظر یک سطح، مثل حمایت یا مقاومت، و یک کندل تأیید بمان."
+    },
+    {
+     "en": "Three. Buying a breakout without checking volume. That is exactly how fakeouts catch people.",
+     "fa": "سه: خرید شکست بدون نگاه کردن به حجم. فیک‌اوت‌ها دقیقاً همین‌طور آدم‌ها را گیر می‌اندازند."
+    }
+   ]
+  },
+  {
+   "type": "points",
+   "chapter": "Recap",
+   "heading": "Recap",
+   "items": [
+    [
+     "RSI 70 / 30",
+     "Speed, not a buy or sell button",
+     "purp"
+    ],
+    [
+     "Divergence",
+     "Price vs RSI disagree = fuel running low",
+     "acc"
+    ],
+    [
+     "Volume",
+     "Real breakouts come with big volume",
+     "up"
+    ]
+   ],
+   "lines": [
+    {
+     "en": "Quick recap.",
+     "fa": "جمع‌بندی سریع:"
+    },
+    {
+     "en": "RSI measures speed. Seventy and thirty are warnings, not buy or sell buttons.",
+     "fa": "RSI سرعت را اندازه می‌گیرد؛ ۷۰ و ۳۰ هشدارند، نه دکمهٔ خرید و فروش."
+    },
+    {
+     "en": "When price and RSI disagree, that divergence says the fuel is running low.",
+     "fa": "وقتی قیمت و RSI با هم مخالف‌اند، این واگرایی می‌گوید سوخت در حال تمام شدن است."
+    },
+    {
+     "en": "And real breakouts come with big volume. No volume, no trust.",
+     "fa": "و شکست‌های واقعی با حجم بالا می‌آیند. بدون حجم، بدون اعتماد."
+    }
+   ]
+  },
+  {
+   "type": "outro",
+   "chapter": "Next lesson",
+   "next": "Lesson 11: Why go long here?",
+   "lines": [
+    {
+     "en": "Next lesson: why go long here. We put everything together on one chart, and take a long trade step by step.",
+     "fa": "درس بعد: چرا اینجا لانگ؟ همهٔ درس‌ها را روی یک نمودار کنار هم می‌گذاریم و یک معاملهٔ خرید را قدم‌به‌قدم بررسی می‌کنیم."
+    },
+    {
+     "en": "Live top trader positions are free on our Telegram, link in the description. This is education, not financial advice.",
+     "fa": "پوزیشن‌های زندهٔ تریدرهای برتر رایگان در تلگرام ماست؛ لینک در توضیحات. این آموزش است، نه توصیهٔ مالی."
+    }
+   ]
+  }
+ ]
+}
