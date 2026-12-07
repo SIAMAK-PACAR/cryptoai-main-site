@@ -535,6 +535,13 @@ def api_forecast():
     return r
 
 
+# ---------- practice trading (paper money) app: short, easy URL ----------
+@app.route("/trade")
+@app.route("/en/trade")
+def trade_app():
+    return redirect("/static/trade.html")
+
+
 # ---------- AI Trading Room: six agents build and backtest a strategy (educational) ----------
 @app.route("/lab")
 def lab_page():
