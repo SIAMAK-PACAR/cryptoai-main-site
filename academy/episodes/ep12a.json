@@ -1,0 +1,224 @@
+{
+ "id": "ep12a",
+ "number": 12,
+ "level": "BASICS",
+ "part": "1/3",
+ "title": "Fees, spread & slippage (part 1)",
+ "subtitle": "Fees: maker, taker and leverage",
+ "yt_title": "Trading Fees Explained: Maker vs Taker & Leverage (Part 1/3) | Lesson 12 | کارمزد ترید",
+ "summary_en": "Lesson 12 of the CryptoAI Academy course: fees, spread and slippage, the hidden costs of every trade. Maker vs taker fees, why fees are charged on the position size (so leverage multiplies them), what the spread is, how market orders slip on thin order books, a full cost calculation measured in R, why small targets and overtrading lose money even with a decent win rate, the common mistakes, and how to track costs in the CryptoAI practice app.",
+ "summary_fa": "درس دوازدهم دورهٔ آکادمی CryptoAI: کارمزد، اسپرد و اسلیپیج؛ هزینه‌های پنهان هر معامله. کارمزد میکر و تیکر، چرا کارمزد روی حجم پوزیشن گرفته می‌شود (پس اهرم آن را چند برابر می‌کند)، اسپرد چیست، سفارش مارکت در اوردربوک کم‌عمق چطور اسلیپیج می‌خورد، حساب کامل هزینه برحسب R، چرا هدف‌های کوچک و معاملهٔ زیاد حتی با نرخ برد خوب ضرر می‌دهد، اشتباه‌های رایج، و ثبت هزینه‌ها در اپ تمرینی CryptoAI.",
+ "thumb": {
+  "lines": [
+   "HIDDEN COSTS",
+   "PART 1/3"
+  ],
+  "fa": "کارمزد، اسپرد، اسلیپیج",
+  "icon": "shield",
+  "color": "dn"
+ },
+ "short_scenes": [
+  4
+ ],
+ "short_hook": "Your fees are 5x bigger than you think",
+ "short_hook_fa": "کارمزدت ۵ برابر چیزی است که فکر می‌کنی",
+ "scenes": [
+  {
+   "type": "title",
+   "chapter": "Hook",
+   "lines": [
+    {
+     "en": "You can win more than half of your trades, and still lose money.",
+     "fa": "می‌توانی بیشتر از نصف معامله‌هایت را ببری و باز هم ضرر کنی."
+    },
+    {
+     "en": "Not because of bad analysis. Because of costs you never see on the chart.",
+     "fa": "نه به خاطر تحلیل بد؛ به خاطر هزینه‌هایی که هیچ‌وقت روی نمودار نمی‌بینی."
+    },
+    {
+     "en": "Lesson twelve, in three parts. Fees, spread and slippage. The hidden tax on every trade.",
+     "fa": "درس دوازدهم، در سه قسمت: کارمزد، اسپرد و اسلیپیج؛ مالیات پنهان هر معامله."
+    }
+   ]
+  },
+  {
+   "type": "compare",
+   "chapter": "Maker vs taker",
+   "heading": "Two kinds of fee: maker and taker",
+   "columns": [
+    {
+     "title": "Maker (limit order waits)",
+     "color": "up",
+     "bullets": [
+      "Adds liquidity to the book",
+      "Cheaper: e.g. 0.02% on futures",
+      "Not always filled"
+     ]
+    },
+    {
+     "title": "Taker (market order)",
+     "color": "acc",
+     "bullets": [
+      "Takes liquidity right now",
+      "!More expensive: e.g. 0.05%",
+      "Filled instantly"
+     ]
+    }
+   ],
+   "column_lines": [
+    1,
+    2
+   ],
+   "verdict_line": 3,
+   "verdict": "Every trade pays twice: to open and to close",
+   "lines": [
+    {
+     "en": "Every exchange charges a fee when your order fills. There are two kinds.",
+     "fa": "هر صرافی وقتی سفارشت پر می‌شود کارمزد می‌گیرد؛ دو نوع دارد."
+    },
+    {
+     "en": "Maker. Your limit order waits in the order book and someone else fills it. You are adding liquidity, so it is cheaper. For example, zero point zero two percent on futures.",
+     "fa": "میکر: سفارش لیمیتت در اوردربوک منتظر می‌ماند و یکی دیگر پرش می‌کند. نقدینگی اضافه می‌کنی، پس ارزان‌تر است؛ مثلاً ۰٫۰۲٪ در فیوچرز."
+    },
+    {
+     "en": "Taker. A market order fills immediately against orders already waiting. It is more expensive, for example zero point zero five percent. On spot, often zero point one percent.",
+     "fa": "تیکر: سفارش مارکت فوراً با سفارش‌های منتظر پر می‌شود. گران‌تر است، مثلاً ۰٫۰۵٪؛ در اسپات اغلب ۰٫۱٪."
+    },
+    {
+     "en": "And remember, you pay twice. Once to open, once to close.",
+     "fa": "و یادت باشد دو بار می‌پردازی: یک بار برای باز کردن، یک بار برای بستن."
+    }
+   ]
+  },
+  {
+   "type": "number",
+   "chapter": "Fees in dollars",
+   "heading": "A round trip in dollars",
+   "big": "$1,000 → $1.00",
+   "caption": "Position $1,000 · taker 0.05% in + 0.05% out",
+   "tag": "FEES PER TRADE",
+   "big_color": "acc",
+   "pill2": "100 TRADES = $100 IN FEES",
+   "big_size": 96,
+   "lines": [
+    {
+     "en": "In dollars. A one thousand dollar position, market order in and market order out.",
+     "fa": "به دلار: یک پوزیشن هزار دلاری، ورود با مارکت و خروج با مارکت."
+    },
+    {
+     "en": "Zero point zero five percent twice is zero point one percent. One dollar per trade. Sounds like nothing.",
+     "fa": "دو بار ۰٫۰۵٪ می‌شود ۰٫۱٪؛ یعنی یک دلار در هر معامله. به نظر هیچ است."
+    },
+    {
+     "en": "But a hundred trades a month is one hundred dollars. On a one thousand dollar account, that is ten percent of your money, gone before a single loss.",
+     "fa": "ولی صد معامله در ماه یعنی صد دلار. روی حساب هزار دلاری یعنی ده درصد پولت، قبل از اینکه حتی یک ضرر بدهی."
+    }
+   ],
+   "pill2_color": "acc"
+  },
+  {
+   "type": "compare",
+   "chapter": "Leverage multiplies fees",
+   "heading": "Fees are on the position, not the margin",
+   "columns": [
+    {
+     "title": "1x · margin $200",
+     "color": "up",
+     "bullets": [
+      "Position $200",
+      "Round-trip fee: $0.20",
+      "= 0.1% of the margin"
+     ]
+    },
+    {
+     "title": "5x · margin $200",
+     "color": "dn",
+     "bullets": [
+      "Position $1,000",
+      "!Round-trip fee: $1.00",
+      "!= 0.5% of the margin"
+     ]
+    }
+   ],
+   "column_lines": [
+    1,
+    2
+   ],
+   "verdict_line": 3,
+   "verdict": "5x leverage = 5x the fees on your money",
+   "lines": [
+    {
+     "en": "Here is the part most beginners miss.",
+     "fa": "این بخشی است که بیشتر تازه‌کارها نمی‌بینند."
+    },
+    {
+     "en": "Fees are charged on the full position size, not on your margin.",
+     "fa": "کارمزد روی کل حجم پوزیشن گرفته می‌شود، نه روی مارجین تو."
+    },
+    {
+     "en": "With two hundred dollars of margin and no leverage, a round trip costs twenty cents. With five times leverage, the same margin controls one thousand dollars, and the fee becomes one dollar.",
+     "fa": "با دویست دلار مارجین و بدون اهرم، رفت‌وبرگشت بیست سنت هزینه دارد. با اهرم پنج، همان مارجین هزار دلار را کنترل می‌کند و کارمزد می‌شود یک دلار."
+    },
+    {
+     "en": "Five times the leverage, five times the fees on your money. One more reason this course stops at five.",
+     "fa": "پنج برابر اهرم، پنج برابر کارمزد روی پول تو؛ یک دلیل دیگر که این دوره روی پنج می‌ایستد."
+    }
+   ]
+  },
+  {
+   "type": "points",
+   "chapter": "Lower your fees",
+   "heading": "3 ways to pay less",
+   "items": [
+    [
+     "Use limit orders",
+     "Maker fee instead of taker",
+     "up"
+    ],
+    [
+     "Trade less, but better",
+     "Fewer, higher-quality setups",
+     "acc"
+    ],
+    [
+     "Check the fee table",
+     "VIP tiers, fee discounts",
+     "blue"
+    ]
+   ],
+   "lines": [
+    {
+     "en": "How to pay less.",
+     "fa": "چطور کمتر بپردازی."
+    },
+    {
+     "en": "Use limit orders when you are not in a hurry. You pay the maker fee instead of the taker fee.",
+     "fa": "وقتی عجله نداری از سفارش لیمیت استفاده کن؛ به‌جای کارمزد تیکر، کارمزد میکر می‌دهی."
+    },
+    {
+     "en": "Trade less, but better. Fewer, cleaner setups mean fewer fees.",
+     "fa": "کمتر ولی بهتر معامله کن؛ ستاپ‌های کمتر و تمیزتر یعنی کارمزد کمتر."
+    },
+    {
+     "en": "And read your exchange's fee table once. Fees differ a lot between exchanges and account levels.",
+     "fa": "و یک بار جدول کارمزد صرافی‌ات را بخوان؛ کارمزدها بین صرافی‌ها و سطح‌های حساب خیلی فرق دارند."
+    }
+   ]
+  },
+  {
+   "type": "outro",
+   "chapter": "Next part",
+   "next": "Part 2: spread & slippage",
+   "lines": [
+    {
+     "en": "In part two: spread and slippage. The costs that don't even show up as a fee.",
+     "fa": "در قسمت دوم: اسپرد و اسلیپیج؛ هزینه‌هایی که حتی به‌عنوان کارمزد هم نشان داده نمی‌شوند."
+    },
+    {
+     "en": "This is education, not financial advice.",
+     "fa": "این آموزش است، نه توصیهٔ مالی."
+    }
+   ]
+  }
+ ]
+}

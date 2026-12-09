@@ -1,0 +1,215 @@
+{
+ "id": "ep12b",
+ "number": 12,
+ "level": "BASICS",
+ "part": "2/3",
+ "title": "Fees, spread & slippage (part 2)",
+ "subtitle": "Spread and slippage",
+ "yt_title": "Spread & Slippage Explained: Why Your Fill Price Is Worse (Part 2/3) | Lesson 12 | اسپرد",
+ "summary_en": "Lesson 12 of the CryptoAI Academy course: fees, spread and slippage, the hidden costs of every trade. Maker vs taker fees, why fees are charged on the position size (so leverage multiplies them), what the spread is, how market orders slip on thin order books, a full cost calculation measured in R, why small targets and overtrading lose money even with a decent win rate, the common mistakes, and how to track costs in the CryptoAI practice app.",
+ "summary_fa": "درس دوازدهم دورهٔ آکادمی CryptoAI: کارمزد، اسپرد و اسلیپیج؛ هزینه‌های پنهان هر معامله. کارمزد میکر و تیکر، چرا کارمزد روی حجم پوزیشن گرفته می‌شود (پس اهرم آن را چند برابر می‌کند)، اسپرد چیست، سفارش مارکت در اوردربوک کم‌عمق چطور اسلیپیج می‌خورد، حساب کامل هزینه برحسب R، چرا هدف‌های کوچک و معاملهٔ زیاد حتی با نرخ برد خوب ضرر می‌دهد، اشتباه‌های رایج، و ثبت هزینه‌ها در اپ تمرینی CryptoAI.",
+ "thumb": {
+  "lines": [
+   "HIDDEN COSTS",
+   "PART 2/3"
+  ],
+  "fa": "کارمزد، اسپرد، اسلیپیج",
+  "icon": "shield",
+  "color": "dn"
+ },
+ "short_scenes": [
+  3
+ ],
+ "short_hook": "Why did my market order fill at a worse price?",
+ "short_hook_fa": "چرا سفارش مارکتم با قیمت بدتری پر شد؟",
+ "scenes": [
+  {
+   "type": "title",
+   "chapter": "Hook",
+   "lines": [
+    {
+     "en": "Part two. You click buy at one dollar, and the exchange fills you at one dollar and two cents. Where did that money go?",
+     "fa": "قسمت دوم: روی خرید با قیمت یک دلار می‌زنی و صرافی با یک دلار و دو سنت پرت می‌کند. آن پول کجا رفت؟"
+    },
+    {
+     "en": "Meet spread and slippage.",
+     "fa": "با اسپرد و اسلیپیج آشنا شو."
+    }
+   ]
+  },
+  {
+   "type": "points",
+   "chapter": "The spread",
+   "heading": "Spread: the gap between buy and sell",
+   "items": [
+    [
+     "Bid 59,990",
+     "Highest price a buyer is paying",
+     "up"
+    ],
+    [
+     "Ask 60,010",
+     "Lowest price a seller is accepting",
+     "dn"
+    ],
+    [
+     "Spread = 20 (0.03%)",
+     "You pay it every time you cross it",
+     "acc"
+    ]
+   ],
+   "lines": [
+    {
+     "en": "At any moment there are two prices, not one.",
+     "fa": "در هر لحظه دو قیمت وجود دارد، نه یکی."
+    },
+    {
+     "en": "The bid. The highest price someone is willing to pay. Say fifty nine thousand nine hundred ninety.",
+     "fa": "بید: بالاترین قیمتی که کسی حاضر است بپردازد؛ مثلاً ۵۹ هزار و ۹۹۰."
+    },
+    {
+     "en": "The ask. The lowest price someone is willing to sell at. Say sixty thousand and ten.",
+     "fa": "اَسک: پایین‌ترین قیمتی که کسی حاضر است بفروشد؛ مثلاً ۶۰ هزار و ۱۰."
+    },
+    {
+     "en": "The gap, twenty dollars, is the spread. Buy at the ask and sell straight back at the bid, and you lose it instantly. On Bitcoin it is tiny. On small coins it can be one percent or more.",
+     "fa": "فاصلهٔ بیست دلاری، اسپرد است. با اَسک بخری و فوراً با بید بفروشی، همان را از دست می‌دهی. در بیت‌کوین ناچیز است؛ در ارزهای کوچک می‌تواند یک درصد یا بیشتر باشد."
+    }
+   ]
+  },
+  {
+   "type": "compare",
+   "chapter": "Thin vs deep book",
+   "heading": "Deep order book vs thin order book",
+   "columns": [
+    {
+     "title": "Bitcoin (deep book)",
+     "color": "up",
+     "bullets": [
+      "Millions of dollars near the price",
+      "Spread about 0.01%",
+      "Big orders barely move it"
+     ]
+    },
+    {
+     "title": "Small altcoin (thin book)",
+     "color": "dn",
+     "bullets": [
+      "!Only a few thousand near the price",
+      "!Spread 0.5–2%",
+      "!A $5,000 order moves the price"
+     ]
+    }
+   ],
+   "column_lines": [
+    1,
+    2
+   ],
+   "verdict_line": 3,
+   "verdict": "Thin book = wide spread + big slippage",
+   "lines": [
+    {
+     "en": "Why are some spreads bigger? The order book.",
+     "fa": "چرا اسپرد بعضی‌ها بزرگ‌تر است؟ به خاطر اوردربوک."
+    },
+    {
+     "en": "Bitcoin has a deep book. Millions of dollars of orders sit right next to the price, so the spread is about one hundredth of a percent.",
+     "fa": "بیت‌کوین اوردربوک عمیقی دارد؛ میلیون‌ها دلار سفارش درست کنار قیمت نشسته، پس اسپرد حدود یک‌صدم درصد است."
+    },
+    {
+     "en": "A small altcoin may have only a few thousand dollars near the price. The spread can be half a percent to two percent, and even a five thousand dollar order moves the price.",
+     "fa": "یک آلت‌کوین کوچک شاید فقط چند هزار دلار سفارش نزدیک قیمت داشته باشد؛ اسپرد می‌تواند نیم تا دو درصد باشد و حتی یک سفارش پنج هزار دلاری قیمت را تکان می‌دهد."
+    },
+    {
+     "en": "Thin book, wide spread, big slippage.",
+     "fa": "اوردربوک کم‌عمق یعنی اسپرد پهن و اسلیپیج بزرگ."
+    }
+   ]
+  },
+  {
+   "type": "number",
+   "chapter": "Slippage",
+   "heading": "Slippage: the market order eats the book",
+   "big": "1.000 → 1.012",
+   "caption": "Market buy $5,000 on a thin coin · average fill price",
+   "tag": "SLIPPAGE 1.2%",
+   "big_color": "dn",
+   "pill2": "$60 LOST BEFORE THE TRADE STARTS",
+   "big_size": 96,
+   "lines": [
+    {
+     "en": "Slippage is the difference between the price you expected and the price you got.",
+     "fa": "اسلیپیج یعنی فاصلهٔ قیمتی که انتظار داشتی با قیمتی که گرفتی."
+    },
+    {
+     "en": "A market order takes the best ask first. If that is not enough, it takes the next one, and the next, climbing up the book.",
+     "fa": "سفارش مارکت اول بهترین اَسک را می‌گیرد؛ اگر کافی نباشد بعدی را، و بعدی را، و از اوردربوک بالا می‌رود."
+    },
+    {
+     "en": "Here, a five thousand dollar market buy on a thin coin. Expected price one dollar. Average fill, one dollar and one point two cents.",
+     "fa": "اینجا یک خرید مارکت پنج هزار دلاری روی یک ارز کم‌حجم: قیمت مورد انتظار یک دلار، میانگین پر شدن یک دلار و ۱٫۲ سنت."
+    },
+    {
+     "en": "One point two percent. Sixty dollars gone before the trade even starts. In fast news moments, slippage hits even Bitcoin.",
+     "fa": "یعنی ۱٫۲ درصد؛ شصت دلار قبل از اینکه معامله حتی شروع شود رفته. در لحظه‌های خبری سریع، اسلیپیج حتی بیت‌کوین را هم می‌گیرد."
+    }
+   ],
+   "pill2_color": "dn"
+  },
+  {
+   "type": "points",
+   "chapter": "Avoid slippage",
+   "heading": "How to avoid spread & slippage",
+   "items": [
+    [
+     "Trade liquid markets",
+     "BTC, ETH, big caps first",
+     "up"
+    ],
+    [
+     "Limit orders for entries",
+     "You choose the price",
+     "acc"
+    ],
+    [
+     "Avoid the news second",
+     "Spreads explode in seconds",
+     "dn"
+    ]
+   ],
+   "lines": [
+    {
+     "en": "How to avoid it.",
+     "fa": "چطور از آن دوری کنی."
+    },
+    {
+     "en": "Trade liquid markets. Bitcoin, Ethereum and the big coins first.",
+     "fa": "در بازارهای پرحجم معامله کن؛ اول بیت‌کوین، اتریوم و ارزهای بزرگ."
+    },
+    {
+     "en": "Use limit orders for entries. You choose the price, so there is no slippage. Your stop is usually a market order, and that is fine. Getting out matters more.",
+     "fa": "برای ورود از سفارش لیمیت استفاده کن؛ قیمت را خودت انتخاب می‌کنی، پس اسلیپیجی نیست. استاپ معمولاً مارکت است و اشکالی ندارد؛ بیرون آمدن مهم‌تر است."
+    },
+    {
+     "en": "And don't trade in the first seconds of big news. Spreads explode, and so does slippage.",
+     "fa": "و در ثانیه‌های اول خبرهای مهم معامله نکن؛ اسپرد منفجر می‌شود و اسلیپیج هم."
+    }
+   ]
+  },
+  {
+   "type": "outro",
+   "chapter": "Next part",
+   "next": "Part 3: the full cost in R, mistakes & practice",
+   "lines": [
+    {
+     "en": "In part three we add it all up, in R, and you will see why small targets lose money.",
+     "fa": "در قسمت سوم همه را برحسب R جمع می‌زنیم و می‌بینی چرا هدف‌های کوچک ضرر می‌دهند."
+    },
+    {
+     "en": "This is education, not financial advice.",
+     "fa": "این آموزش است، نه توصیهٔ مالی."
+    }
+   ]
+  }
+ ]
+}

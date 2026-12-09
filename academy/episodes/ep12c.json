@@ -1,0 +1,276 @@
+{
+ "id": "ep12c",
+ "number": 12,
+ "level": "BASICS",
+ "part": "3/3",
+ "title": "Fees, spread & slippage (part 3)",
+ "subtitle": "The full cost in R, mistakes and practice",
+ "yt_title": "Why Small Targets Lose Money: Trading Costs in R (Part 3/3) | Lesson 12 | هزینهٔ واقعی ترید",
+ "summary_en": "Lesson 12 of the CryptoAI Academy course: fees, spread and slippage, the hidden costs of every trade. Maker vs taker fees, why fees are charged on the position size (so leverage multiplies them), what the spread is, how market orders slip on thin order books, a full cost calculation measured in R, why small targets and overtrading lose money even with a decent win rate, the common mistakes, and how to track costs in the CryptoAI practice app.",
+ "summary_fa": "درس دوازدهم دورهٔ آکادمی CryptoAI: کارمزد، اسپرد و اسلیپیج؛ هزینه‌های پنهان هر معامله. کارمزد میکر و تیکر، چرا کارمزد روی حجم پوزیشن گرفته می‌شود (پس اهرم آن را چند برابر می‌کند)، اسپرد چیست، سفارش مارکت در اوردربوک کم‌عمق چطور اسلیپیج می‌خورد، حساب کامل هزینه برحسب R، چرا هدف‌های کوچک و معاملهٔ زیاد حتی با نرخ برد خوب ضرر می‌دهد، اشتباه‌های رایج، و ثبت هزینه‌ها در اپ تمرینی CryptoAI.",
+ "thumb": {
+  "lines": [
+   "HIDDEN COSTS",
+   "PART 3/3"
+  ],
+  "fa": "کارمزد، اسپرد، اسلیپیج",
+  "icon": "shield",
+  "color": "dn"
+ },
+ "short_scenes": [
+  2
+ ],
+ "short_hook": "Win 60% of trades and still lose money?",
+ "short_hook_fa": "۶۰٪ معامله‌ها را ببری و باز ضرر کنی؟",
+ "scenes": [
+  {
+   "type": "title",
+   "chapter": "Hook",
+   "lines": [
+    {
+     "en": "Part three. Let's add up every cost, measured the way professionals measure it. In R.",
+     "fa": "قسمت سوم: همهٔ هزینه‌ها را جمع می‌زنیم، با همان واحدی که حرفه‌ای‌ها اندازه می‌گیرند: R."
+    },
+    {
+     "en": "R is your risk on one trade. With the one percent rule on a thousand dollars, one R is ten dollars.",
+     "fa": "R یعنی ریسک تو در یک معامله؛ با قانون یک درصد روی هزار دلار، یک R یعنی ده دلار."
+    }
+   ]
+  },
+  {
+   "type": "number",
+   "chapter": "The full cost",
+   "heading": "The full cost of one trade",
+   "big": "$2.50 = 0.25R",
+   "caption": "Position $1,000 · fees $1.00 + spread $0.50 + slippage $1.00",
+   "tag": "COST PER TRADE",
+   "big_color": "dn",
+   "pill2": "STOP 1% AWAY · RISK $10 = 1R",
+   "big_size": 92,
+   "lines": [
+    {
+     "en": "A one thousand dollar position, stop one percent away. Your risk, one R, is ten dollars.",
+     "fa": "یک پوزیشن هزار دلاری با استاپ یک درصد پایین‌تر؛ ریسک تو، یعنی یک R، ده دلار است."
+    },
+    {
+     "en": "Fees, one dollar. Spread, about fifty cents. Slippage on the market exit, about one dollar.",
+     "fa": "کارمزد یک دلار؛ اسپرد حدود پنجاه سنت؛ اسلیپیج در خروج مارکت حدود یک دلار."
+    },
+    {
+     "en": "Two dollars fifty. That is a quarter of an R, paid on every single trade, win or lose.",
+     "fa": "جمعاً دو دلار و پنجاه سنت؛ یعنی یک‌چهارم R، در هر معامله، چه ببری چه ببازی."
+    }
+   ],
+   "pill2_color": "acc"
+  },
+  {
+   "type": "compare",
+   "chapter": "Small targets lose",
+   "heading": "60% win rate: small target vs proper target",
+   "columns": [
+    {
+     "title": "Target 0.5R (scalping)",
+     "color": "dn",
+     "bullets": [
+      "!Win: +0.5R − 0.25R = +0.25R",
+      "!Loss: −1R − 0.25R = −1.25R",
+      "!100 trades: −35R"
+     ]
+    },
+    {
+     "title": "Target 2R",
+     "color": "up",
+     "bullets": [
+      "Win: +2R − 0.25R = +1.75R",
+      "Loss: −1R − 0.25R = −1.25R",
+      "100 trades: +55R"
+     ]
+    }
+   ],
+   "column_lines": [
+    1,
+    2
+   ],
+   "verdict_line": 3,
+   "verdict": "Costs kill small targets, not big ones",
+   "lines": [
+    {
+     "en": "Now watch what costs do to two traders. Both win sixty percent of their trades.",
+     "fa": "حالا ببین هزینه‌ها با دو تریدر چه می‌کنند؛ هر دو ۶۰ درصد معامله‌هایشان را می‌برند."
+    },
+    {
+     "en": "Trader one takes tiny profits of half an R. After costs, each win is only a quarter R, and each loss is one and a quarter. After one hundred trades, minus thirty five R. A losing trader with a sixty percent win rate.",
+     "fa": "تریدر اول سودهای کوچک نیم R برمی‌دارد. بعد از هزینه هر برد فقط یک‌چهارم R است و هر باخت یک و یک‌چهارم. بعد از صد معامله: منفی ۳۵ R. یک تریدر بازنده با ۶۰ درصد برد."
+    },
+    {
+     "en": "Trader two aims for two R. Each win is one point seven five R. After one hundred trades, plus fifty five R.",
+     "fa": "تریدر دوم هدف دو R می‌گیرد؛ هر برد ۱٫۷۵ R است. بعد از صد معامله: مثبت ۵۵ R."
+    },
+    {
+     "en": "Same win rate, same costs. The size of the target decided everything.",
+     "fa": "نرخ برد یکی، هزینه‌ها یکی؛ اندازهٔ هدف همه‌چیز را تعیین کرد."
+    }
+   ]
+  },
+  {
+   "type": "warning",
+   "chapter": "Mistakes",
+   "heading": "3 cost mistakes",
+   "items": [
+    "Scalping tiny targets with market orders",
+    "Market orders on thin altcoins",
+    "Forgetting that 5x leverage means 5x the fees"
+   ],
+   "lines": [
+    {
+     "en": "Three common mistakes.",
+     "fa": "سه اشتباه رایج."
+    },
+    {
+     "en": "One. Scalping tiny targets with market orders. The exchange is the only one who wins.",
+     "fa": "یک: اسکالپ با هدف‌های خیلی کوچک و سفارش مارکت؛ تنها برندهٔ این بازی صرافی است."
+    },
+    {
+     "en": "Two. Market orders on thin altcoins. You lose one or two percent before the trade even starts.",
+     "fa": "دو: سفارش مارکت روی آلت‌کوین‌های کم‌حجم؛ قبل از شروع معامله یک یا دو درصد از دست می‌دهی."
+    },
+    {
+     "en": "Three. Forgetting that leverage multiplies fees. Five times leverage, five times the fees on your money.",
+     "fa": "سه: فراموش کردن اینکه اهرم کارمزد را چند برابر می‌کند؛ اهرم پنج یعنی پنج برابر کارمزد روی پول تو."
+    }
+   ]
+  },
+  {
+   "type": "points",
+   "chapter": "Practice in the app",
+   "heading": "Practice: see your real costs",
+   "items": [
+    [
+     "1. Open the practice app",
+     "Menu → 🎮 Practice trading",
+     "blue"
+    ],
+    [
+     "2. Same trade, twice",
+     "Once market, once limit",
+     "acc"
+    ],
+    [
+     "3. Write the fee in your journal",
+     "Total costs in R after 10 trades",
+     "up"
+    ]
+   ],
+   "lines": [
+    {
+     "en": "Now practise it, for free.",
+     "fa": "حالا رایگان تمرینش کن."
+    },
+    {
+     "en": "Open the practice app from our website. The order ticket shows the fee before you click, maker for limit orders and taker for market orders.",
+     "fa": "اپ تمرینی را از سایت ما باز کن. فرم سفارش قبل از کلیک کارمزد را نشان می‌دهد: میکر برای لیمیت و تیکر برای مارکت."
+    },
+    {
+     "en": "Open the same trade twice, once with a market order and once with a limit order, and compare the fees.",
+     "fa": "یک معامله را دو بار باز کن، یک بار با مارکت و یک بار با لیمیت، و کارمزدها را مقایسه کن."
+    },
+    {
+     "en": "Write the cost of every trade in your journal. After ten trades, add it up in R. That number will change how you trade.",
+     "fa": "هزینهٔ هر معامله را در دفترچه‌ات بنویس. بعد از ده معامله برحسب R جمعش بزن؛ همین عدد طرز معامله‌ات را عوض می‌کند."
+    }
+   ]
+  },
+  {
+   "type": "points",
+   "chapter": "The fixed rules",
+   "heading": "The 5 rules of this course",
+   "items": [
+    [
+     "1% max risk per trade",
+     "Size comes from the stop",
+     "acc"
+    ],
+    [
+     "No trade without a stop",
+     "Ever",
+     "dn"
+    ],
+    [
+     "Max 5x, isolated only",
+     "Fees grow with leverage too",
+     "purp"
+    ],
+    [
+     "Practice app first",
+     "Every strategy, before real money",
+     "blue"
+    ]
+   ],
+   "lines": [
+    {
+     "en": "The course rules, as always.",
+     "fa": "قانون‌های دوره، مثل همیشه."
+    },
+    {
+     "en": "One percent maximum risk per trade, and never a trade without a stop.",
+     "fa": "حداکثر یک درصد ریسک در هر معامله، و هیچ‌وقت معامله بدون استاپ."
+    },
+    {
+     "en": "Leverage at most five times, isolated only. Every strategy tested first in the practice app. And this is education, not buy or sell signals.",
+     "fa": "اهرم حداکثر پنج برابر، فقط Isolated. هر استراتژی اول در اپ تمرینی امتحان می‌شود. و این آموزش است، نه سیگنال خرید و فروش."
+    }
+   ]
+  },
+  {
+   "type": "points",
+   "chapter": "Recap",
+   "heading": "Recap",
+   "items": [
+    [
+     "Fees: twice per trade",
+     "On the position, so leverage multiplies them",
+     "acc"
+    ],
+    [
+     "Spread & slippage",
+     "Thin books cost the most",
+     "dn"
+    ],
+    [
+     "Costs ≈ 0.25R per trade",
+     "Small targets can't survive them",
+     "up"
+    ]
+   ],
+   "lines": [
+    {
+     "en": "Quick recap of lesson twelve.",
+     "fa": "جمع‌بندی سریع درس دوازدهم:"
+    },
+    {
+     "en": "Fees are paid twice, on the full position, so leverage multiplies them. Spread and slippage are hidden costs, biggest on thin markets and during news.",
+     "fa": "کارمزد دو بار و روی کل پوزیشن گرفته می‌شود، پس اهرم آن را چند برابر می‌کند. اسپرد و اسلیپیج هزینه‌های پنهان‌اند و در بازارهای کم‌حجم و هنگام خبر بزرگ‌ترند."
+    },
+    {
+     "en": "Together they cost about a quarter R per trade, which is why small targets lose and proper targets win.",
+     "fa": "این‌ها روی هم حدود یک‌چهارم R در هر معامله هزینه دارند؛ برای همین هدف‌های کوچک می‌بازند و هدف‌های درست می‌برند."
+    }
+   ]
+  },
+  {
+   "type": "outro",
+   "chapter": "Next lesson",
+   "next": "Lesson 13: TradingView, the practice app & your trading journal",
+   "lines": [
+    {
+     "en": "Next lesson: TradingView, the practice app and your trading journal. The three tools you will use every day.",
+     "fa": "درس بعد: تریدینگ‌ویو، اپ تمرینی و دفترچهٔ معاملات؛ سه ابزاری که هر روز استفاده می‌کنی."
+    },
+    {
+     "en": "Free lessons and live top trader alerts are on our Telegram, and the practice app is on our website. Links in the description. This is education, not financial advice.",
+     "fa": "درس‌های رایگان و هشدار زندهٔ تریدرهای برتر در تلگرام ماست و اپ تمرینی روی سایت ما؛ لینک‌ها در توضیحات. این آموزش است، نه توصیهٔ مالی."
+    }
+   ]
+  }
+ ]
+}
