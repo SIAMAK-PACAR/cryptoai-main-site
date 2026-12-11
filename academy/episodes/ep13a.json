@@ -1,0 +1,212 @@
+{
+ "id": "ep13a",
+ "number": 13,
+ "level": "BASICS",
+ "part": "1/3",
+ "title": "TradingView, practice app & journal (part 1)",
+ "subtitle": "Set up a clean TradingView chart",
+ "yt_title": "TradingView for Beginners: Set Up a Clean Chart (Part 1/3) | Lesson 13 | آموزش تریدینگ‌ویو",
+ "summary_en": "Lesson 13 of the CryptoAI Academy course: your three daily tools. How to set up a clean TradingView chart (timeframes, horizontal levels, EMA 50 and 200, RSI, volume, alerts), how to place a correct trade in the free CryptoAI practice app (test money, live prices, max 5x isolated, stop first, size from the 1% rule, candle-close countdown), and how to keep a trading journal that tells you the truth: what to record, a weekly review, the common mistakes and this week's practice task.",
+ "summary_fa": "درس سیزدهم دورهٔ آکادمی CryptoAI: سه ابزار روزانه‌ات. تنظیم یک نمودار تمیز در تریدینگ‌ویو (تایم‌فریم، سطح‌های افقی، EMA 50 و 200، RSI، حجم، هشدار قیمت)، ثبت یک معاملهٔ درست در اپ تمرینی رایگان CryptoAI (پول تمرینی، قیمت زنده، حداکثر اهرم ۵ Isolated، اول استاپ، حجم با قانون ۱٪، شمارش معکوس بسته شدن کندل)، و نوشتن دفترچهٔ معاملاتی که حقیقت را می‌گوید: چه چیزهایی ثبت شود، مرور هفتگی، اشتباه‌های رایج و تمرین این هفته.",
+ "thumb": {
+  "lines": [
+   "3 DAILY TOOLS",
+   "PART 1/3"
+  ],
+  "fa": "تریدینگ‌ویو، اپ تمرینی، ژورنال",
+  "icon": "chain",
+  "color": "blue"
+ },
+ "short_scenes": [
+  2
+ ],
+ "short_hook": "The only 3 indicators a beginner needs",
+ "short_hook_fa": "تنها ۳ اندیکاتوری که یک تازه‌کار لازم دارد",
+ "scenes": [
+  {
+   "type": "title",
+   "chapter": "Hook",
+   "lines": [
+    {
+     "en": "Most beginners open a chart with fifteen indicators and understand none of them.",
+     "fa": "بیشتر تازه‌کارها نموداری با پانزده اندیکاتور باز می‌کنند و هیچ‌کدام را نمی‌فهمند."
+    },
+    {
+     "en": "Professionals keep it boring. A few lines, a few levels, and a notebook.",
+     "fa": "حرفه‌ای‌ها کارشان را ساده نگه می‌دارند: چند خط، چند سطح، و یک دفترچه."
+    },
+    {
+     "en": "Lesson thirteen, in three parts. TradingView, the practice app and your trading journal. The three tools you will use every day from now on.",
+     "fa": "درس سیزدهم، در سه قسمت: تریدینگ‌ویو، اپ تمرینی و دفترچهٔ معاملات؛ سه ابزاری که از حالا هر روز استفاده می‌کنی."
+    }
+   ]
+  },
+  {
+   "type": "points",
+   "chapter": "What TradingView is",
+   "heading": "TradingView: the chart, not the exchange",
+   "items": [
+    [
+     "Free charts",
+     "Every coin, every timeframe",
+     "blue"
+    ],
+    [
+     "Drawing tools & indicators",
+     "Levels, trendlines, EMA, RSI",
+     "acc"
+    ],
+    [
+     "You don't trade there",
+     "Analysis here, orders on the exchange",
+     "up"
+    ]
+   ],
+   "lines": [
+    {
+     "en": "TradingView is a charting website and app. The free plan is enough for this whole course.",
+     "fa": "تریدینگ‌ویو یک سایت و اپ نمودار است؛ نسخهٔ رایگانش برای کل این دوره کافی است."
+    },
+    {
+     "en": "It shows every coin on every timeframe, with drawing tools and indicators.",
+     "fa": "هر ارزی را در هر تایم‌فریمی نشان می‌دهد، با ابزار رسم و اندیکاتورها."
+    },
+    {
+     "en": "Important. TradingView is where you analyse. It is not your exchange. You place orders on the exchange, or for now, in our practice app.",
+     "fa": "مهم: تریدینگ‌ویو جای تحلیل است، نه صرافی تو. سفارش را در صرافی می‌گذاری، یا فعلاً در اپ تمرینی ما."
+    },
+    {
+     "en": "Search for B T C U S D T, choose a big exchange as the source, and switch to candles.",
+     "fa": "BTCUSDT را جستجو کن، یک صرافی بزرگ را به‌عنوان منبع انتخاب کن و نمودار را روی کندل بگذار."
+    }
+   ]
+  },
+  {
+   "type": "trend",
+   "chapter": "The clean chart",
+   "heading": "The clean chart: EMA 50 & EMA 200",
+   "regime": "up",
+   "seed": 31,
+   "emas": [
+    {
+     "n": 50,
+     "color": "blue",
+     "line": 1
+    },
+    {
+     "n": 200,
+     "color": "purp",
+     "line": 2
+    }
+   ],
+   "notes": [
+    {
+     "line": 3,
+     "text": "Only 3 indicators: EMA 50 · EMA 200 · RSI (+ volume)",
+     "color": "acc"
+    }
+   ],
+   "lines": [
+    {
+     "en": "Here is the clean setup we use in this course.",
+     "fa": "این همان تنظیم تمیزی است که در این دوره استفاده می‌کنیم."
+    },
+    {
+     "en": "Add the moving average, exponential, length fifty. Colour it blue. It shows the medium term trend.",
+     "fa": "میانگین متحرک نمایی با طول ۵۰ را اضافه کن و آبی‌اش کن؛ روند میان‌مدت را نشان می‌دهد."
+    },
+    {
+     "en": "Add another, length two hundred, purple. That is the big picture. Price above it, we prefer longs. Below it, we prefer shorts.",
+     "fa": "یکی دیگر با طول ۲۰۰ و رنگ بنفش؛ این تصویر بزرگ است. قیمت بالای آن یعنی لانگ را ترجیح می‌دهیم؛ زیرش یعنی شورت."
+    },
+    {
+     "en": "Then RSI fourteen and volume underneath. That's it. Three indicators. Everything else is noise for now.",
+     "fa": "بعد RSI ۱۴ و حجم را پایین نمودار بگذار. همین؛ سه اندیکاتور. بقیه فعلاً فقط شلوغی است."
+    }
+   ]
+  },
+  {
+   "type": "points",
+   "chapter": "Levels & alerts",
+   "heading": "Draw 2–3 levels, then set alerts",
+   "items": [
+    [
+     "Horizontal line",
+     "Support & resistance from lesson 8",
+     "up"
+    ],
+    [
+     "Daily chart first",
+     "Then zoom into 4h and 1h",
+     "blue"
+    ],
+    [
+     "Alert on the level",
+     "TradingView tells you, you stop staring",
+     "acc"
+    ]
+   ],
+   "lines": [
+    {
+     "en": "Next, levels. Use the horizontal line tool to mark the two or three clearest support and resistance zones, like lesson eight.",
+     "fa": "بعد سطح‌ها. با ابزار خط افقی دو یا سه ناحیهٔ واضح حمایت و مقاومت را علامت بزن، مثل درس هشتم."
+    },
+    {
+     "en": "Always draw them on the daily chart first, then zoom into four hour and one hour.",
+     "fa": "همیشه اول روی نمودار روزانه رسم کن، بعد به چهار ساعته و یک ساعته برو."
+    },
+    {
+     "en": "Then right click the level and add an alert. TradingView will notify you on your phone when price gets there.",
+     "fa": "بعد روی سطح راست‌کلیک کن و هشدار بگذار؛ تریدینگ‌ویو وقتی قیمت به آنجا رسید روی گوشی‌ات خبرت می‌کند."
+    },
+    {
+     "en": "This one habit saves hours of staring at the screen, and a lot of emotional trades.",
+     "fa": "همین یک عادت ساعت‌ها خیره شدن به صفحه و کلی معاملهٔ احساسی را از تو دور می‌کند."
+    }
+   ]
+  },
+  {
+   "type": "warning",
+   "chapter": "Chart mistakes",
+   "heading": "Chart mistakes",
+   "items": [
+    "Ten indicators that all say the same thing",
+    "Only looking at the 1-minute chart",
+    "Drawing a new line for every candle"
+   ],
+   "lines": [
+    {
+     "en": "Three chart mistakes.",
+     "fa": "سه اشتباه رایج در نمودار."
+    },
+    {
+     "en": "One. Ten indicators that all measure the same thing. More indicators don't mean more information.",
+     "fa": "یک: ده اندیکاتور که همه یک چیز را اندازه می‌گیرند. اندیکاتور بیشتر یعنی اطلاعات بیشتر نیست."
+    },
+    {
+     "en": "Two. Only looking at the one minute chart. You miss the big picture and see danger everywhere.",
+     "fa": "دو: فقط نگاه کردن به نمودار یک دقیقه‌ای؛ تصویر بزرگ را از دست می‌دهی و همه‌جا خطر می‌بینی."
+    },
+    {
+     "en": "Three. Drawing a new line for every candle. Keep only the clearest levels.",
+     "fa": "سه: کشیدن یک خط تازه برای هر کندل؛ فقط واضح‌ترین سطح‌ها را نگه دار."
+    }
+   ]
+  },
+  {
+   "type": "outro",
+   "chapter": "Next part",
+   "next": "Part 2: placing a correct trade in the practice app",
+   "lines": [
+    {
+     "en": "In part two we take this chart into the practice app, and place a correct trade, step by step.",
+     "fa": "در قسمت دوم این نمودار را به اپ تمرینی می‌بریم و یک معاملهٔ درست را قدم به قدم ثبت می‌کنیم."
+    },
+    {
+     "en": "This is education, not financial advice.",
+     "fa": "این آموزش است، نه توصیهٔ مالی."
+    }
+   ]
+  }
+ ]
+}

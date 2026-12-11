@@ -1,0 +1,224 @@
+{
+ "id": "ep13b",
+ "number": 13,
+ "level": "BASICS",
+ "part": "2/3",
+ "title": "TradingView, practice app & journal (part 2)",
+ "subtitle": "A correct trade in the practice app",
+ "yt_title": "How to Place a Correct Trade (Free Practice App, Step by Step) (Part 2/3) | Lesson 13 | اپ تمرینی",
+ "summary_en": "Lesson 13 of the CryptoAI Academy course: your three daily tools. How to set up a clean TradingView chart (timeframes, horizontal levels, EMA 50 and 200, RSI, volume, alerts), how to place a correct trade in the free CryptoAI practice app (test money, live prices, max 5x isolated, stop first, size from the 1% rule, candle-close countdown), and how to keep a trading journal that tells you the truth: what to record, a weekly review, the common mistakes and this week's practice task.",
+ "summary_fa": "درس سیزدهم دورهٔ آکادمی CryptoAI: سه ابزار روزانه‌ات. تنظیم یک نمودار تمیز در تریدینگ‌ویو (تایم‌فریم، سطح‌های افقی، EMA 50 و 200، RSI، حجم، هشدار قیمت)، ثبت یک معاملهٔ درست در اپ تمرینی رایگان CryptoAI (پول تمرینی، قیمت زنده، حداکثر اهرم ۵ Isolated، اول استاپ، حجم با قانون ۱٪، شمارش معکوس بسته شدن کندل)، و نوشتن دفترچهٔ معاملاتی که حقیقت را می‌گوید: چه چیزهایی ثبت شود، مرور هفتگی، اشتباه‌های رایج و تمرین این هفته.",
+ "thumb": {
+  "lines": [
+   "3 DAILY TOOLS",
+   "PART 2/3"
+  ],
+  "fa": "تریدینگ‌ویو، اپ تمرینی، ژورنال",
+  "icon": "chain",
+  "color": "blue"
+ },
+ "short_scenes": [
+  3
+ ],
+ "short_hook": "Practise trading with $10,000 of test money",
+ "short_hook_fa": "با ۱۰ هزار دلار پول تمرینی ترید یاد بگیر",
+ "scenes": [
+  {
+   "type": "title",
+   "chapter": "Hook",
+   "lines": [
+    {
+     "en": "Part two. Ten thousand dollars, live prices, zero risk. Let's place a correct trade, the way we will do it for the rest of this course.",
+     "fa": "قسمت دوم: ده هزار دلار، قیمت زنده، صفر ریسک. بیا یک معاملهٔ درست ثبت کنیم، همان‌طور که تا آخر این دوره انجامش می‌دهیم."
+    },
+    {
+     "en": "Open the CryptoAI website and tap practice trading in the menu.",
+     "fa": "سایت CryptoAI را باز کن و در منو روی ترید تمرینی بزن."
+    }
+   ]
+  },
+  {
+   "type": "points",
+   "chapter": "The app",
+   "heading": "The CryptoAI practice app",
+   "items": [
+    [
+     "10,000 test USDT",
+     "Real prices, fake money",
+     "up"
+    ],
+    [
+     "Spot & futures",
+     "Long and short, up to the course limit",
+     "acc"
+    ],
+    [
+     "Candle-close countdown",
+     "See when the current candle closes",
+     "blue"
+    ]
+   ],
+   "lines": [
+    {
+     "en": "The practice app gives you ten thousand test dollars, with real live prices.",
+     "fa": "اپ تمرینی ده هزار دلار تمرینی با قیمت‌های واقعی و زنده به تو می‌دهد."
+    },
+    {
+     "en": "You can trade spot or futures, long or short, exactly like a real exchange. The fees are shown before you click, maker and taker, like in lesson twelve.",
+     "fa": "می‌توانی اسپات یا فیوچرز، لانگ یا شورت معامله کنی، دقیقاً مثل یک صرافی واقعی. کارمزد میکر و تیکر قبل از کلیک نشان داده می‌شود، مثل درس دوازدهم."
+    },
+    {
+     "en": "Under the price there is a countdown to the candle close. Very useful. Many setups only count once the candle has closed.",
+     "fa": "زیر قیمت یک شمارش معکوس تا بسته شدن کندل هست؛ خیلی به درد می‌خورد. خیلی از ستاپ‌ها فقط بعد از بسته شدن کندل معتبرند."
+    },
+    {
+     "en": "And if you lose it all, one tap on restart gives you a new ten thousand. Make your mistakes here, not with real money.",
+     "fa": "و اگر همه را باختی، با یک ضربه روی شروع دوباره، ده هزار جدید می‌گیری. اشتباه‌هایت را اینجا بکن، نه با پول واقعی."
+    }
+   ]
+  },
+  {
+   "type": "number",
+   "chapter": "Size first",
+   "heading": "Step 1: the stop decides the size",
+   "big": "$100 ÷ 2% = $5,000",
+   "caption": "Account 10,000 · risk 1% = 100 · stop 2% below entry",
+   "tag": "POSITION SIZE",
+   "big_color": "up",
+   "pill2": "5,000 POSITION ON A 10,000 ACCOUNT = NO LEVERAGE NEEDED",
+   "pill2_color": "acc",
+   "big_size": 92,
+   "lines": [
+    {
+     "en": "Before you touch the buy button, do the maths from lesson seven.",
+     "fa": "قبل از اینکه به دکمهٔ خرید دست بزنی، حساب درس هفتم را انجام بده."
+    },
+    {
+     "en": "Account ten thousand. One percent risk is one hundred dollars.",
+     "fa": "حساب ده هزار؛ یک درصد ریسک یعنی صد دلار."
+    },
+    {
+     "en": "The chart says the stop belongs two percent below the entry, under support.",
+     "fa": "نمودار می‌گوید جای استاپ دو درصد زیر ورود است، زیر حمایت."
+    },
+    {
+     "en": "One hundred divided by two percent is a five thousand dollar position. On a ten thousand account, you don't even need leverage.",
+     "fa": "صد تقسیم بر دو درصد می‌شود پوزیشن پنج هزار دلاری. روی حساب ده هزاری حتی اهرم هم لازم نداری."
+    }
+   ]
+  },
+  {
+   "type": "ladder",
+   "chapter": "The trade",
+   "heading": "Step 2: ▲ LONG with stop and target set",
+   "range": [
+    57000,
+    63000
+   ],
+   "price": 58900,
+   "moves": [
+    {
+     "line": 2,
+     "to": 59200,
+     "dur": 1.2,
+     "delay": 0.3
+    },
+    {
+     "line": 3,
+     "to": 61850,
+     "dur": 2.4,
+     "delay": 0.3
+    }
+   ],
+   "levels": [
+    {
+     "line": 1,
+     "price": 60000,
+     "label": "▲ Long entry (limit)",
+     "color": "up"
+    },
+    {
+     "line": 1,
+     "price": 58800,
+     "label": "Stop (−2% = −$100)",
+     "color": "dn"
+    },
+    {
+     "line": 2,
+     "price": 62400,
+     "label": "Target (+4% = +$200)",
+     "color": "acc"
+    }
+   ],
+   "notes": [
+    {
+     "line": 3,
+     "text": "Stop & target are placed WITH the order, not later",
+     "color": "acc",
+     "y": 790
+    }
+   ],
+   "lines": [
+    {
+     "en": "Now in the app. Futures, one times leverage, isolated. Long, with a limit order at sixty thousand.",
+     "fa": "حالا در اپ: فیوچرز، اهرم یک، Isolated. لانگ با سفارش لیمیت روی ۶۰ هزار."
+    },
+    {
+     "en": "Stop loss fifty eight thousand eight hundred. Two percent below. If it hits, minus one hundred dollars.",
+     "fa": "حد ضرر ۵۸ هزار و ۸۰۰؛ دو درصد پایین‌تر. اگر بخورد، منفی صد دلار."
+    },
+    {
+     "en": "Take profit sixty two thousand four hundred. Four percent above, two R, plus two hundred dollars.",
+     "fa": "حد سود ۶۲ هزار و ۴۰۰؛ چهار درصد بالاتر، دو R، مثبت دویست دلار."
+    },
+    {
+     "en": "Both are set together with the order, before you click. Not later, not in your head.",
+     "fa": "هر دو همراه سفارش و قبل از کلیک گذاشته می‌شوند؛ نه بعداً، نه در ذهنت."
+    }
+   ]
+  },
+  {
+   "type": "warning",
+   "chapter": "App mistakes",
+   "heading": "Practice-app mistakes",
+   "items": [
+    "Trading test money like it's a casino",
+    "Using 50x 'because it's not real'",
+    "Restarting after every loss"
+   ],
+   "lines": [
+    {
+     "en": "Three mistakes people make with test money.",
+     "fa": "سه اشتباهی که آدم‌ها با پول تمرینی می‌کنند."
+    },
+    {
+     "en": "One. Treating it like a casino. If you play with test money, you train bad habits for real money.",
+     "fa": "یک: مثل کازینو با آن رفتار کردن. اگر با پول تمرینی بازی کنی، عادت بد برای پول واقعی تمرین می‌کنی."
+    },
+    {
+     "en": "Two. Using fifty times leverage because it is not real. Our limit is five, here too.",
+     "fa": "دو: اهرم ۵۰ چون واقعی نیست. سقف ما اینجا هم پنج است."
+    },
+    {
+     "en": "Three. Restarting after every loss. Keep the account running. Your journal needs the real result.",
+     "fa": "سه: شروع دوباره بعد از هر ضرر. حساب را ادامه بده؛ دفترچه‌ات نتیجهٔ واقعی را لازم دارد."
+    }
+   ]
+  },
+  {
+   "type": "outro",
+   "chapter": "Next part",
+   "next": "Part 3: your trading journal",
+   "lines": [
+    {
+     "en": "In part three, the most underrated tool in trading. Your journal.",
+     "fa": "در قسمت سوم: دست‌کم‌گرفته‌شده‌ترین ابزار ترید؛ دفترچهٔ معاملاتت."
+    },
+    {
+     "en": "This is education, not financial advice.",
+     "fa": "این آموزش است، نه توصیهٔ مالی."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,299 @@
+{
+ "id": "ep13c",
+ "number": 13,
+ "level": "BASICS",
+ "part": "3/3",
+ "title": "TradingView, practice app & journal (part 3)",
+ "subtitle": "Your trading journal",
+ "yt_title": "The Trading Journal That Tells You the Truth (Part 3/3) | Lesson 13 | دفترچهٔ معاملات",
+ "summary_en": "Lesson 13 of the CryptoAI Academy course: your three daily tools. How to set up a clean TradingView chart (timeframes, horizontal levels, EMA 50 and 200, RSI, volume, alerts), how to place a correct trade in the free CryptoAI practice app (test money, live prices, max 5x isolated, stop first, size from the 1% rule, candle-close countdown), and how to keep a trading journal that tells you the truth: what to record, a weekly review, the common mistakes and this week's practice task.",
+ "summary_fa": "درس سیزدهم دورهٔ آکادمی CryptoAI: سه ابزار روزانه‌ات. تنظیم یک نمودار تمیز در تریدینگ‌ویو (تایم‌فریم، سطح‌های افقی، EMA 50 و 200، RSI، حجم، هشدار قیمت)، ثبت یک معاملهٔ درست در اپ تمرینی رایگان CryptoAI (پول تمرینی، قیمت زنده، حداکثر اهرم ۵ Isolated، اول استاپ، حجم با قانون ۱٪، شمارش معکوس بسته شدن کندل)، و نوشتن دفترچهٔ معاملاتی که حقیقت را می‌گوید: چه چیزهایی ثبت شود، مرور هفتگی، اشتباه‌های رایج و تمرین این هفته.",
+ "thumb": {
+  "lines": [
+   "3 DAILY TOOLS",
+   "PART 3/3"
+  ],
+  "fa": "تریدینگ‌ویو، اپ تمرینی، ژورنال",
+  "icon": "chain",
+  "color": "blue"
+ },
+ "short_scenes": [
+  1
+ ],
+ "short_hook": "Write down these 8 things after every trade",
+ "short_hook_fa": "بعد از هر معامله این ۸ چیز را بنویس",
+ "scenes": [
+  {
+   "type": "title",
+   "chapter": "Hook",
+   "lines": [
+    {
+     "en": "Part three. Your memory lies. You remember the big wins and forget the ten small losses.",
+     "fa": "قسمت سوم: حافظه‌ات دروغ می‌گوید. بردهای بزرگ یادت می‌ماند و ده ضرر کوچک فراموش می‌شود."
+    },
+    {
+     "en": "A trading journal is the only thing that tells you the truth about your trading.",
+     "fa": "دفترچهٔ معاملات تنها چیزی است که حقیقت معامله‌هایت را به تو می‌گوید."
+    }
+   ]
+  },
+  {
+   "type": "points",
+   "chapter": "What to write",
+   "heading": "8 things to write after every trade",
+   "items": [
+    [
+     "Date · coin · long or short",
+     "Plus the timeframe",
+     "blue"
+    ],
+    [
+     "Entry · stop · target · size",
+     "Planned before the click",
+     "acc"
+    ],
+    [
+     "Result in R · fees",
+     "+2R, −1R, −0.2R…",
+     "up"
+    ],
+    [
+     "Why I entered · how I felt",
+     "+ a screenshot of the chart",
+     "purp"
+    ]
+   ],
+   "lines": [
+    {
+     "en": "Eight things, after every single trade.",
+     "fa": "هشت چیز، بعد از هر معامله."
+    },
+    {
+     "en": "The date, the coin, long or short, and the timeframe.",
+     "fa": "تاریخ، ارز، لانگ یا شورت، و تایم‌فریم."
+    },
+    {
+     "en": "Entry, stop, target and size. The plan you made before you clicked.",
+     "fa": "ورود، استاپ، هدف و حجم؛ نقشه‌ای که قبل از کلیک کشیدی."
+    },
+    {
+     "en": "The result in R, not in dollars, and the fees.",
+     "fa": "نتیجه برحسب R، نه دلار، و کارمزد."
+    },
+    {
+     "en": "And the two most honest columns. Why you entered, and how you felt. Add a screenshot of the chart.",
+     "fa": "و دو ستون صادقانه: چرا وارد شدی و چه حسی داشتی. یک عکس از نمودار هم اضافه کن."
+    }
+   ]
+  },
+  {
+   "type": "compare",
+   "chapter": "Weekly review",
+   "heading": "Your weekly review: 4 numbers",
+   "columns": [
+    {
+     "title": "What to count",
+     "color": "blue",
+     "bullets": [
+      "Win rate",
+      "Average win and loss in R",
+      "Total R for the week"
+     ]
+    },
+    {
+     "title": "What to look for",
+     "color": "acc",
+     "bullets": [
+      "Broken rules (no stop, size too big)",
+      "Your worst emotion trades",
+      "One thing to fix next week"
+     ]
+    }
+   ],
+   "column_lines": [
+    1,
+    2
+   ],
+   "verdict_line": 3,
+   "verdict": "One fix per week beats ten new indicators",
+   "lines": [
+    {
+     "en": "Once a week, sit down for fifteen minutes and review.",
+     "fa": "هفته‌ای یک بار، پانزده دقیقه بنشین و مرور کن."
+    },
+    {
+     "en": "Count four numbers. Win rate, average win in R, average loss in R, and total R for the week.",
+     "fa": "چهار عدد را حساب کن: نرخ برد، میانگین برد برحسب R، میانگین ضرر برحسب R، و جمع R هفته."
+    },
+    {
+     "en": "Then look for broken rules. A trade without a stop, a size that was too big, a trade taken out of boredom or anger.",
+     "fa": "بعد دنبال قانون‌شکنی بگرد: معامله بدون استاپ، حجم خیلی بزرگ، معامله‌ای از سر بیکاری یا عصبانیت."
+    },
+    {
+     "en": "Pick one thing to fix next week. Just one. That beats ten new indicators.",
+     "fa": "یک چیز را برای اصلاح هفتهٔ بعد انتخاب کن؛ فقط یکی. این از ده اندیکاتور جدید بهتر است."
+    }
+   ]
+  },
+  {
+   "type": "warning",
+   "chapter": "Journal mistakes",
+   "heading": "Journal mistakes",
+   "items": [
+    "Only writing down the winners",
+    "Writing it 'later' (= never)",
+    "Measuring in dollars instead of R"
+   ],
+   "lines": [
+    {
+     "en": "Three journal mistakes.",
+     "fa": "سه اشتباه در دفترچه."
+    },
+    {
+     "en": "One. Only writing down the winners. The losers teach you more.",
+     "fa": "یک: فقط بردها را نوشتن؛ ضررها بیشتر یادت می‌دهند."
+    },
+    {
+     "en": "Two. Writing it later. Later means never. Write it the moment the trade closes.",
+     "fa": "دو: «بعداً» نوشتن؛ بعداً یعنی هیچ‌وقت. همان لحظه که معامله بسته شد بنویس."
+    },
+    {
+     "en": "Three. Measuring in dollars. Dollars change with your account size. R stays comparable from your first trade to your thousandth.",
+     "fa": "سه: اندازه گرفتن با دلار. دلار با اندازهٔ حسابت عوض می‌شود؛ R از اولین معامله تا هزارمین قابل مقایسه می‌ماند."
+    }
+   ]
+  },
+  {
+   "type": "points",
+   "chapter": "This week's practice",
+   "heading": "Your practice task this week",
+   "items": [
+    [
+     "Set up the clean chart",
+     "EMA 50, EMA 200, RSI, volume, 3 levels",
+     "blue"
+    ],
+    [
+     "10 trades in the practice app",
+     "Max 1% risk, stop always, max 5x",
+     "acc"
+    ],
+    [
+     "Journal every one",
+     "Weekly review on Sunday",
+     "up"
+    ]
+   ],
+   "lines": [
+    {
+     "en": "Your practice task for this week.",
+     "fa": "تمرین این هفته‌ات:"
+    },
+    {
+     "en": "Set up the clean chart on TradingView. EMA fifty, EMA two hundred, RSI, volume, and your three best levels.",
+     "fa": "نمودار تمیز را در تریدینگ‌ویو بساز: EMA 50، EMA 200، RSI، حجم و سه سطح بهترت."
+    },
+    {
+     "en": "Take ten trades in the practice app. One percent risk, a stop every time, five times leverage at most.",
+     "fa": "ده معامله در اپ تمرینی بگیر: ریسک یک درصد، هر بار با استاپ، حداکثر اهرم پنج."
+    },
+    {
+     "en": "Journal every one, and do your first weekly review on Sunday. These trades count toward the hundred trade pass mark of this course.",
+     "fa": "همه را در دفترچه بنویس و اولین مرور هفتگی‌ات را یکشنبه انجام بده. این معامله‌ها جزو صد معاملهٔ لازم برای قبولی در این دوره حساب می‌شوند."
+    }
+   ]
+  },
+  {
+   "type": "points",
+   "chapter": "The fixed rules",
+   "heading": "The 5 rules of this course",
+   "items": [
+    [
+     "1% max risk per trade",
+     "Size comes from the stop",
+     "acc"
+    ],
+    [
+     "No trade without a stop",
+     "Ever",
+     "dn"
+    ],
+    [
+     "Max 5x, isolated only",
+     "Even with test money",
+     "purp"
+    ],
+    [
+     "Practice app first",
+     "Every strategy, before real money",
+     "blue"
+    ]
+   ],
+   "lines": [
+    {
+     "en": "And the course rules, as always.",
+     "fa": "و قانون‌های دوره، مثل همیشه."
+    },
+    {
+     "en": "One percent maximum risk per trade, and never a trade without a stop.",
+     "fa": "حداکثر یک درصد ریسک در هر معامله، و هیچ‌وقت معامله بدون استاپ."
+    },
+    {
+     "en": "Leverage at most five times, isolated only, even with test money. Every strategy goes through the practice app first. And this is education, not signals.",
+     "fa": "اهرم حداکثر پنج برابر، فقط Isolated، حتی با پول تمرینی. هر استراتژی اول از اپ تمرینی رد می‌شود. و این آموزش است، نه سیگنال."
+    }
+   ]
+  },
+  {
+   "type": "points",
+   "chapter": "Recap",
+   "heading": "Recap",
+   "items": [
+    [
+     "TradingView",
+     "Analyse: 3 indicators, a few levels, alerts",
+     "blue"
+    ],
+    [
+     "Practice app",
+     "Execute: stop first, size from 1%",
+     "acc"
+    ],
+    [
+     "Journal",
+     "Learn: result in R, weekly review",
+     "up"
+    ]
+   ],
+   "lines": [
+    {
+     "en": "Quick recap of lesson thirteen.",
+     "fa": "جمع‌بندی سریع درس سیزدهم:"
+    },
+    {
+     "en": "TradingView is where you analyse. Three indicators, a few levels, and alerts.",
+     "fa": "تریدینگ‌ویو جای تحلیل است: سه اندیکاتور، چند سطح و هشدار."
+    },
+    {
+     "en": "The practice app is where you execute, stop first and size from the one percent rule. And the journal is where you learn, in R, every week.",
+     "fa": "اپ تمرینی جای اجراست: اول استاپ، و حجم از قانون یک درصد. و دفترچه جای یاد گرفتن است، برحسب R، هر هفته."
+    }
+   ]
+  },
+  {
+   "type": "outro",
+   "chapter": "Next lesson",
+   "next": "Lesson 14: Why trading accounts blow up",
+   "lines": [
+    {
+     "en": "Next lesson: why trading accounts blow up. The five patterns behind almost every empty account, and how to make sure yours is never one of them.",
+     "fa": "درس بعد: چرا حساب‌های ترید خالی می‌شوند؛ پنج الگویی که پشت تقریباً هر حساب خالی‌شده است، و اینکه مطمئن شوی حساب تو هیچ‌وقت یکی از آن‌ها نمی‌شود."
+    },
+    {
+     "en": "Free lessons and live top trader alerts are on our Telegram, and the practice app is on our website. Links in the description. This is education, not financial advice.",
+     "fa": "درس‌های رایگان و هشدار زندهٔ تریدرهای برتر در تلگرام ماست و اپ تمرینی روی سایت ما؛ لینک‌ها در توضیحات. این آموزش است، نه توصیهٔ مالی."
+    }
+   ]
+  }
+ ]
+}
