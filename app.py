@@ -140,6 +140,24 @@ def _boot_agent():
         news_live.get_stations()                     # start the first news refresh
         threading.Thread(target=telegram_bot.ensure_webhook, daemon=True).start()
         telegram_bot.start_loop()
+        threading.Thread(target=_keep_awake, daemon=True).start()
+
+
+def _keep_awake():
+    """Render's free plan puts the site to sleep after 15 minutes without visitors, and the first visitor
+    (e.g. from a Telegram button) then waits ~1 minute. Once awake, the site visits its own public address
+    every 9 minutes so it stays awake. The GitHub 'agent-wakeup' job wakes it again after any restart."""
+    import time
+    import urllib.request
+    base = (os.environ.get("RENDER_EXTERNAL_URL") or "").rstrip("/")
+    if not base:
+        return                                   # local runs: nothing to do
+    while True:
+        time.sleep(540)
+        try:
+            urllib.request.urlopen(urllib.request.Request(base + "/api/health", headers={"User-Agent": "cryptoai-keepalive"}), timeout=30).read(64)
+        except Exception:
+            pass
 
 
 # ---------- Pages ----------
