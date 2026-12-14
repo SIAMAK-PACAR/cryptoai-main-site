@@ -1,0 +1,271 @@
+{
+ "id": "ep14c",
+ "number": 14,
+ "level": "RISK",
+ "part": "3/3",
+ "title": "Why accounts blow up (part 3)",
+ "subtitle": "The common thread and your protection checklist",
+ "yt_title": "The Account Protection Checklist (Part 3/3) | Lesson 14 | چک‌لیست محافظت از حساب",
+ "summary_en": "Lesson 14 of the CryptoAI Academy course: why trading accounts blow up. The five patterns behind almost every empty account: no stop (hoping it comes back), oversized risk and high leverage, revenge trading after a loss, averaging down a losing trade, and trading without a tested plan (FOMO, chasing pumps). Worked examples with numbers, the one thing all five have in common, an account-protection checklist, and how to check your own practice trades for these patterns in the CryptoAI practice app.",
+ "summary_fa": "درس چهاردهم دورهٔ آکادمی CryptoAI: چرا حساب‌های ترید خالی می‌شوند. پنج الگویی که پشت تقریباً هر حساب خالی‌شده است: نگذاشتن استاپ (امید به برگشت قیمت)، ریسک و اهرم بیش از حد، ترید انتقامی بعد از ضرر، میانگین کم کردن در معاملهٔ ضررده، و ترید بدون نقشهٔ تست‌شده (فومو و دنبال پامپ رفتن). همراه مثال عددی، نقطهٔ مشترک هر پنج الگو، چک‌لیست محافظت از حساب، و بررسی معامله‌های تمرینی خودت در اپ تمرینی CryptoAI.",
+ "thumb": {
+  "lines": [
+   "WHY ACCOUNTS",
+   "BLOW UP · 3/3"
+  ],
+  "fa": "چرا حساب‌ها خالی می‌شوند؟",
+  "icon": "shield",
+  "color": "dn"
+ },
+ "short_scenes": [
+  1
+ ],
+ "short_hook": "5 ways traders empty their accounts",
+ "short_hook_fa": "۵ راهی که تریدرها حسابشان را خالی می‌کنند",
+ "scenes": [
+  {
+   "type": "title",
+   "chapter": "Hook",
+   "lines": [
+    {
+     "en": "Part three. You have seen five ways to empty an account. Now the good news.",
+     "fa": "قسمت سوم: پنج راه خالی کردن حساب را دیدی؛ حالا خبر خوب."
+    },
+    {
+     "en": "All five have one thing in common, and that means one habit protects you from all of them.",
+     "fa": "هر پنج یک نقطهٔ مشترک دارند؛ یعنی یک عادت از تو در برابر همه‌شان محافظت می‌کند."
+    }
+   ]
+  },
+  {
+   "type": "points",
+   "chapter": "The 5 patterns",
+   "heading": "The 5 patterns, side by side",
+   "items": [
+    [
+     "1. No stop",
+     "Hope instead of a plan",
+     "dn"
+    ],
+    [
+     "2. Too much risk / leverage",
+     "Normal noise kills the trade",
+     "dn"
+    ],
+    [
+     "3. Revenge trading",
+     "Bigger size after a loss",
+     "acc"
+    ],
+    [
+     "4. Averaging down + 5. FOMO",
+     "Adding to losers · chasing pumps",
+     "acc"
+    ]
+   ],
+   "lines": [
+    {
+     "en": "Here are all five, side by side.",
+     "fa": "هر پنج الگو، کنار هم."
+    },
+    {
+     "en": "No stop, so hope replaces the plan.",
+     "fa": "بدون استاپ؛ امید جای نقشه را می‌گیرد."
+    },
+    {
+     "en": "Too much risk or leverage, so normal noise kills the trade.",
+     "fa": "ریسک یا اهرم زیاد؛ نوسان معمولی معامله را می‌کشد."
+    },
+    {
+     "en": "Revenge trading, bigger size after a loss.",
+     "fa": "ترید انتقامی؛ حجم بزرگ‌تر بعد از ضرر."
+    },
+    {
+     "en": "Averaging down a loser, and FOMO, chasing a pump after it already happened.",
+     "fa": "میانگین کم کردن در معاملهٔ ضررده، و فومو؛ دویدن دنبال پامپی که قبلاً اتفاق افتاده."
+    }
+   ]
+  },
+  {
+   "type": "compare",
+   "chapter": "The common thread",
+   "heading": "The common thread: decisions made during the trade",
+   "columns": [
+    {
+     "title": "Decided during the trade",
+     "color": "dn",
+     "bullets": [
+      "!Size, stop and exit made up in the moment",
+      "!Driven by fear, hope or anger",
+      "!Rules bend 'just this once'"
+     ]
+    },
+    {
+     "title": "Decided before the click",
+     "color": "up",
+     "bullets": [
+      "Entry, stop, target, size: on paper",
+      "The trade just executes the plan",
+      "Rules don't bend"
+     ]
+    }
+   ],
+   "column_lines": [
+    1,
+    2
+   ],
+   "verdict_line": 3,
+   "verdict": "Plan before the click. Execute after.",
+   "lines": [
+    {
+     "en": "What do they all have in common? Every one of them is a decision made during the trade, under emotion.",
+     "fa": "نقطهٔ مشترکشان چیست؟ هر کدام تصمیمی است که وسط معامله و زیر فشار احساس گرفته شده."
+    },
+    {
+     "en": "Moving the stop, adding size, chasing, revenge. All decided in the moment, driven by fear, hope or anger.",
+     "fa": "جابه‌جا کردن استاپ، اضافه کردن حجم، دویدن دنبال قیمت، انتقام؛ همه در لحظه و از سر ترس، امید یا خشم."
+    },
+    {
+     "en": "Professionals do the opposite. Entry, stop, target and size are decided before the click, on paper. After the click, they only execute.",
+     "fa": "حرفه‌ای‌ها برعکس عمل می‌کنند: ورود، استاپ، هدف و حجم قبل از کلیک و روی کاغذ تصمیم گرفته می‌شود. بعد از کلیک فقط اجرا می‌کنند."
+    },
+    {
+     "en": "Plan before the click. Execute after. That one habit blocks all five patterns.",
+     "fa": "نقشه قبل از کلیک، اجرا بعد از آن؛ همین یک عادت جلوی هر پنج الگو را می‌گیرد."
+    }
+   ]
+  },
+  {
+   "type": "points",
+   "chapter": "Practice in the app",
+   "heading": "Practice: audit your own trades",
+   "items": [
+    [
+     "Open your journal",
+     "Your 10 practice trades from lesson 13",
+     "blue"
+    ],
+    [
+     "Tag each pattern",
+     "No stop? Size? Revenge? Added? FOMO?",
+     "acc"
+    ],
+    [
+     "Count the tags",
+     "Fix the most common one this week",
+     "up"
+    ]
+   ],
+   "lines": [
+    {
+     "en": "Your practice task.",
+     "fa": "تمرین تو."
+    },
+    {
+     "en": "Open your journal with the ten practice trades from lesson thirteen's homework.",
+     "fa": "دفترچه‌ات را با ده معاملهٔ تمرینی از تکلیف درس سیزدهم باز کن."
+    },
+    {
+     "en": "Next to each trade, tag any of today's five patterns. Was there no stop? Too big? A revenge trade? Did you add to a loser? Was it FOMO?",
+     "fa": "کنار هر معامله، هر کدام از پنج الگوی امروز را که دیدی علامت بزن: استاپ نداشت؟ خیلی بزرگ بود؟ انتقامی بود؟ به ضرر اضافه کردی؟ فومو بود؟"
+    },
+    {
+     "en": "Count the tags. Whichever pattern appears most is the one you fix this week, in the practice app, before it ever costs you real money.",
+     "fa": "علامت‌ها را بشمار. هر الگویی که بیشتر تکرار شده، همانی است که این هفته در اپ تمرینی اصلاحش می‌کنی، قبل از اینکه یک ریال پول واقعی برایت خرج داشته باشد."
+    }
+   ]
+  },
+  {
+   "type": "points",
+   "chapter": "The fixed rules",
+   "heading": "The 5 rules: each one blocks a pattern",
+   "items": [
+    [
+     "1% max risk per trade",
+     "Blocks oversized risk",
+     "acc"
+    ],
+    [
+     "No trade without a stop",
+     "Blocks hope & averaging down",
+     "dn"
+    ],
+    [
+     "Max 5x, isolated only",
+     "Blocks liquidation",
+     "purp"
+    ],
+    [
+     "Practice app first",
+     "Blocks trading without a plan",
+     "blue"
+    ]
+   ],
+   "lines": [
+    {
+     "en": "Look at the course rules again. Each one blocks one of today's patterns.",
+     "fa": "قانون‌های دوره را دوباره نگاه کن؛ هر کدام جلوی یکی از الگوهای امروز را می‌گیرد."
+    },
+    {
+     "en": "One percent risk blocks oversized trades. A stop on every trade blocks hoping and averaging down.",
+     "fa": "ریسک یک درصد جلوی معامله‌های بیش از حد بزرگ را می‌گیرد. استاپ در هر معامله جلوی امید و میانگین کم کردن را."
+    },
+    {
+     "en": "Five times leverage, isolated, blocks liquidation. And the practice app first blocks trading without a tested plan. Plus, this is education, not signals.",
+     "fa": "اهرم پنج و Isolated جلوی لیکوئید شدن را می‌گیرد. و اول اپ تمرینی، جلوی ترید بدون نقشهٔ تست‌شده را. و این آموزش است، نه سیگنال."
+    }
+   ]
+  },
+  {
+   "type": "points",
+   "chapter": "Recap",
+   "heading": "Recap",
+   "items": [
+    [
+     "5 patterns",
+     "No stop · too much risk · revenge · averaging down · FOMO",
+     "dn"
+    ],
+    [
+     "1 common thread",
+     "Decisions made during the trade",
+     "acc"
+    ],
+    [
+     "1 habit",
+     "Plan before the click, execute after",
+     "up"
+    ]
+   ],
+   "lines": [
+    {
+     "en": "Quick recap of lesson fourteen.",
+     "fa": "جمع‌بندی سریع درس چهاردهم:"
+    },
+    {
+     "en": "Five patterns empty almost every account. No stop, too much risk, revenge trading, averaging down and FOMO.",
+     "fa": "پنج الگو تقریباً هر حسابی را خالی می‌کنند: بدون استاپ، ریسک زیاد، ترید انتقامی، میانگین کم کردن و فومو."
+    },
+    {
+     "en": "They all come from decisions made during the trade. The fix is one habit. Plan before the click, execute after.",
+     "fa": "همه از تصمیم‌های وسط معامله می‌آیند. راه‌حل یک عادت است: نقشه قبل از کلیک، اجرا بعد از آن."
+    }
+   ]
+  },
+  {
+   "type": "outro",
+   "chapter": "Next lesson",
+   "next": "Lesson 15: Expectancy",
+   "lines": [
+    {
+     "en": "Next lesson: expectancy. The one number that tells you if your strategy makes money in the long run, even if you lose half your trades.",
+     "fa": "درس بعد: امید ریاضی؛ تنها عددی که می‌گوید استراتژی‌ات در بلندمدت پول درمی‌آورد یا نه، حتی اگر نصف معامله‌ها را ببازی."
+    },
+    {
+     "en": "Free lessons and live top trader alerts are on our Telegram, and the practice app is on our website. Links in the description. This is education, not financial advice.",
+     "fa": "درس‌های رایگان و هشدار زندهٔ تریدرهای برتر در تلگرام ماست و اپ تمرینی روی سایت ما؛ لینک‌ها در توضیحات. این آموزش است، نه توصیهٔ مالی."
+    }
+   ]
+  }
+ ]
+}

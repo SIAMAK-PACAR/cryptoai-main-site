@@ -1,0 +1,252 @@
+{
+ "id": "ep14b",
+ "number": 14,
+ "level": "RISK",
+ "part": "2/3",
+ "title": "Why accounts blow up (part 2)",
+ "subtitle": "Revenge, averaging down and FOMO",
+ "yt_title": "Revenge Trading, Averaging Down & FOMO: How Accounts Die (Part 2/3) | Lesson 14 | ترید انتقامی",
+ "summary_en": "Lesson 14 of the CryptoAI Academy course: why trading accounts blow up. The five patterns behind almost every empty account: no stop (hoping it comes back), oversized risk and high leverage, revenge trading after a loss, averaging down a losing trade, and trading without a tested plan (FOMO, chasing pumps). Worked examples with numbers, the one thing all five have in common, an account-protection checklist, and how to check your own practice trades for these patterns in the CryptoAI practice app.",
+ "summary_fa": "درس چهاردهم دورهٔ آکادمی CryptoAI: چرا حساب‌های ترید خالی می‌شوند. پنج الگویی که پشت تقریباً هر حساب خالی‌شده است: نگذاشتن استاپ (امید به برگشت قیمت)، ریسک و اهرم بیش از حد، ترید انتقامی بعد از ضرر، میانگین کم کردن در معاملهٔ ضررده، و ترید بدون نقشهٔ تست‌شده (فومو و دنبال پامپ رفتن). همراه مثال عددی، نقطهٔ مشترک هر پنج الگو، چک‌لیست محافظت از حساب، و بررسی معامله‌های تمرینی خودت در اپ تمرینی CryptoAI.",
+ "thumb": {
+  "lines": [
+   "WHY ACCOUNTS",
+   "BLOW UP · 2/3"
+  ],
+  "fa": "چرا حساب‌ها خالی می‌شوند؟",
+  "icon": "shield",
+  "color": "dn"
+ },
+ "short_scenes": [
+  2
+ ],
+ "short_hook": "Buying more as it falls? Watch this first",
+ "short_hook_fa": "در ریزش بیشتر می‌خری؟ اول این را ببین",
+ "scenes": [
+  {
+   "type": "title",
+   "chapter": "Hook",
+   "lines": [
+    {
+     "en": "Part two. The first two patterns were about rules. The next three are about emotions.",
+     "fa": "قسمت دوم: دو الگوی اول دربارهٔ قانون بودند؛ سه الگوی بعدی دربارهٔ احساسات‌اند."
+    },
+    {
+     "en": "And emotions are harder, because in the moment, they feel completely logical.",
+     "fa": "و احساسات سخت‌ترند، چون در آن لحظه کاملاً منطقی به نظر می‌رسند."
+    }
+   ]
+  },
+  {
+   "type": "points",
+   "chapter": "Pattern 3: revenge",
+   "heading": "Pattern 3: revenge trading",
+   "items": [
+    [
+     "Loss: −1R",
+     "Annoying, but normal",
+     "acc"
+    ],
+    [
+     "“I'll win it back now”",
+     "Bigger size, no setup",
+     "dn"
+    ],
+    [
+     "−1R → −3R → −8R",
+     "One bad day, half a month gone",
+     "dn"
+    ]
+   ],
+   "lines": [
+    {
+     "en": "Pattern three. Revenge trading.",
+     "fa": "الگوی سوم: ترید انتقامی."
+    },
+    {
+     "en": "You take a normal loss. Minus one R. Annoying, but completely normal.",
+     "fa": "یک ضرر معمولی می‌دهی: منفی یک R. اعصاب‌خردکن، ولی کاملاً طبیعی."
+    },
+    {
+     "en": "Then the voice says, I'll win it back right now. Bigger size, no real setup, just to get even.",
+     "fa": "بعد صدایی می‌گوید: همین الان جبرانش می‌کنم. حجم بزرگ‌تر، بدون ستاپ واقعی، فقط برای سربه‌سر شدن."
+    },
+    {
+     "en": "That trade loses too, so the next one is even bigger. Minus one becomes minus three, then minus eight. One bad afternoon eats half a month of work.",
+     "fa": "آن معامله هم ضرر می‌دهد، پس بعدی بزرگ‌تر می‌شود. منفی یک می‌شود منفی سه، بعد منفی هشت. یک بعدازظهر بد، نصف یک ماه کار را می‌خورد."
+    },
+    {
+     "en": "The fix is simple. After two losses in a row, stop for the day. We will build that into a daily loss limit in a later lesson.",
+     "fa": "راه‌حل ساده است: بعد از دو ضرر پشت سر هم، آن روز را تمام کن. در درس بعدی این را به یک حد ضرر روزانه تبدیل می‌کنیم."
+    }
+   ]
+  },
+  {
+   "type": "ladder",
+   "chapter": "Pattern 4: averaging down",
+   "heading": "Pattern 4: averaging down a loser",
+   "range": [
+    38000,
+    62000
+   ],
+   "price": 60000,
+   "moves": [
+    {
+     "line": 1,
+     "to": 54000,
+     "dur": 1.6,
+     "delay": 0.3
+    },
+    {
+     "line": 2,
+     "to": 48000,
+     "dur": 1.6,
+     "delay": 0.3
+    },
+    {
+     "line": 4,
+     "to": 42000,
+     "dur": 2.0,
+     "delay": 0.3
+    }
+   ],
+   "levels": [
+    {
+     "line": 0,
+     "price": 60000,
+     "label": "Buy $1,000",
+     "color": "up"
+    },
+    {
+     "line": 1,
+     "price": 54000,
+     "label": "Buy $2,000 more",
+     "color": "acc"
+    },
+    {
+     "line": 2,
+     "price": 48000,
+     "label": "Buy $4,000 more",
+     "color": "acc"
+    },
+    {
+     "line": 3,
+     "price": 51081,
+     "label": "Average price 51,081",
+     "color": "blue"
+    }
+   ],
+   "notes": [
+    {
+     "line": 4,
+     "text": "$7,000 in · price 42,000 → −$1,245 and still no stop",
+     "color": "dn",
+     "y": 250
+    }
+   ],
+   "lines": [
+    {
+     "en": "Pattern four. Averaging down. Buying more of a losing trade to lower your average price.",
+     "fa": "الگوی چهارم: میانگین کم کردن؛ خرید بیشتر از یک معاملهٔ ضررده برای پایین آوردن قیمت میانگین."
+    },
+    {
+     "en": "You buy one thousand dollars at sixty thousand. Price falls to fifty four. You buy two thousand more.",
+     "fa": "هزار دلار روی ۶۰ هزار می‌خری. قیمت به ۵۴ هزار می‌رسد؛ دو هزار دیگر می‌خری."
+    },
+    {
+     "en": "It falls to forty eight. You double again, four thousand more.",
+     "fa": "به ۴۸ هزار می‌رسد؛ باز دو برابر می‌کنی، چهار هزار دیگر."
+    },
+    {
+     "en": "Your average is now about fifty one thousand. It feels smart. But you now have seven thousand dollars in a trade that was wrong from the start.",
+     "fa": "میانگینت حالا حدود ۵۱ هزار است. حس زرنگی می‌دهد؛ ولی حالا هفت هزار دلار در معامله‌ای داری که از اول اشتباه بود."
+    },
+    {
+     "en": "Price keeps falling to forty two thousand. Minus one thousand two hundred forty five dollars, still no stop, and every new dip makes it worse.",
+     "fa": "قیمت تا ۴۲ هزار پایین می‌رود: منفی هزار و دویست و چهل و پنج دلار، هنوز بدون استاپ، و هر ریزش جدید بدترش می‌کند."
+    }
+   ]
+  },
+  {
+   "type": "trend",
+   "chapter": "Pattern 5: FOMO",
+   "heading": "Pattern 5: FOMO, buying the top of a pump",
+   "regime": "up",
+   "seed": 44,
+   "notes": [
+    {
+     "line": 1,
+     "text": "+40% in a week: “I'm missing out!”",
+     "color": "acc"
+    },
+    {
+     "line": 3,
+     "text": "No plan · no stop · bought after the move",
+     "color": "dn",
+     "y": 740
+    }
+   ],
+   "lines": [
+    {
+     "en": "Pattern five. FOMO, the fear of missing out.",
+     "fa": "الگوی پنجم: فومو، ترس از جا ماندن."
+    },
+    {
+     "en": "A coin is up forty percent in a week. Everyone is posting about it. You feel like you are the only one not making money.",
+     "fa": "یک ارز در یک هفته چهل درصد بالا رفته؛ همه درباره‌اش پست می‌گذارند. حس می‌کنی فقط تو پول درنمی‌آوری."
+    },
+    {
+     "en": "So you buy. After the move, at the top, with no level, no stop and no plan.",
+     "fa": "پس می‌خری: بعد از حرکت، در قله، بدون سطح، بدون استاپ و بدون نقشه."
+    },
+    {
+     "en": "FOMO trades are usually entered exactly when the early buyers are taking profit. You become their exit.",
+     "fa": "معامله‌های فومو معمولاً دقیقاً وقتی گرفته می‌شوند که خریدارهای اول در حال سود گرفتن‌اند. تو می‌شوی راه خروج آن‌ها."
+    }
+   ]
+  },
+  {
+   "type": "warning",
+   "chapter": "Emotion check",
+   "heading": "Stop and ask before every click",
+   "items": [
+    "Am I trying to win back a loss?",
+    "Is this my setup, or just a big move?",
+    "Would I take this trade with a stop right now?"
+   ],
+   "lines": [
+    {
+     "en": "How do you catch these emotional patterns in the moment? Ask three questions before every click.",
+     "fa": "این الگوهای احساسی را در لحظه چطور بگیری؟ قبل از هر کلیک سه سؤال بپرس."
+    },
+    {
+     "en": "One. Am I trying to win back a loss? If yes, close the app.",
+     "fa": "یک: دارم ضرری را جبران می‌کنم؟ اگر بله، اپ را ببند."
+    },
+    {
+     "en": "Two. Is this my setup, with a level and a trigger, or just a big move that everyone is talking about?",
+     "fa": "دو: این ستاپ خودم است، با سطح و تأیید، یا فقط یک حرکت بزرگ که همه درباره‌اش حرف می‌زنند؟"
+    },
+    {
+     "en": "Three. Would I open this trade right now, with a stop, at this size? If you have to add to it later, the answer was no.",
+     "fa": "سه: همین الان این معامله را با استاپ و با همین حجم باز می‌کردم؟ اگر بعداً مجبوری به آن اضافه کنی، جواب نه بود."
+    }
+   ]
+  },
+  {
+   "type": "outro",
+   "chapter": "Next part",
+   "next": "Part 3: the common thread & your protection checklist",
+   "lines": [
+    {
+     "en": "In part three: the one thing all five patterns have in common, and a checklist that protects your account.",
+     "fa": "در قسمت سوم: تنها نقطهٔ مشترک هر پنج الگو، و چک‌لیستی که از حسابت محافظت می‌کند."
+    },
+    {
+     "en": "This is education, not financial advice.",
+     "fa": "این آموزش است، نه توصیهٔ مالی."
+    }
+   ]
+  }
+ ]
+}

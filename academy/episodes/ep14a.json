@@ -1,0 +1,257 @@
+{
+ "id": "ep14a",
+ "number": 14,
+ "level": "RISK",
+ "part": "1/3",
+ "title": "Why accounts blow up (part 1)",
+ "subtitle": "No stop, and too much risk",
+ "yt_title": "Why Trading Accounts Blow Up: No Stop & Big Leverage (Part 1/3) | Lesson 14 | خالی شدن حساب",
+ "summary_en": "Lesson 14 of the CryptoAI Academy course: why trading accounts blow up. The five patterns behind almost every empty account: no stop (hoping it comes back), oversized risk and high leverage, revenge trading after a loss, averaging down a losing trade, and trading without a tested plan (FOMO, chasing pumps). Worked examples with numbers, the one thing all five have in common, an account-protection checklist, and how to check your own practice trades for these patterns in the CryptoAI practice app.",
+ "summary_fa": "درس چهاردهم دورهٔ آکادمی CryptoAI: چرا حساب‌های ترید خالی می‌شوند. پنج الگویی که پشت تقریباً هر حساب خالی‌شده است: نگذاشتن استاپ (امید به برگشت قیمت)، ریسک و اهرم بیش از حد، ترید انتقامی بعد از ضرر، میانگین کم کردن در معاملهٔ ضررده، و ترید بدون نقشهٔ تست‌شده (فومو و دنبال پامپ رفتن). همراه مثال عددی، نقطهٔ مشترک هر پنج الگو، چک‌لیست محافظت از حساب، و بررسی معامله‌های تمرینی خودت در اپ تمرینی CryptoAI.",
+ "thumb": {
+  "lines": [
+   "WHY ACCOUNTS",
+   "BLOW UP · 1/3"
+  ],
+  "fa": "چرا حساب‌ها خالی می‌شوند؟",
+  "icon": "shield",
+  "color": "dn"
+ },
+ "short_scenes": [
+  1
+ ],
+ "short_hook": "'It will come back.' The most expensive sentence in trading",
+ "short_hook_fa": "«برمی‌گردد.» گران‌ترین جملهٔ ترید",
+ "scenes": [
+  {
+   "type": "title",
+   "chapter": "Hook",
+   "lines": [
+    {
+     "en": "Almost every empty trading account dies the same way. Not from one bad trade, but from one of five patterns, repeated.",
+     "fa": "تقریباً هر حساب ترید خالی‌شده به یک شکل می‌میرد؛ نه با یک معاملهٔ بد، بلکه با تکرار یکی از پنج الگو."
+    },
+    {
+     "en": "If you can recognise these five, you can avoid them. That alone puts you ahead of most beginners.",
+     "fa": "اگر این پنج الگو را بشناسی، می‌توانی از آن‌ها دوری کنی؛ همین به‌تنهایی تو را از بیشتر تازه‌کارها جلو می‌اندازد."
+    },
+    {
+     "en": "Lesson fourteen, in three parts. Why trading accounts blow up.",
+     "fa": "درس چهاردهم، در سه قسمت: چرا حساب‌های ترید خالی می‌شوند."
+    }
+   ]
+  },
+  {
+   "type": "ladder",
+   "chapter": "Pattern 1: no stop",
+   "heading": "Pattern 1: no stop, just hope",
+   "range": [
+    42000,
+    62000
+   ],
+   "price": 60000,
+   "moves": [
+    {
+     "line": 1,
+     "to": 57000,
+     "dur": 1.6,
+     "delay": 0.3
+    },
+    {
+     "line": 2,
+     "to": 52000,
+     "dur": 1.8,
+     "delay": 0.3
+    },
+    {
+     "line": 3,
+     "to": 45000,
+     "dur": 2.0,
+     "delay": 0.3
+    }
+   ],
+   "levels": [
+    {
+     "line": 0,
+     "price": 60000,
+     "label": "▲ Long entry, no stop",
+     "color": "up"
+    }
+   ],
+   "notes": [
+    {
+     "line": 1,
+     "until": 2,
+     "text": "−5%  “It will come back”",
+     "color": "acc",
+     "y": 250
+    },
+    {
+     "line": 2,
+     "until": 3,
+     "text": "−13%  “I'll wait a bit more”",
+     "color": "acc",
+     "y": 250
+    },
+    {
+     "line": 3,
+     "text": "−25%  “I can't close it now”",
+     "color": "dn",
+     "y": 250
+    }
+   ],
+   "lines": [
+    {
+     "en": "Pattern one. No stop loss. Just hope.",
+     "fa": "الگوی اول: بدون استاپ‌لاس، فقط امید."
+    },
+    {
+     "en": "A long at sixty thousand. Price drops five percent. It will come back, you think.",
+     "fa": "یک لانگ روی ۶۰ هزار. قیمت پنج درصد پایین می‌آید. فکر می‌کنی برمی‌گردد."
+    },
+    {
+     "en": "Minus thirteen percent. I'll wait a little more.",
+     "fa": "منفی سیزده درصد: یک کم دیگر صبر می‌کنم."
+    },
+    {
+     "en": "Minus twenty five percent. Now it is too big to close. This is how a one percent loss becomes a twenty five percent loss. A stop would have ended it at minus one.",
+     "fa": "منفی بیست و پنج درصد: حالا آن‌قدر بزرگ شده که نمی‌شود بست. همین‌طور یک ضرر یک درصدی به ضرر بیست و پنج درصدی تبدیل می‌شود. استاپ آن را در منفی یک تمام می‌کرد."
+    }
+   ]
+  },
+  {
+   "type": "number",
+   "chapter": "Pattern 2: too much risk",
+   "heading": "Pattern 2: risk and leverage too big",
+   "big": "20x → −5% = 0",
+   "caption": "At 20x leverage a 5% move against you wipes out the whole margin",
+   "tag": "LIQUIDATION",
+   "big_color": "dn",
+   "pill2": "BTC MOVES 5% IN A DAY ALL THE TIME",
+   "pill2_color": "dn",
+   "big_size": 96,
+   "lines": [
+    {
+     "en": "Pattern two. Risking too much on one trade.",
+     "fa": "الگوی دوم: ریسک خیلی زیاد روی یک معامله."
+    },
+    {
+     "en": "The fastest way is high leverage. At twenty times leverage, a move of about five percent against you wipes out the whole margin. That is liquidation.",
+     "fa": "سریع‌ترین راهش اهرم بالاست. با اهرم بیست، حرکت حدود پنج درصدی خلاف تو کل مارجین را پاک می‌کند؛ یعنی لیکوئید."
+    },
+    {
+     "en": "And Bitcoin moves five percent in a day all the time. At fifty or one hundred times, normal noise is enough to kill the trade.",
+     "fa": "و بیت‌کوین مدام در یک روز پنج درصد حرکت می‌کند. با اهرم پنجاه یا صد، نوسان معمولی هم برای کشتن معامله کافی است."
+    },
+    {
+     "en": "You can be right about the direction and still lose everything, because the trade never had room to breathe.",
+     "fa": "می‌توانی جهت را درست حدس بزنی و باز همه را ببازی، چون معامله هیچ‌وقت جای نفس کشیدن نداشت."
+    }
+   ]
+  },
+  {
+   "type": "compare",
+   "chapter": "Risk per trade",
+   "heading": "10 losses in a row: 10% vs 1% risk",
+   "columns": [
+    {
+     "title": "Risk 10% per trade",
+     "color": "dn",
+     "bullets": [
+      "!After 10 losses: about −65%",
+      "!Needs about +187% to recover",
+      "!Emotions take over"
+     ]
+    },
+    {
+     "title": "Risk 1% per trade",
+     "color": "up",
+     "bullets": [
+      "After 10 losses: about −10%",
+      "Needs about +11% to recover",
+      "Still calm, still trading"
+     ]
+    }
+   ],
+   "column_lines": [
+    1,
+    2
+   ],
+   "verdict_line": 3,
+   "verdict": "Small risk survives the losing streaks that always come",
+   "lines": [
+    {
+     "en": "Even without leverage, size kills. Remember lesson seven.",
+     "fa": "حتی بدون اهرم، حجم می‌کشد؛ درس هفتم یادت هست."
+    },
+    {
+     "en": "Risk ten percent per trade, and ten losses in a row leave you down about sixty five percent. You would need almost one hundred and ninety percent just to get back.",
+     "fa": "با ریسک ده درصد در هر معامله، ده ضرر پشت سر هم حدود ۶۵ درصد حسابت را می‌برد؛ برای برگشتن تقریباً ۱۹۰ درصد سود لازم داری."
+    },
+    {
+     "en": "Risk one percent, and the same streak costs about ten percent. Eleven percent brings you back.",
+     "fa": "با ریسک یک درصد، همان رشته حدود ده درصد هزینه دارد و با یازده درصد برمی‌گردی."
+    },
+    {
+     "en": "Losing streaks always come, even for good traders. Small risk is what lets you survive them.",
+     "fa": "رشتهٔ ضرر همیشه می‌آید، حتی برای تریدرهای خوب. ریسک کم چیزی است که اجازه می‌دهد زنده بمانی."
+    }
+   ]
+  },
+  {
+   "type": "points",
+   "chapter": "The fixes",
+   "heading": "The fix for patterns 1 and 2",
+   "items": [
+    [
+     "Stop placed with the order",
+     "Decided on the chart, before the click",
+     "up"
+    ],
+    [
+     "Size from the stop",
+     "1% risk, never more",
+     "acc"
+    ],
+    [
+     "Leverage only for margin",
+     "Max 5x, isolated",
+     "purp"
+    ]
+   ],
+   "lines": [
+    {
+     "en": "The fix for these first two patterns is mechanical. No willpower needed.",
+     "fa": "راه‌حل این دو الگوی اول مکانیکی است؛ ارادهٔ آهنین لازم ندارد."
+    },
+    {
+     "en": "The stop is placed together with the order, at a level you chose on the chart before the click. Not later.",
+     "fa": "استاپ همراه سفارش گذاشته می‌شود، روی سطحی که قبل از کلیک روی نمودار انتخاب کردی؛ نه بعداً."
+    },
+    {
+     "en": "The size comes from the stop, so a stop out costs one percent. Never more.",
+     "fa": "حجم از روی استاپ می‌آید، طوری که خوردن استاپ یک درصد هزینه داشته باشد؛ هرگز بیشتر."
+    },
+    {
+     "en": "And leverage is only used to lock less margin. Five times at most, isolated. If you follow these three, patterns one and two simply cannot happen to you.",
+     "fa": "و اهرم فقط برای قفل کردن مارجین کمتر است؛ حداکثر پنج برابر، Isolated. اگر این سه را رعایت کنی، الگوی یک و دو اصلاً نمی‌تواند برایت اتفاق بیفتد."
+    }
+   ]
+  },
+  {
+   "type": "outro",
+   "chapter": "Next part",
+   "next": "Part 2: revenge, averaging down & FOMO",
+   "lines": [
+    {
+     "en": "In part two: the three emotional patterns. Revenge trading, averaging down and FOMO.",
+     "fa": "در قسمت دوم: سه الگوی احساسی؛ ترید انتقامی، میانگین کم کردن و فومو."
+    },
+    {
+     "en": "This is education, not financial advice.",
+     "fa": "این آموزش است، نه توصیهٔ مالی."
+    }
+   ]
+  }
+ ]
+}
