@@ -1,0 +1,179 @@
+{
+ "id": "ep15a",
+ "number": 15,
+ "level": "RISK",
+ "part": "1/3",
+ "title": "Expectancy (part 1)",
+ "subtitle": "The one number that decides everything",
+ "yt_title": "Trading Expectancy Explained: Why Win Rate Lies (Part 1/3) | Lesson 15 | امید ریاضی",
+ "summary_en": "Lesson 15 of the CryptoAI Academy course: expectancy, the one number that tells you if a strategy makes money in the long run. The formula with worked examples (a 40% win rate that makes money and a 70% win rate that loses), the shortcut from your journal (total R divided by trades), why costs must be included, why 10 trades prove nothing and you need 50 to 100, how expectancy turns into account growth, the common mistakes, and how to calculate your own expectancy from your practice trades.",
+ "summary_fa": "درس پانزدهم دورهٔ آکادمی CryptoAI: امید ریاضی؛ تنها عددی که می‌گوید یک استراتژی در بلندمدت پول درمی‌آورد یا نه. فرمول با مثال عددی (نرخ برد ۴۰٪ که سود می‌دهد و نرخ برد ۷۰٪ که ضرر می‌دهد)، راه میان‌بر از دفترچه (جمع R تقسیم بر تعداد معامله)، چرا هزینه‌ها باید حساب شوند، چرا ۱۰ معامله چیزی را ثابت نمی‌کند و ۵۰ تا ۱۰۰ معامله لازم است، امید ریاضی چطور به رشد حساب تبدیل می‌شود، اشتباه‌های رایج، و حساب کردن امید ریاضی خودت از معامله‌های تمرینی.",
+ "thumb": {
+  "lines": [
+   "EXPECTANCY",
+   "PART 1/3"
+  ],
+  "fa": "امید ریاضی: عدد طلایی ترید",
+  "icon": "coin",
+  "color": "up"
+ },
+ "short_scenes": [
+  3
+ ],
+ "short_hook": "70% win rate and still losing money?",
+ "short_hook_fa": "۷۰٪ برد و باز هم ضرر؟",
+ "scenes": [
+  {
+   "type": "title",
+   "chapter": "Hook",
+   "lines": [
+    {
+     "en": "Which trader would you rather be? One who wins seventy percent of trades, or one who wins only forty percent?",
+     "fa": "ترجیح می‌دهی کدام تریدر باشی؟ کسی که ۷۰ درصد معامله‌ها را می‌برد، یا کسی که فقط ۴۰ درصد را؟"
+    },
+    {
+     "en": "Most people pick seventy. By the end of this lesson, you will see why that can be the losing trader.",
+     "fa": "بیشتر آدم‌ها ۷۰ را انتخاب می‌کنند. آخر این درس می‌بینی چرا ممکن است همان تریدر بازنده باشد."
+    },
+    {
+     "en": "Lesson fifteen, in three parts. Expectancy. The one number that tells you if a strategy makes money in the long run.",
+     "fa": "درس پانزدهم، در سه قسمت: امید ریاضی؛ تنها عددی که می‌گوید یک استراتژی در بلندمدت پول درمی‌آورد یا نه."
+    }
+   ]
+  },
+  {
+   "type": "points",
+   "chapter": "What expectancy is",
+   "heading": "Expectancy: the average result per trade",
+   "items": [
+    [
+     "Measured in R",
+     "1R = what you risk on one trade",
+     "acc"
+    ],
+    [
+     "The average of all your trades",
+     "Wins and losses together",
+     "blue"
+    ],
+    [
+     "Positive = an edge",
+     "Negative = slowly losing, always",
+     "up"
+    ]
+   ],
+   "lines": [
+    {
+     "en": "Expectancy is simple. It is the average result of one trade, measured in R.",
+     "fa": "امید ریاضی ساده است: میانگین نتیجهٔ یک معامله، برحسب R."
+    },
+    {
+     "en": "Remember, one R is what you risk on a trade. With the one percent rule on a one thousand dollar account, one R is ten dollars.",
+     "fa": "یادت هست، یک R یعنی چیزی که در یک معامله ریسک می‌کنی. با قانون یک درصد روی حساب هزار دلاری، یک R ده دلار است."
+    },
+    {
+     "en": "If your expectancy is plus zero point three R, then on average, every trade you take makes you three dollars. Some win, some lose, but that is the average.",
+     "fa": "اگر امید ریاضی‌ات مثبت ۰٫۳ R باشد، یعنی به‌طور میانگین هر معامله سه دلار برایت درمی‌آورد؛ بعضی می‌برند، بعضی می‌بازند، ولی میانگین همین است."
+    },
+    {
+     "en": "A positive number means you have an edge. A negative number means you are slowly losing, no matter how good it feels.",
+     "fa": "عدد مثبت یعنی برتری داری؛ عدد منفی یعنی آرام آرام می‌بازی، هر قدر هم حس خوبی داشته باشد."
+    }
+   ]
+  },
+  {
+   "type": "number",
+   "chapter": "The formula",
+   "heading": "The formula",
+   "big": "(W × avg win) − (L × avg loss)",
+   "caption": "W = win rate · L = loss rate · wins and losses measured in R",
+   "tag": "EXPECTANCY",
+   "big_color": "acc",
+   "pill2": "RESULT IN R PER TRADE",
+   "pill2_color": "acc",
+   "big_size": 64,
+   "lines": [
+    {
+     "en": "The formula has two halves.",
+     "fa": "فرمول دو نیمه دارد."
+    },
+    {
+     "en": "The first half is what your wins bring. Your win rate, times your average win in R.",
+     "fa": "نیمهٔ اول چیزی است که بردهایت می‌آورند: نرخ برد ضرب در میانگین برد برحسب R."
+    },
+    {
+     "en": "The second half is what your losses cost. Your loss rate, times your average loss in R.",
+     "fa": "نیمهٔ دوم هزینهٔ ضررهاست: نرخ باخت ضرب در میانگین ضرر برحسب R."
+    },
+    {
+     "en": "Subtract the second from the first, and you get your expectancy per trade. Let's put real numbers in.",
+     "fa": "دومی را از اولی کم کن تا امید ریاضی هر معامله به دست بیاید. بیا عدد واقعی بگذاریم."
+    }
+   ]
+  },
+  {
+   "type": "compare",
+   "chapter": "40% vs 70%",
+   "heading": "Win rate vs expectancy",
+   "columns": [
+    {
+     "title": "Trader A: wins 40%",
+     "color": "up",
+     "bullets": [
+      "Avg win 2.5R · avg loss 1R",
+      "0.4 × 2.5 − 0.6 × 1 = +0.4R",
+      "100 trades: +40R"
+     ]
+    },
+    {
+     "title": "Trader B: wins 70%",
+     "color": "dn",
+     "bullets": [
+      "!Avg win 0.5R · avg loss 1.5R",
+      "!0.7 × 0.5 − 0.3 × 1.5 = −0.1R",
+      "!100 trades: −10R"
+     ]
+    }
+   ],
+   "column_lines": [
+    1,
+    2
+   ],
+   "verdict_line": 3,
+   "verdict": "Win rate alone tells you nothing",
+   "lines": [
+    {
+     "en": "Trader A wins only forty percent of trades. But the average win is two and a half R, and the average loss is one R, because the stop is always respected.",
+     "fa": "تریدر الف فقط ۴۰ درصد معامله‌ها را می‌برد؛ ولی میانگین بردش دو و نیم R است و میانگین ضررش یک R، چون همیشه به استاپ احترام می‌گذارد."
+    },
+    {
+     "en": "Zero point four times two point five is one. Minus zero point six times one. Plus zero point four R per trade. After one hundred trades, plus forty R.",
+     "fa": "۰٫۴ ضرب در ۲٫۵ می‌شود یک؛ منهای ۰٫۶ ضرب در یک. یعنی مثبت ۰٫۴ R در هر معامله؛ بعد از صد معامله، مثبت ۴۰ R."
+    },
+    {
+     "en": "Trader B wins seventy percent. But takes small profits of half an R and lets losers run to one and a half R.",
+     "fa": "تریدر ب ۷۰ درصد می‌برد؛ ولی سودهای کوچک نیم R برمی‌دارد و می‌گذارد ضررها تا یک و نیم R بروند."
+    },
+    {
+     "en": "Zero point seven times zero point five, minus zero point three times one point five. Minus zero point one R per trade. After one hundred trades, minus ten R. The happy winner is the one losing money.",
+     "fa": "۰٫۷ ضرب در ۰٫۵، منهای ۰٫۳ ضرب در ۱٫۵: منفی ۰٫۱ R در هر معامله؛ بعد از صد معامله منفی ۱۰ R. همان برندهٔ خوشحال، کسی است که پول از دست می‌دهد."
+    }
+   ]
+  },
+  {
+   "type": "outro",
+   "chapter": "Next part",
+   "next": "Part 2: your expectancy from your journal",
+   "lines": [
+    {
+     "en": "In part two: a shortcut to get your own expectancy straight from your journal, and why costs and sample size change everything.",
+     "fa": "در قسمت دوم: یک راه میان‌بر برای گرفتن امید ریاضی خودت مستقیم از دفترچه، و اینکه چرا هزینه‌ها و تعداد معامله همه‌چیز را عوض می‌کنند."
+    },
+    {
+     "en": "This is education, not financial advice.",
+     "fa": "این آموزش است، نه توصیهٔ مالی."
+    }
+   ]
+  }
+ ]
+}

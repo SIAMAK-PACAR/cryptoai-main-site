@@ -1,0 +1,228 @@
+{
+ "id": "ep15b",
+ "number": 15,
+ "level": "RISK",
+ "part": "2/3",
+ "title": "Expectancy (part 2)",
+ "subtitle": "From your journal: costs and sample size",
+ "yt_title": "Calculate Your Expectancy From Your Journal (Part 2/3) | Lesson 15 | محاسبهٔ امید ریاضی",
+ "summary_en": "Lesson 15 of the CryptoAI Academy course: expectancy, the one number that tells you if a strategy makes money in the long run. The formula with worked examples (a 40% win rate that makes money and a 70% win rate that loses), the shortcut from your journal (total R divided by trades), why costs must be included, why 10 trades prove nothing and you need 50 to 100, how expectancy turns into account growth, the common mistakes, and how to calculate your own expectancy from your practice trades.",
+ "summary_fa": "درس پانزدهم دورهٔ آکادمی CryptoAI: امید ریاضی؛ تنها عددی که می‌گوید یک استراتژی در بلندمدت پول درمی‌آورد یا نه. فرمول با مثال عددی (نرخ برد ۴۰٪ که سود می‌دهد و نرخ برد ۷۰٪ که ضرر می‌دهد)، راه میان‌بر از دفترچه (جمع R تقسیم بر تعداد معامله)، چرا هزینه‌ها باید حساب شوند، چرا ۱۰ معامله چیزی را ثابت نمی‌کند و ۵۰ تا ۱۰۰ معامله لازم است، امید ریاضی چطور به رشد حساب تبدیل می‌شود، اشتباه‌های رایج، و حساب کردن امید ریاضی خودت از معامله‌های تمرینی.",
+ "thumb": {
+  "lines": [
+   "EXPECTANCY",
+   "PART 2/3"
+  ],
+  "fa": "امید ریاضی: عدد طلایی ترید",
+  "icon": "coin",
+  "color": "up"
+ },
+ "short_scenes": [
+  1
+ ],
+ "short_hook": "Is your strategy profitable? One simple division",
+ "short_hook_fa": "استراتژی‌ات سودده است؟ با یک تقسیم ساده",
+ "scenes": [
+  {
+   "type": "title",
+   "chapter": "Hook",
+   "lines": [
+    {
+     "en": "Part two. You don't need a spreadsheet full of formulas. If your journal is in R, your expectancy is one division away.",
+     "fa": "قسمت دوم: به جدولی پر از فرمول نیاز نداری. اگر دفترچه‌ات برحسب R باشد، امید ریاضی‌ات فقط یک تقسیم فاصله دارد."
+    },
+    {
+     "en": "And then two things that make the number honest: costs and sample size.",
+     "fa": "و بعد دو چیز که این عدد را صادق می‌کند: هزینه‌ها و تعداد معامله."
+    }
+   ]
+  },
+  {
+   "type": "number",
+   "chapter": "The shortcut",
+   "heading": "The shortcut: total R ÷ number of trades",
+   "big": "+6R ÷ 20 = +0.3R",
+   "caption": "Your journal: 20 practice trades, results added up in R",
+   "tag": "YOUR EXPECTANCY",
+   "big_color": "up",
+   "pill2": "ON A $1,000 ACCOUNT: ABOUT +$3 PER TRADE",
+   "pill2_color": "acc",
+   "big_size": 92,
+   "lines": [
+    {
+     "en": "Open your journal. Add up the results of all your trades, in R.",
+     "fa": "دفترچه‌ات را باز کن. نتیجهٔ همهٔ معامله‌ها را برحسب R جمع بزن."
+    },
+    {
+     "en": "Say twenty practice trades add up to plus six R.",
+     "fa": "فرض کن بیست معاملهٔ تمرینی روی هم مثبت شش R شده."
+    },
+    {
+     "en": "Divide by the number of trades. Six divided by twenty is plus zero point three R per trade.",
+     "fa": "تقسیم بر تعداد معامله کن: شش تقسیم بر بیست می‌شود مثبت ۰٫۳ R در هر معامله."
+    },
+    {
+     "en": "That is your expectancy, the same answer the formula would give. On a one thousand dollar account with one percent risk, about three dollars per trade, on average.",
+     "fa": "این امید ریاضی توست؛ همان جوابی که فرمول می‌داد. روی حساب هزار دلاری با ریسک یک درصد، به‌طور میانگین حدود سه دلار در هر معامله."
+    }
+   ]
+  },
+  {
+   "type": "points",
+   "chapter": "A real journal page",
+   "heading": "10 practice trades, in R",
+   "items": [
+    [
+     "+2 · −1 · −1 · +2.5 · −1",
+     "Trades 1 to 5",
+     "blue"
+    ],
+    [
+     "−1 · +2 · −1 · +0.5 · −1",
+     "Trades 6 to 10",
+     "blue"
+    ],
+    [
+     "4 wins, 6 losses, total +1R",
+     "Expectancy: +1 ÷ 10 = +0.1R",
+     "up"
+    ]
+   ],
+   "lines": [
+    {
+     "en": "Here is what a real journal page might look like. Ten practice trades, each written in R.",
+     "fa": "یک صفحهٔ واقعی دفترچه می‌تواند این شکلی باشد: ده معاملهٔ تمرینی، هر کدام برحسب R."
+    },
+    {
+     "en": "Plus two, minus one, minus one, plus two and a half, minus one.",
+     "fa": "مثبت دو، منفی یک، منفی یک، مثبت دو و نیم، منفی یک."
+    },
+    {
+     "en": "Then minus one, plus two, minus one, plus a half, minus one.",
+     "fa": "بعد منفی یک، مثبت دو، منفی یک، مثبت نیم، منفی یک."
+    },
+    {
+     "en": "Only four wins out of ten. Six losses. It feels like a bad week. But add them up: plus one R in total, so the expectancy is plus zero point one R.",
+     "fa": "فقط چهار برد از ده؛ شش ضرر. حس یک هفتهٔ بد را دارد. ولی جمعشان بزن: روی هم مثبت یک R، پس امید ریاضی مثبت ۰٫۱ R است."
+    },
+    {
+     "en": "Losing more trades than you win, and still making money. That is what expectancy shows you, and what your feelings hide.",
+     "fa": "بیشتر معامله‌ها را باختن و باز هم پول درآوردن؛ این همان چیزی است که امید ریاضی نشانت می‌دهد و احساساتت پنهانش می‌کنند."
+    }
+   ]
+  },
+  {
+   "type": "compare",
+   "chapter": "Include costs",
+   "heading": "Always subtract costs",
+   "columns": [
+    {
+     "title": "Before costs",
+     "color": "up",
+     "bullets": [
+      "+0.3R per trade",
+      "Looks like a good edge",
+      "100 trades: +30R"
+     ]
+    },
+    {
+     "title": "After costs (≈0.25R)",
+     "color": "acc",
+     "bullets": [
+      "!+0.05R per trade",
+      "!Almost no edge left",
+      "!100 trades: +5R"
+     ]
+    }
+   ],
+   "column_lines": [
+    1,
+    2
+   ],
+   "verdict_line": 3,
+   "verdict": "Real expectancy = after fees, spread & slippage",
+   "lines": [
+    {
+     "en": "Now the trap. Remember lesson twelve? Fees, spread and slippage cost about a quarter R per trade with market orders.",
+     "fa": "حالا تله: درس دوازدهم یادت هست؟ کارمزد، اسپرد و اسلیپیج با سفارش مارکت حدود یک‌چهارم R از هر معامله هزینه دارند."
+    },
+    {
+     "en": "If your journal ignored them, that nice plus zero point three R becomes plus zero point zero five after costs.",
+     "fa": "اگر دفترچه‌ات آن‌ها را حساب نکرده باشد، آن مثبت ۰٫۳ R قشنگ بعد از هزینه‌ها می‌شود مثبت ۰٫۰۵."
+    },
+    {
+     "en": "One hundred trades, plus five R instead of plus thirty. Almost no edge left.",
+     "fa": "صد معامله: مثبت پنج R به‌جای مثبت سی؛ تقریباً هیچ برتری‌ای نمانده."
+    },
+    {
+     "en": "So always write your results after costs. The practice app shows the fee on every order, so add it to your R.",
+     "fa": "پس نتیجه‌ها را همیشه بعد از هزینه بنویس. اپ تمرینی کارمزد هر سفارش را نشان می‌دهد؛ آن را در R حساب کن."
+    }
+   ]
+  },
+  {
+   "type": "compare",
+   "chapter": "Sample size",
+   "heading": "10 trades prove nothing",
+   "columns": [
+    {
+     "title": "10 trades",
+     "color": "dn",
+     "bullets": [
+      "!3 lucky wins can look like genius",
+      "!3 unlucky losses can look like failure",
+      "!Mostly noise"
+     ]
+    },
+    {
+     "title": "50–100 trades",
+     "color": "up",
+     "bullets": [
+      "Luck starts to average out",
+      "The real expectancy shows",
+      "Our pass mark: 100 trades"
+     ]
+    }
+   ],
+   "column_lines": [
+    1,
+    2
+   ],
+   "verdict_line": 3,
+   "verdict": "Judge a strategy on 50–100 trades, not on last week",
+   "lines": [
+    {
+     "en": "Second trap. Sample size.",
+     "fa": "تلهٔ دوم: تعداد معامله."
+    },
+    {
+     "en": "With ten trades, three lucky wins can make a bad strategy look like genius. Three unlucky losses can make a great one look broken.",
+     "fa": "با ده معامله، سه برد شانسی می‌تواند یک استراتژی بد را نابغه نشان بدهد؛ سه ضرر بدشانسی هم می‌تواند یک استراتژی عالی را خراب جلوه دهد."
+    },
+    {
+     "en": "At fifty to one hundred trades, luck starts to average out, and the real expectancy shows up.",
+     "fa": "با پنجاه تا صد معامله، شانس کم‌کم خنثی می‌شود و امید ریاضی واقعی خودش را نشان می‌دهد."
+    },
+    {
+     "en": "That is why this course's pass mark is one hundred practice trades with a positive expectancy. Not a good week. One hundred trades.",
+     "fa": "برای همین معیار قبولی این دوره صد معاملهٔ تمرینی با امید ریاضی مثبت است؛ نه یک هفتهٔ خوب، صد معامله."
+    }
+   ]
+  },
+  {
+   "type": "outro",
+   "chapter": "Next part",
+   "next": "Part 3: growth, mistakes & practice",
+   "lines": [
+    {
+     "en": "In part three: how expectancy turns into account growth, the common mistakes, and your practice task.",
+     "fa": "در قسمت سوم: امید ریاضی چطور به رشد حساب تبدیل می‌شود، اشتباه‌های رایج، و تمرین تو."
+    },
+    {
+     "en": "This is education, not financial advice.",
+     "fa": "این آموزش است، نه توصیهٔ مالی."
+    }
+   ]
+  }
+ ]
+}

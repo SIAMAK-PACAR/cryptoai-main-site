@@ -1,0 +1,271 @@
+{
+ "id": "ep15c",
+ "number": 15,
+ "level": "RISK",
+ "part": "3/3",
+ "title": "Expectancy (part 3)",
+ "subtitle": "Growth, mistakes and practice",
+ "yt_title": "From Expectancy to Account Growth + Your Practice Task (Part 3/3) | Lesson 15 | رشد حساب",
+ "summary_en": "Lesson 15 of the CryptoAI Academy course: expectancy, the one number that tells you if a strategy makes money in the long run. The formula with worked examples (a 40% win rate that makes money and a 70% win rate that loses), the shortcut from your journal (total R divided by trades), why costs must be included, why 10 trades prove nothing and you need 50 to 100, how expectancy turns into account growth, the common mistakes, and how to calculate your own expectancy from your practice trades.",
+ "summary_fa": "درس پانزدهم دورهٔ آکادمی CryptoAI: امید ریاضی؛ تنها عددی که می‌گوید یک استراتژی در بلندمدت پول درمی‌آورد یا نه. فرمول با مثال عددی (نرخ برد ۴۰٪ که سود می‌دهد و نرخ برد ۷۰٪ که ضرر می‌دهد)، راه میان‌بر از دفترچه (جمع R تقسیم بر تعداد معامله)، چرا هزینه‌ها باید حساب شوند، چرا ۱۰ معامله چیزی را ثابت نمی‌کند و ۵۰ تا ۱۰۰ معامله لازم است، امید ریاضی چطور به رشد حساب تبدیل می‌شود، اشتباه‌های رایج، و حساب کردن امید ریاضی خودت از معامله‌های تمرینی.",
+ "thumb": {
+  "lines": [
+   "EXPECTANCY",
+   "PART 3/3"
+  ],
+  "fa": "امید ریاضی: عدد طلایی ترید",
+  "icon": "coin",
+  "color": "up"
+ },
+ "short_scenes": [
+  1
+ ],
+ "short_hook": "+0.2R per trade: what it means in a year",
+ "short_hook_fa": "۰٫۲R در هر معامله یعنی چقدر در یک سال؟",
+ "scenes": [
+  {
+   "type": "title",
+   "chapter": "Hook",
+   "lines": [
+    {
+     "en": "Part three. Plus zero point two R per trade sounds tiny. Let's see what it means over a year.",
+     "fa": "قسمت سوم: مثبت ۰٫۲ R در هر معامله خیلی کم به نظر می‌رسد. ببینیم در یک سال یعنی چه."
+    },
+    {
+     "en": "Then the mistakes, and your practice task.",
+     "fa": "بعد اشتباه‌ها و تمرین تو."
+    }
+   ]
+  },
+  {
+   "type": "number",
+   "chapter": "Expectancy to growth",
+   "heading": "From expectancy to growth",
+   "big": "+0.2R × 200 = +40R",
+   "caption": "4 trades a week for a year · risk 1% per trade",
+   "tag": "ONE YEAR",
+   "big_color": "up",
+   "pill2": "ABOUT +40% ON THE ACCOUNT (BEFORE COMPOUNDING)",
+   "pill2_color": "acc",
+   "big_size": 92,
+   "lines": [
+    {
+     "en": "Say your strategy, after costs, has an expectancy of plus zero point two R.",
+     "fa": "فرض کن استراتژی‌ات، بعد از هزینه‌ها، امید ریاضی مثبت ۰٫۲ R دارد."
+    },
+    {
+     "en": "You take about four trades a week. That is around two hundred trades a year.",
+     "fa": "هفته‌ای حدود چهار معامله می‌گیری؛ یعنی حدود دویست معامله در سال."
+    },
+    {
+     "en": "Two hundred times zero point two is plus forty R. At one percent risk, one R is one percent of the account, so that is roughly plus forty percent in a year.",
+     "fa": "دویست ضرب در ۰٫۲ می‌شود مثبت ۴۰ R. با ریسک یک درصد، هر R یک درصد حساب است؛ پس تقریباً مثبت ۴۰ درصد در یک سال."
+    },
+    {
+     "en": "No magic, no one hundred times leverage. A small, positive, repeated edge. That is how professionals grow an account.",
+     "fa": "بدون جادو، بدون اهرم صد؛ یک برتری کوچک، مثبت و تکرارشونده. حرفه‌ای‌ها حسابشان را همین‌طور رشد می‌دهند."
+    }
+   ]
+  },
+  {
+   "type": "points",
+   "chapter": "Improve expectancy",
+   "heading": "3 levers to improve expectancy",
+   "items": [
+    [
+     "Bigger average win",
+     "Let winners reach 2R+, don't cut early",
+     "up"
+    ],
+    [
+     "Smaller average loss",
+     "Respect the stop: exactly −1R",
+     "dn"
+    ],
+    [
+     "Lower costs",
+     "Limit orders, fewer trades",
+     "acc"
+    ]
+   ],
+   "lines": [
+    {
+     "en": "How do you improve it? There are only three levers.",
+     "fa": "چطور بهترش کنی؟ فقط سه اهرم وجود دارد."
+    },
+    {
+     "en": "A bigger average win. Let your winners reach two R or more instead of grabbing small profits.",
+     "fa": "میانگین برد بزرگ‌تر: بگذار بردهایت به دو R یا بیشتر برسند، به‌جای قاپیدن سودهای کوچک."
+    },
+    {
+     "en": "A smaller average loss. Respect the stop, so every loss is exactly minus one R, never more.",
+     "fa": "میانگین ضرر کوچک‌تر: به استاپ احترام بگذار تا هر ضرر دقیقاً منفی یک R باشد، نه بیشتر."
+    },
+    {
+     "en": "And lower costs. Limit orders and fewer, better trades. Notice that win rate is not on this list. You don't need to win more often to make more money.",
+     "fa": "و هزینهٔ کمتر: سفارش لیمیت و معامله‌های کمتر ولی بهتر. دقت کن نرخ برد در این فهرست نیست؛ برای پول بیشتر لازم نیست بیشتر ببری."
+    }
+   ]
+  },
+  {
+   "type": "warning",
+   "chapter": "Mistakes",
+   "heading": "Expectancy mistakes",
+   "items": [
+    "Judging a strategy by win rate only",
+    "Changing strategy after 3 losses",
+    "Forgetting costs in the calculation"
+   ],
+   "lines": [
+    {
+     "en": "Three common mistakes.",
+     "fa": "سه اشتباه رایج."
+    },
+    {
+     "en": "One. Judging a strategy by its win rate only. You saw trader B. Seventy percent and losing.",
+     "fa": "یک: قضاوت یک استراتژی فقط با نرخ برد. تریدر ب را دیدی؛ ۷۰ درصد و در ضرر."
+    },
+    {
+     "en": "Two. Changing strategy after three losses. Three losses mean nothing. Even a strategy that wins half the time often loses three in a row.",
+     "fa": "دو: عوض کردن استراتژی بعد از سه ضرر. سه ضرر هیچ معنایی ندارد؛ حتی استراتژی‌ای که نصف وقت‌ها می‌برد، اغلب سه بار پشت سر هم می‌بازد."
+    },
+    {
+     "en": "Three. Forgetting costs. An edge that disappears after fees was never an edge.",
+     "fa": "سه: فراموش کردن هزینه‌ها. برتری‌ای که بعد از کارمزد ناپدید شود، هیچ‌وقت برتری نبوده."
+    }
+   ]
+  },
+  {
+   "type": "points",
+   "chapter": "Practice in the app",
+   "heading": "Practice: your expectancy this week",
+   "items": [
+    [
+     "Total R ÷ trades",
+     "From your journal, after fees",
+     "blue"
+    ],
+    [
+     "Split long vs short",
+     "Which side has the better edge?",
+     "acc"
+    ],
+    [
+     "Keep going to 100",
+     "Our pass mark: positive expectancy",
+     "up"
+    ]
+   ],
+   "lines": [
+    {
+     "en": "Your practice task.",
+     "fa": "تمرین تو."
+    },
+    {
+     "en": "Take every practice trade in your journal so far. Add up the results in R, after fees, and divide by the number of trades. That is your expectancy.",
+     "fa": "همهٔ معامله‌های تمرینی دفترچه‌ات تا الان را بردار. نتیجه‌ها را برحسب R و بعد از کارمزد جمع بزن و تقسیم بر تعداد معامله کن؛ این امید ریاضی توست."
+    },
+    {
+     "en": "Then do it separately for your longs and your shorts. Many traders find that one side carries all the profit.",
+     "fa": "بعد جداگانه برای لانگ‌ها و شورت‌هایت حساب کن. خیلی از تریدرها می‌بینند همهٔ سود از یک طرف می‌آید."
+    },
+    {
+     "en": "Don't panic if it is negative after ten or twenty trades. Keep journaling toward one hundred. That is the number that counts.",
+     "fa": "اگر بعد از ده یا بیست معامله منفی بود نترس؛ تا صد معامله ادامه بده و بنویس. عددی که حساب می‌شود همان است."
+    }
+   ]
+  },
+  {
+   "type": "points",
+   "chapter": "The fixed rules",
+   "heading": "The 5 rules of this course",
+   "items": [
+    [
+     "1% max risk per trade",
+     "So 1R is always the same size",
+     "acc"
+    ],
+    [
+     "No trade without a stop",
+     "Otherwise 1R has no meaning",
+     "dn"
+    ],
+    [
+     "Max 5x, isolated only",
+     "Leverage never changes your R",
+     "purp"
+    ],
+    [
+     "Practice app first",
+     "Prove positive expectancy there",
+     "blue"
+    ]
+   ],
+   "lines": [
+    {
+     "en": "And the course rules. Notice how each one keeps your expectancy honest.",
+     "fa": "و قانون‌های دوره؛ ببین هر کدام چطور امید ریاضی‌ات را صادق نگه می‌دارد."
+    },
+    {
+     "en": "One percent risk keeps one R the same size on every trade. Without a stop, one R doesn't even exist.",
+     "fa": "ریسک یک درصد باعث می‌شود یک R در هر معامله هم‌اندازه باشد. بدون استاپ، اصلاً یک R وجود ندارد."
+    },
+    {
+     "en": "Five times leverage at most, isolated. Every strategy proves a positive expectancy in the practice app first. And this is education, not signals.",
+     "fa": "حداکثر اهرم پنج، Isolated. هر استراتژی اول در اپ تمرینی امید ریاضی مثبت را ثابت می‌کند. و این آموزش است، نه سیگنال."
+    }
+   ]
+  },
+  {
+   "type": "points",
+   "chapter": "Recap",
+   "heading": "Recap",
+   "items": [
+    [
+     "Expectancy = average R per trade",
+     "Total R ÷ number of trades",
+     "acc"
+    ],
+    [
+     "Win rate alone lies",
+     "40% can win, 70% can lose",
+     "dn"
+    ],
+    [
+     "After costs, over 50–100 trades",
+     "Small edge × many trades = growth",
+     "up"
+    ]
+   ],
+   "lines": [
+    {
+     "en": "Quick recap of lesson fifteen.",
+     "fa": "جمع‌بندی سریع درس پانزدهم:"
+    },
+    {
+     "en": "Expectancy is your average result per trade in R. Total R divided by the number of trades.",
+     "fa": "امید ریاضی میانگین نتیجهٔ هر معامله برحسب R است: جمع R تقسیم بر تعداد معامله."
+    },
+    {
+     "en": "Win rate alone lies. Measure after costs, over fifty to one hundred trades. A small positive edge, repeated many times, is how accounts grow.",
+     "fa": "نرخ برد به‌تنهایی دروغ می‌گوید. بعد از هزینه‌ها و روی پنجاه تا صد معامله اندازه بگیر. یک برتری کوچک مثبت که بارها تکرار شود، همان چیزی است که حساب را رشد می‌دهد."
+    }
+   ]
+  },
+  {
+   "type": "outro",
+   "chapter": "Next lesson",
+   "next": "Lesson 16: Leverage, isolated margin & liquidation price",
+   "lines": [
+    {
+     "en": "Next lesson: leverage, isolated margin and liquidation price. How to calculate exactly where your position would be liquidated, and keep it far away from your stop.",
+     "fa": "درس بعد: اهرم، مارجین Isolated و قیمت لیکوئید؛ اینکه دقیقاً حساب کنی پوزیشنت کجا لیکوئید می‌شود و آن را از استاپت دور نگه داری."
+    },
+    {
+     "en": "Free lessons and live top trader alerts are on our Telegram, and the practice app is on our website. Links in the description. This is education, not financial advice.",
+     "fa": "درس‌های رایگان و هشدار زندهٔ تریدرهای برتر در تلگرام ماست و اپ تمرینی روی سایت ما؛ لینک‌ها در توضیحات. این آموزش است، نه توصیهٔ مالی."
+    }
+   ]
+  }
+ ]
+}
