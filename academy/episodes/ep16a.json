@@ -1,0 +1,183 @@
+{
+ "id": "ep16a",
+ "number": 16,
+ "level": "RISK",
+ "part": "1/3",
+ "title": "Leverage & liquidation (part 1)",
+ "subtitle": "What leverage really is",
+ "yt_title": "Leverage & Liquidation Price Explained (Part 1/3) | Lesson 16 | اهرم و لیکوئید",
+ "summary_en": "Lesson 16 of the CryptoAI Academy course: leverage, isolated margin and liquidation price. What leverage really is (position = margin × leverage), isolated vs cross margin, how to estimate the liquidation price for a long and a short, a table from 5x to 100x, why your liquidation must sit far beyond your stop, why leverage never changes your risk when the size comes from the stop, the common mistakes, and how to read the liquidation line in the CryptoAI practice app.",
+ "summary_fa": "درس شانزدهم دورهٔ آکادمی CryptoAI: اهرم، مارجین Isolated و قیمت لیکوئید. اهرم واقعاً چیست (پوزیشن = مارجین × اهرم)، مارجین Isolated در برابر Cross، تخمین قیمت لیکوئید برای لانگ و شورت، جدول اهرم ۵ تا ۱۰۰، چرا قیمت لیکوئید باید خیلی دورتر از استاپ باشد، چرا وقتی حجم از استاپ می‌آید اهرم ریسک را عوض نمی‌کند، اشتباه‌های رایج، و خواندن خط لیکوئید در اپ تمرینی CryptoAI.",
+ "thumb": {
+  "lines": [
+   "LIQUIDATION",
+   "PRICE · 1/3"
+  ],
+  "fa": "اهرم و قیمت لیکوئید",
+  "icon": "shield",
+  "color": "dn"
+ },
+ "short_scenes": [
+  3
+ ],
+ "short_hook": "100x leverage: liquidated after a 1% move",
+ "short_hook_fa": "اهرم ۱۰۰: لیکوئید با حرکت ۱٪",
+ "scenes": [
+  {
+   "type": "title",
+   "chapter": "Hook",
+   "lines": [
+    {
+     "en": "At one hundred times leverage, a one percent move against you and your money is gone. Not your stop. The exchange closes you.",
+     "fa": "با اهرم صد، یک درصد حرکت خلاف تو و پولت رفته؛ نه با استاپ خودت، صرافی می‌بنددت."
+    },
+    {
+     "en": "Most beginners don't know where that line is until they hit it.",
+     "fa": "بیشتر تازه‌کارها تا به این خط نخورند نمی‌دانند کجاست."
+    },
+    {
+     "en": "Lesson sixteen, in three parts. Leverage, isolated margin and the liquidation price. By the end you will calculate it before every trade.",
+     "fa": "درس شانزدهم، در سه قسمت: اهرم، مارجین Isolated و قیمت لیکوئید. آخرش قبل از هر معامله حسابش می‌کنی."
+    }
+   ]
+  },
+  {
+   "type": "number",
+   "chapter": "What leverage is",
+   "heading": "Leverage = a bigger position from less margin",
+   "big": "$200 × 5 = $1,000",
+   "caption": "Margin × leverage = position size",
+   "tag": "LEVERAGE",
+   "big_color": "acc",
+   "pill2": "YOU STILL GAIN AND LOSE ON THE FULL $1,000",
+   "pill2_color": "dn",
+   "big_size": 96,
+   "lines": [
+    {
+     "en": "Leverage lets you control a bigger position with less money locked up.",
+     "fa": "اهرم اجازه می‌دهد با پول قفل‌شدهٔ کمتر، پوزیشن بزرگ‌تری را کنترل کنی."
+    },
+    {
+     "en": "You put two hundred dollars of margin, at five times leverage. Your position is one thousand dollars of Bitcoin.",
+     "fa": "دویست دلار مارجین می‌گذاری، با اهرم پنج؛ پوزیشنت هزار دلار بیت‌کوین است."
+    },
+    {
+     "en": "Here is the part people forget. Profit and loss are calculated on the full one thousand dollars, not on your two hundred.",
+     "fa": "اینجا همان بخشی است که آدم‌ها فراموش می‌کنند: سود و ضرر روی کل هزار دلار حساب می‌شود، نه روی دویست دلار تو."
+    },
+    {
+     "en": "A ten percent drop on one thousand is one hundred dollars. That is half your margin, gone.",
+     "fa": "ده درصد ریزش روی هزار دلار یعنی صد دلار؛ یعنی نصف مارجینت رفته."
+    }
+   ]
+  },
+  {
+   "type": "compare",
+   "chapter": "Isolated vs cross",
+   "heading": "Isolated vs cross margin",
+   "columns": [
+    {
+     "title": "Isolated",
+     "color": "up",
+     "bullets": [
+      "Only this trade's margin at risk",
+      "Liquidation = lose $200, not more",
+      "Our rule: always isolated"
+     ]
+    },
+    {
+     "title": "Cross",
+     "color": "dn",
+     "bullets": [
+      "!Your whole balance backs the trade",
+      "!One bad trade can drain the account",
+      "!Liquidation comes later, but bigger"
+     ]
+    }
+   ],
+   "column_lines": [
+    1,
+    2
+   ],
+   "verdict_line": 3,
+   "verdict": "Isolated caps the damage to one trade",
+   "lines": [
+    {
+     "en": "There are two margin modes.",
+     "fa": "دو حالت مارجین وجود دارد."
+    },
+    {
+     "en": "Isolated. Only the margin you put into this trade is at risk. If it gets liquidated, you lose those two hundred dollars, and not one cent more.",
+     "fa": "Isolated: فقط مارجینی که در همین معامله گذاشتی در خطر است. اگر لیکوئید شود، همان دویست دلار را از دست می‌دهی، نه یک سنت بیشتر."
+    },
+    {
+     "en": "Cross. Your whole account balance backs the trade. Liquidation comes later, but when it comes, it can take everything.",
+     "fa": "Cross: کل موجودی حسابت پشت معامله است. لیکوئید دیرتر می‌آید، ولی وقتی آمد، می‌تواند همه‌چیز را ببرد."
+    },
+    {
+     "en": "That is why this course always uses isolated. It puts a hard cap on the damage of any single trade.",
+     "fa": "برای همین این دوره همیشه از Isolated استفاده می‌کند؛ برای آسیب هر معامله یک سقف سفت می‌گذارد."
+    }
+   ]
+  },
+  {
+   "type": "points",
+   "chapter": "Liquidation table",
+   "heading": "Long from 60,000: where is liquidation?",
+   "items": [
+    [
+     "5x → about 48,000",
+     "−20%: far away",
+     "up"
+    ],
+    [
+     "10x → 54,000 · 20x → 57,000",
+     "−10% · −5%",
+     "acc"
+    ],
+    [
+     "50x → 58,800 · 100x → 59,400",
+     "−2% · −1%: normal noise",
+     "dn"
+    ]
+   ],
+   "lines": [
+    {
+     "en": "The simple formula for a long, on isolated margin. Liquidation is roughly the entry times one, minus one divided by the leverage.",
+     "fa": "فرمول سادهٔ لانگ با مارجین Isolated: قیمت لیکوئید تقریباً برابر است با ورود ضرب در یک منهای یک تقسیم بر اهرم."
+    },
+    {
+     "en": "Long Bitcoin at sixty thousand. At five times, liquidation is around forty eight thousand. Twenty percent away. Far.",
+     "fa": "لانگ بیت‌کوین روی ۶۰ هزار: با اهرم پنج، لیکوئید حدود ۴۸ هزار است؛ بیست درصد فاصله؛ دور."
+    },
+    {
+     "en": "At ten times, fifty four thousand. At twenty times, fifty seven thousand. Only five percent.",
+     "fa": "با اهرم ده، ۵۴ هزار؛ با اهرم بیست، ۵۷ هزار؛ فقط پنج درصد."
+    },
+    {
+     "en": "At fifty times, fifty eight thousand eight hundred. At one hundred times, fifty nine thousand four hundred. One percent. Bitcoin moves that much in an hour.",
+     "fa": "با اهرم پنجاه، ۵۸ هزار و ۸۰۰؛ با اهرم صد، ۵۹ هزار و ۴۰۰؛ یک درصد. بیت‌کوین در یک ساعت این‌قدر حرکت می‌کند."
+    },
+    {
+     "en": "Real exchanges liquidate a little earlier than this, because of fees and a small maintenance margin. So treat these numbers as the best case.",
+     "fa": "صرافی‌های واقعی کمی زودتر از این لیکوئید می‌کنند، به خاطر کارمزد و یک مارجین نگهداری کوچک؛ پس این عددها را بهترین حالت حساب کن."
+    }
+   ]
+  },
+  {
+   "type": "outro",
+   "chapter": "Next part",
+   "next": "Part 2: liquidation vs your stop",
+   "lines": [
+    {
+     "en": "In part two: the golden rule. Where your liquidation must sit compared to your stop, for longs and shorts.",
+     "fa": "در قسمت دوم: قانون طلایی؛ اینکه قیمت لیکوئید نسبت به استاپت کجا باید باشد، برای لانگ و شورت."
+    },
+    {
+     "en": "This is education, not financial advice.",
+     "fa": "این آموزش است، نه توصیهٔ مالی."
+    }
+   ]
+  }
+ ]
+}

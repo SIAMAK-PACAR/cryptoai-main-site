@@ -1,0 +1,241 @@
+{
+ "id": "ep16c",
+ "number": 16,
+ "level": "RISK",
+ "part": "3/3",
+ "title": "Leverage & liquidation (part 3)",
+ "subtitle": "Mistakes and practice",
+ "yt_title": "Leverage Mistakes + See Your Liquidation Line (Part 3/3) | Lesson 16 | اشتباه‌های اهرم",
+ "summary_en": "Lesson 16 of the CryptoAI Academy course: leverage, isolated margin and liquidation price. What leverage really is (position = margin × leverage), isolated vs cross margin, how to estimate the liquidation price for a long and a short, a table from 5x to 100x, why your liquidation must sit far beyond your stop, why leverage never changes your risk when the size comes from the stop, the common mistakes, and how to read the liquidation line in the CryptoAI practice app.",
+ "summary_fa": "درس شانزدهم دورهٔ آکادمی CryptoAI: اهرم، مارجین Isolated و قیمت لیکوئید. اهرم واقعاً چیست (پوزیشن = مارجین × اهرم)، مارجین Isolated در برابر Cross، تخمین قیمت لیکوئید برای لانگ و شورت، جدول اهرم ۵ تا ۱۰۰، چرا قیمت لیکوئید باید خیلی دورتر از استاپ باشد، چرا وقتی حجم از استاپ می‌آید اهرم ریسک را عوض نمی‌کند، اشتباه‌های رایج، و خواندن خط لیکوئید در اپ تمرینی CryptoAI.",
+ "thumb": {
+  "lines": [
+   "LIQUIDATION",
+   "PRICE · 3/3"
+  ],
+  "fa": "اهرم و قیمت لیکوئید",
+  "icon": "shield",
+  "color": "dn"
+ },
+ "short_scenes": [
+  1
+ ],
+ "short_hook": "3 leverage mistakes that liquidate beginners",
+ "short_hook_fa": "۳ اشتباه اهرمی که تازه‌کارها را لیکوئید می‌کند",
+ "scenes": [
+  {
+   "type": "title",
+   "chapter": "Hook",
+   "lines": [
+    {
+     "en": "Part three. You now know where liquidation sits. Let's look at how people still walk straight into it.",
+     "fa": "قسمت سوم: حالا می‌دانی لیکوئید کجاست. ببینیم آدم‌ها چطور باز هم مستقیم به آن می‌خورند."
+    },
+    {
+     "en": "And then, let's find it on a real chart in the practice app.",
+     "fa": "و بعد آن را روی یک نمودار واقعی در اپ تمرینی پیدا کنیم."
+    }
+   ]
+  },
+  {
+   "type": "warning",
+   "chapter": "Mistakes",
+   "heading": "3 leverage mistakes",
+   "items": [
+    "Choosing leverage first, then the size",
+    "Adding margin to 'save' a losing trade",
+    "Using cross margin to avoid liquidation"
+   ],
+   "lines": [
+    {
+     "en": "Three common leverage mistakes.",
+     "fa": "سه اشتباه رایج اهرمی."
+    },
+    {
+     "en": "One. Choosing the leverage first, twenty times sounds exciting, and then picking a size. The order is always stop, then size, then the smallest leverage that fits.",
+     "fa": "یک: اول اهرم را انتخاب کردن، مثلاً بیست چون هیجان‌انگیز است، و بعد حجم را. ترتیب درست همیشه این است: استاپ، بعد حجم، بعد کمترین اهرمی که جا شود."
+    },
+    {
+     "en": "Two. Adding margin to save a losing trade, so it doesn't get liquidated. That is averaging down in disguise, pattern four from lesson fourteen.",
+     "fa": "دو: اضافه کردن مارجین برای نجات معاملهٔ ضررده تا لیکوئید نشود. این همان میانگین کم کردن در لباس مبدل است، الگوی چهارم درس چهارده."
+    },
+    {
+     "en": "Three. Switching to cross margin to push liquidation further away. You just put your whole account behind one bad trade.",
+     "fa": "سه: رفتن به مارجین Cross تا لیکوئید دورتر شود. با این کار کل حسابت را پشت یک معاملهٔ بد گذاشتی."
+    }
+   ]
+  },
+  {
+   "type": "points",
+   "chapter": "The safe order",
+   "heading": "The safe order, every trade",
+   "items": [
+    [
+     "1. Stop from the chart",
+     "Below support / above resistance",
+     "dn"
+    ],
+    [
+     "2. Size from the stop",
+     "1% risk ÷ stop distance",
+     "acc"
+    ],
+    [
+     "3. Smallest leverage that fits",
+     "Max 5x, isolated · liquidation far beyond the stop",
+     "up"
+    ]
+   ],
+   "lines": [
+    {
+     "en": "So here is the safe order, for every single trade.",
+     "fa": "پس ترتیب امن، برای تک‌تک معامله‌ها:"
+    },
+    {
+     "en": "One. Find the stop on the chart, below support for a long, above resistance for a short.",
+     "fa": "یک: استاپ را روی نمودار پیدا کن؛ زیر حمایت برای لانگ، بالای مقاومت برای شورت."
+    },
+    {
+     "en": "Two. Calculate the size from the stop, so a stop out costs one percent.",
+     "fa": "دو: حجم را از روی استاپ حساب کن، طوری که خوردن استاپ یک درصد هزینه داشته باشد."
+    },
+    {
+     "en": "Three. Choose the smallest leverage that lets you open that size. Five times at most, isolated. Then check that the liquidation price is far beyond your stop.",
+     "fa": "سه: کمترین اهرمی را انتخاب کن که اجازه بدهد آن حجم را باز کنی؛ حداکثر پنج، Isolated. بعد چک کن قیمت لیکوئید خیلی دورتر از استاپت باشد."
+    }
+   ]
+  },
+  {
+   "type": "points",
+   "chapter": "Practice in the app",
+   "heading": "Practice: find your liquidation line",
+   "items": [
+    [
+     "Open a 5x isolated long",
+     "The app draws entry, stop and liquidation",
+     "blue"
+    ],
+    [
+     "Switch to 20x, same size",
+     "Watch the liquidation line jump closer",
+     "dn"
+    ],
+    [
+     "Write both prices in your journal",
+     "Stop vs liquidation distance",
+     "acc"
+    ]
+   ],
+   "lines": [
+    {
+     "en": "Your practice task.",
+     "fa": "تمرین تو."
+    },
+    {
+     "en": "In the practice app, prepare a long at five times leverage, isolated, with a stop. On the chart you will see lines for the entry, your stop and the liquidation price.",
+     "fa": "در اپ تمرینی یک لانگ با اهرم پنج، Isolated و با استاپ آماده کن. روی نمودار خط ورود، استاپ و قیمت لیکوئید را می‌بینی."
+    },
+    {
+     "en": "Now change only the leverage to twenty times, with the same size, and watch the liquidation line jump much closer to the price, maybe right next to your stop.",
+     "fa": "حالا فقط اهرم را به بیست تغییر بده، با همان حجم، و ببین خط لیکوئید چطور خیلی به قیمت نزدیک‌تر می‌پرد؛ شاید درست کنار استاپت."
+    },
+    {
+     "en": "Write both liquidation prices in your journal. Seeing it once on your own chart teaches more than any warning.",
+     "fa": "هر دو قیمت لیکوئید را در دفترچه‌ات بنویس. یک بار دیدنش روی نمودار خودت از هر هشداری بیشتر یاد می‌دهد."
+    }
+   ]
+  },
+  {
+   "type": "points",
+   "chapter": "The fixed rules",
+   "heading": "The 5 rules of this course",
+   "items": [
+    [
+     "1% max risk per trade",
+     "Size comes from the stop",
+     "acc"
+    ],
+    [
+     "No trade without a stop",
+     "The stop must come before liquidation",
+     "dn"
+    ],
+    [
+     "Max 5x, isolated only",
+     "Liquidation about 20% away",
+     "purp"
+    ],
+    [
+     "Practice app first",
+     "Watch the liquidation line there",
+     "blue"
+    ]
+   ],
+   "lines": [
+    {
+     "en": "And today's lesson is the reason behind rule number three.",
+     "fa": "و درس امروز دلیل قانون شمارهٔ سه است."
+    },
+    {
+     "en": "One percent risk per trade, sized from the stop. And the stop always sits before the liquidation price.",
+     "fa": "ریسک یک درصد در هر معامله، با حجم از روی استاپ. و استاپ همیشه قبل از قیمت لیکوئید قرار دارد."
+    },
+    {
+     "en": "Five times leverage at most, isolated only, which keeps liquidation about twenty percent away. Practice app first, and remember, this is education, not signals.",
+     "fa": "حداکثر اهرم پنج، فقط Isolated، که لیکوئید را حدود بیست درصد دور نگه می‌دارد. اول اپ تمرینی، و یادت باشد این آموزش است، نه سیگنال."
+    }
+   ]
+  },
+  {
+   "type": "points",
+   "chapter": "Recap",
+   "heading": "Recap",
+   "items": [
+    [
+     "Position = margin × leverage",
+     "P&L on the full position",
+     "acc"
+    ],
+    [
+     "Long liq ≈ entry × (1 − 1/lev)",
+     "Short liq ≈ entry × (1 + 1/lev)",
+     "dn"
+    ],
+    [
+     "Stop first, liquidation far beyond",
+     "Max 5x, isolated",
+     "up"
+    ]
+   ],
+   "lines": [
+    {
+     "en": "Quick recap of lesson sixteen.",
+     "fa": "جمع‌بندی سریع درس شانزدهم:"
+    },
+    {
+     "en": "Leverage multiplies your position, and profit and loss come from the full position. Isolated caps the damage to one trade.",
+     "fa": "اهرم پوزیشنت را چند برابر می‌کند و سود و ضرر از کل پوزیشن می‌آید. Isolated آسیب را به یک معامله محدود می‌کند."
+    },
+    {
+     "en": "For a long, liquidation is about entry times one minus one over leverage. For a short, one plus. Your stop always comes first, with liquidation far beyond it.",
+     "fa": "برای لانگ، لیکوئید تقریباً ورود ضرب در یک منهای یک تقسیم بر اهرم است؛ برای شورت، یک به‌اضافه. استاپ تو همیشه اول است و لیکوئید خیلی دورتر از آن."
+    }
+   ]
+  },
+  {
+   "type": "outro",
+   "chapter": "Next lesson",
+   "next": "Lesson 17: Daily & weekly loss limits",
+   "lines": [
+    {
+     "en": "Next lesson: daily and weekly loss limits. The circuit breaker that stops one bad day from turning into a bad month.",
+     "fa": "درس بعد: حد ضرر روزانه و هفتگی؛ فیوزی که نمی‌گذارد یک روز بد به یک ماه بد تبدیل شود."
+    },
+    {
+     "en": "Free lessons and live top trader alerts are on our Telegram, and the practice app is on our website. Links in the description. This is education, not financial advice.",
+     "fa": "درس‌های رایگان و هشدار زندهٔ تریدرهای برتر در تلگرام ماست و اپ تمرینی روی سایت ما؛ لینک‌ها در توضیحات. این آموزش است، نه توصیهٔ مالی."
+    }
+   ]
+  }
+ ]
+}

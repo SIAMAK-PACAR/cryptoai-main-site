@@ -1,0 +1,199 @@
+{
+ "id": "ep16b",
+ "number": 16,
+ "level": "RISK",
+ "part": "2/3",
+ "title": "Leverage & liquidation (part 2)",
+ "subtitle": "Liquidation vs your stop",
+ "yt_title": "Your Stop Must Come Before Liquidation (Part 2/3) | Lesson 16 | استاپ قبل از لیکوئید",
+ "summary_en": "Lesson 16 of the CryptoAI Academy course: leverage, isolated margin and liquidation price. What leverage really is (position = margin × leverage), isolated vs cross margin, how to estimate the liquidation price for a long and a short, a table from 5x to 100x, why your liquidation must sit far beyond your stop, why leverage never changes your risk when the size comes from the stop, the common mistakes, and how to read the liquidation line in the CryptoAI practice app.",
+ "summary_fa": "درس شانزدهم دورهٔ آکادمی CryptoAI: اهرم، مارجین Isolated و قیمت لیکوئید. اهرم واقعاً چیست (پوزیشن = مارجین × اهرم)، مارجین Isolated در برابر Cross، تخمین قیمت لیکوئید برای لانگ و شورت، جدول اهرم ۵ تا ۱۰۰، چرا قیمت لیکوئید باید خیلی دورتر از استاپ باشد، چرا وقتی حجم از استاپ می‌آید اهرم ریسک را عوض نمی‌کند، اشتباه‌های رایج، و خواندن خط لیکوئید در اپ تمرینی CryptoAI.",
+ "thumb": {
+  "lines": [
+   "LIQUIDATION",
+   "PRICE · 2/3"
+  ],
+  "fa": "اهرم و قیمت لیکوئید",
+  "icon": "shield",
+  "color": "dn"
+ },
+ "short_scenes": [
+  1
+ ],
+ "short_hook": "Your stop or liquidation: which comes first?",
+ "short_hook_fa": "اول استاپت می‌خورد یا لیکوئید می‌شوی؟",
+ "scenes": [
+  {
+   "type": "title",
+   "chapter": "Hook",
+   "lines": [
+    {
+     "en": "Part two. Your stop is the exit you chose. Liquidation is the exit the exchange chooses for you.",
+     "fa": "قسمت دوم: استاپ خروجی است که خودت انتخاب کردی؛ لیکوئید خروجی است که صرافی برایت انتخاب می‌کند."
+    },
+    {
+     "en": "The golden rule is simple. Your stop must always be hit first, and by a wide margin.",
+     "fa": "قانون طلایی ساده است: همیشه اول باید استاپت بخورد، آن هم با فاصلهٔ زیاد."
+    }
+   ]
+  },
+  {
+   "type": "ladder",
+   "chapter": "5x vs 50x",
+   "heading": "Same stop, two leverages",
+   "range": [
+    46000,
+    62000
+   ],
+   "price": 60000,
+   "moves": [
+    {
+     "line": 3,
+     "to": 58600,
+     "dur": 2.0,
+     "delay": 0.3
+    }
+   ],
+   "levels": [
+    {
+     "line": 0,
+     "price": 60000,
+     "label": "▲ Long entry",
+     "color": "up"
+    },
+    {
+     "line": 1,
+     "price": 58800,
+     "label": "Stop −2% (also 50x liquidation!)",
+     "color": "dn"
+    },
+    {
+     "line": 2,
+     "price": 48000,
+     "label": "5x liquidation −20%",
+     "color": "acc"
+    }
+   ],
+   "notes": [
+    {
+     "line": 3,
+     "text": "At 50x the stop and the liquidation are the same price",
+     "color": "dn",
+     "y": 250
+    }
+   ],
+   "lines": [
+    {
+     "en": "A long at sixty thousand, with a stop two percent below, at fifty eight thousand eight hundred.",
+     "fa": "یک لانگ روی ۶۰ هزار، با استاپ دو درصد پایین‌تر، روی ۵۸ هزار و ۸۰۰."
+    },
+    {
+     "en": "At fifty times leverage, the liquidation price is also around fifty eight thousand eight hundred. Your stop and the liquidation are in the same place. In practice, liquidation often comes first.",
+     "fa": "با اهرم پنجاه، قیمت لیکوئید هم حدود ۵۸ هزار و ۸۰۰ است؛ استاپ و لیکوئید یک جا هستند و در عمل اغلب اول لیکوئید می‌شوی."
+    },
+    {
+     "en": "At five times leverage, liquidation is down at forty eight thousand. Ten times further than the stop.",
+     "fa": "با اهرم پنج، لیکوئید پایین، روی ۴۸ هزار است؛ ده برابر دورتر از استاپ."
+    },
+    {
+     "en": "Price dips to the stop. With five times you lose your planned one R. With fifty times you lose the whole margin, plus a liquidation fee.",
+     "fa": "قیمت تا استاپ پایین می‌آید. با اهرم پنج همان یک R برنامه‌ریزی‌شده را می‌دهی؛ با اهرم پنجاه کل مارجین را، به‌اضافهٔ کارمزد لیکوئید."
+    }
+   ]
+  },
+  {
+   "type": "number",
+   "chapter": "The short side",
+   "heading": "▼ Short: liquidation is ABOVE you",
+   "big": "60,000 → 72,000",
+   "caption": "Short at 60,000 with 5x isolated · liquidation ≈ entry × (1 + 1/5)",
+   "tag": "SHORT LIQUIDATION",
+   "big_color": "dn",
+   "pill2": "STOP ABOVE ENTRY, LIQUIDATION FAR ABOVE THE STOP",
+   "pill2_color": "acc",
+   "big_size": 92,
+   "lines": [
+    {
+     "en": "For a short, everything flips. Liquidation is above your entry.",
+     "fa": "برای شورت همه‌چیز برعکس است: قیمت لیکوئید بالای ورود توست."
+    },
+    {
+     "en": "The formula is entry times one plus one divided by the leverage.",
+     "fa": "فرمولش ورود ضرب در یک به‌اضافهٔ یک تقسیم بر اهرم است."
+    },
+    {
+     "en": "Short at sixty thousand with five times leverage. Liquidation around seventy two thousand. Your stop sits above the entry, maybe at sixty one thousand two hundred, far below that liquidation.",
+     "fa": "شورت روی ۶۰ هزار با اهرم پنج: لیکوئید حدود ۷۲ هزار. استاپ تو بالای ورود است، مثلاً روی ۶۱ هزار و ۲۰۰، خیلی پایین‌تر از آن لیکوئید."
+    },
+    {
+     "en": "Shorts can get squeezed upward very fast, so that distance matters even more.",
+     "fa": "شورت‌ها ممکن است خیلی سریع به بالا فشرده شوند؛ پس این فاصله حتی مهم‌تر است."
+    }
+   ]
+  },
+  {
+   "type": "compare",
+   "chapter": "Leverage doesn't change risk",
+   "heading": "Size from the stop: leverage only changes margin",
+   "columns": [
+    {
+     "title": "1x · margin $5,000",
+     "color": "up",
+     "bullets": [
+      "Position $5,000",
+      "Stop −2% = −$100",
+      "No liquidation risk"
+     ]
+    },
+    {
+     "title": "5x · margin $1,000",
+     "color": "acc",
+     "bullets": [
+      "Position $5,000",
+      "Stop −2% = −$100",
+      "Liquidation about −20%"
+     ]
+    }
+   ],
+   "column_lines": [
+    1,
+    2
+   ],
+   "verdict_line": 3,
+   "verdict": "Same position, same risk: leverage only frees margin",
+   "lines": [
+    {
+     "en": "Here is the most important idea of this lesson.",
+     "fa": "این مهم‌ترین ایدهٔ این درس است."
+    },
+    {
+     "en": "If you size from the stop, like lesson seven, leverage does not change your risk at all. A five thousand dollar position with a two percent stop loses one hundred dollars if the stop hits.",
+     "fa": "اگر حجم را از روی استاپ حساب کنی، مثل درس هفتم، اهرم اصلاً ریسکت را عوض نمی‌کند. پوزیشن پنج هزار دلاری با استاپ دو درصد، اگر استاپ بخورد صد دلار ضرر می‌دهد."
+    },
+    {
+     "en": "With no leverage, it locks five thousand dollars of margin. With five times, only one thousand. Same position, same one hundred dollar risk.",
+     "fa": "بدون اهرم، پنج هزار دلار مارجین قفل می‌کند؛ با اهرم پنج فقط هزار دلار. همان پوزیشن، همان صد دلار ریسک."
+    },
+    {
+     "en": "Leverage is a tool to free up margin. It is not a tool to take bigger trades.",
+     "fa": "اهرم ابزاری برای آزاد کردن مارجین است، نه ابزاری برای گرفتن معامله‌های بزرگ‌تر."
+    }
+   ]
+  },
+  {
+   "type": "outro",
+   "chapter": "Next part",
+   "next": "Part 3: mistakes & practice",
+   "lines": [
+    {
+     "en": "In part three: the leverage mistakes, and how to read the liquidation line in the practice app.",
+     "fa": "در قسمت سوم: اشتباه‌های اهرم، و خواندن خط لیکوئید در اپ تمرینی."
+    },
+    {
+     "en": "This is education, not financial advice.",
+     "fa": "این آموزش است، نه توصیهٔ مالی."
+    }
+   ]
+  }
+ ]
+}
