@@ -1,0 +1,203 @@
+{
+ "id": "ep17a",
+ "number": 17,
+ "level": "RISK",
+ "part": "1/3",
+ "title": "Daily & weekly loss limits (part 1)",
+ "subtitle": "Why you need a circuit breaker",
+ "yt_title": "Daily Loss Limit: The Rule That Saves Accounts (Part 1/3) | Lesson 17 | حد ضرر روزانه",
+ "summary_en": "Lesson 17 of the CryptoAI Academy course: daily and weekly loss limits. Why one bad day can wipe out a good month, how losing streaks happen even with a winning strategy, the three circuit breakers (daily −2R, weekly −5R, monthly −10% drawdown), a maximum number of trades per day, what to do the moment a limit is hit, the common mistakes, and how to track your limits in the CryptoAI practice app and journal.",
+ "summary_fa": "درس هفدهم دورهٔ آکادمی CryptoAI: حد ضرر روزانه و هفتگی. چرا یک روز بد می‌تواند یک ماه خوب را پاک کند، چرا حتی با استراتژی برنده رشتهٔ ضرر پیش می‌آید، سه فیوز (روزانه منفی ۲R، هفتگی منفی ۵R، ماهانه افت ۱۰٪)، سقف تعداد معامله در روز، کاری که باید لحظهٔ رسیدن به حد انجام دهی، اشتباه‌های رایج، و ثبت این حدها در اپ تمرینی CryptoAI و دفترچه.",
+ "thumb": {
+  "lines": [
+   "LOSS LIMITS",
+   "DAY & WEEK · 1/3"
+  ],
+  "fa": "حد ضرر روزانه و هفتگی",
+  "icon": "shield",
+  "color": "dn"
+ },
+ "short_scenes": [
+  2
+ ],
+ "short_hook": "5 losses in a row: it WILL happen",
+ "short_hook_fa": "پنج ضرر پشت سر هم: حتماً پیش می‌آید",
+ "scenes": [
+  {
+   "type": "title",
+   "chapter": "Hook",
+   "lines": [
+    {
+     "en": "Most accounts are not destroyed by one big trade. They are destroyed by one bad day.",
+     "fa": "بیشتر حساب‌ها با یک معاملهٔ بزرگ نابود نمی‌شوند؛ با یک روز بد نابود می‌شوند."
+    },
+    {
+     "en": "Two losses. Then a third trade to win it back. Then a fourth, bigger. By the evening, a month of profit is gone.",
+     "fa": "دو ضرر. بعد معاملهٔ سوم برای جبران. بعد چهارمی، بزرگ‌تر. تا شب، سود یک ماه رفته."
+    },
+    {
+     "en": "Lesson seventeen, in three parts. Daily and weekly loss limits. The circuit breaker that stops one bad day from turning into a bad month.",
+     "fa": "درس هفدهم، در سه قسمت: حد ضرر روزانه و هفتگی؛ فیوزی که نمی‌گذارد یک روز بد به یک ماه بد تبدیل شود."
+    }
+   ]
+  },
+  {
+   "type": "points",
+   "chapter": "Why limits",
+   "heading": "What a loss limit is",
+   "items": [
+    [
+     "A hard stop for the whole day",
+     "Not per trade: for your account",
+     "dn"
+    ],
+    [
+     "Decided before the session",
+     "Never changed in the middle of it",
+     "acc"
+    ],
+    [
+     "Like a fuse in your house",
+     "It trips before the fire starts",
+     "up"
+    ]
+   ],
+   "lines": [
+    {
+     "en": "In lesson five you learned the stop loss. It protects one trade.",
+     "fa": "در درس پنج استاپ‌لاس را یاد گرفتی؛ از یک معامله محافظت می‌کند."
+    },
+    {
+     "en": "A loss limit is a stop loss for the whole day, or the whole week. When you lose a certain amount, you stop trading. No exceptions.",
+     "fa": "حد ضرر یک استاپ‌لاس برای کل روز یا کل هفته است. وقتی مقدار مشخصی ضرر کردی، معامله را متوقف می‌کنی. بدون استثنا."
+    },
+    {
+     "en": "You decide the number before the session starts, when you are calm. And you never change it in the middle of a session, when you are not.",
+     "fa": "عددش را قبل از شروع جلسه تعیین می‌کنی، وقتی آرامی؛ و هیچ‌وقت وسط جلسه، وقتی آرام نیستی، عوضش نمی‌کنی."
+    },
+    {
+     "en": "Think of the fuse in your house. It does not wait for the fire. It trips early, so a small problem stays small.",
+     "fa": "به فیوز خانه‌ات فکر کن. منتظر آتش نمی‌ماند؛ زود قطع می‌شود تا یک مشکل کوچک، کوچک بماند."
+    }
+   ]
+  },
+  {
+   "type": "number",
+   "chapter": "Losing streaks",
+   "heading": "Losing streaks are normal",
+   "big": "5 losses in a row",
+   "caption": "With a 50% win rate, a streak of 5+ losses is very likely somewhere in 100 trades",
+   "tag": "STREAKS",
+   "big_color": "dn",
+   "pill2": "A GOOD STRATEGY STILL HAS BAD DAYS",
+   "pill2_color": "acc",
+   "big_size": 88,
+   "lines": [
+    {
+     "en": "Here is something most beginners don't believe. Even a winning strategy has long losing streaks.",
+     "fa": "چیزی که بیشتر تازه‌کارها باور نمی‌کنند: حتی یک استراتژی برنده هم رشته‌های طولانی ضرر دارد."
+    },
+    {
+     "en": "With a fifty percent win rate, the chance of five losses in a row starting at any given trade is about three percent. Small.",
+     "fa": "با نرخ برد پنجاه درصد، احتمال اینکه از یک معاملهٔ مشخص پنج ضرر پشت سر هم بیاید حدود سه درصد است؛ کم."
+    },
+    {
+     "en": "But over one hundred trades, you get one hundred chances. A streak of five or more losses somewhere in those hundred trades is more likely than not.",
+     "fa": "ولی در صد معامله، صد بار شانس داری. اینکه جایی در این صد معامله پنج ضرر یا بیشتر پشت سر هم بیاید، احتمالش از نیامدنش بیشتر است."
+    },
+    {
+     "en": "So the question is not if a bad streak comes. It is how much it costs you when it comes. That is exactly what a loss limit decides.",
+     "fa": "پس سؤال این نیست که رشتهٔ بد می‌آید یا نه؛ سؤال این است که وقتی آمد چقدر برایت هزینه دارد. حد ضرر دقیقاً همین را تعیین می‌کند."
+    }
+   ]
+  },
+  {
+   "type": "compare",
+   "chapter": "Two traders",
+   "heading": "Same bad day, two traders",
+   "columns": [
+    {
+     "title": "With a daily limit",
+     "color": "up",
+     "bullets": [
+      "Loss, loss → stops at −2R",
+      "Day ends −2%",
+      "Next day: calm, same size"
+     ]
+    },
+    {
+     "title": "No limit",
+     "color": "dn",
+     "bullets": [
+      "!Loss, loss → 'win it back'",
+      "!Bigger size, no plan → −8%",
+      "!Next day: angry, even bigger"
+     ]
+    }
+   ],
+   "column_lines": [
+    1,
+    2
+   ],
+   "verdict_line": 3,
+   "verdict": "The limit turns a disaster into a normal bad day",
+   "lines": [
+    {
+     "en": "Let's compare two traders on the same bad day.",
+     "fa": "دو تریدر را در یک روز بد مقایسه کنیم."
+    },
+    {
+     "en": "Trader one has a daily limit of two R. Two losses in a row, the limit is hit, the platform is closed. The day ends at minus two percent. Tomorrow, calm, same size.",
+     "fa": "تریدر اول حد روزانهٔ دو R دارد. دو ضرر پشت سر هم، حد خورده، پلتفرم بسته. روز با منفی دو درصد تمام می‌شود. فردا، آرام، با همان حجم."
+    },
+    {
+     "en": "Trader two has no limit. Two losses, then a trade to win it back, bigger, without a plan. Then another. The day ends at minus eight percent, and tomorrow starts angry.",
+     "fa": "تریدر دوم حدی ندارد. دو ضرر، بعد یک معامله برای جبران، بزرگ‌تر، بی‌برنامه. بعد یکی دیگر. روز با منفی هشت درصد تمام می‌شود و فردا با عصبانیت شروع می‌شود."
+    },
+    {
+     "en": "Same market, same strategy. The only difference is the circuit breaker. It turns a disaster into a normal bad day.",
+     "fa": "همان بازار، همان استراتژی. تنها فرق فیوز است؛ یک فاجعه را به یک روز بد معمولی تبدیل می‌کند."
+    }
+   ]
+  },
+  {
+   "type": "warning",
+   "chapter": "Revenge trading",
+   "heading": "Why the third trade is the dangerous one",
+   "items": [
+    "After 2 losses, your judgment is worse",
+    "You want the money back, not a good setup",
+    "Pattern 2 from lesson 14: revenge trading"
+   ],
+   "lines": [
+    {
+     "en": "Why stop after two losses, and not after five?",
+     "fa": "چرا بعد از دو ضرر بایستیم، نه بعد از پنج؟"
+    },
+    {
+     "en": "Because after two losses, your judgment is already worse. You are not looking for a good setup anymore. You are looking for your money back.",
+     "fa": "چون بعد از دو ضرر، قضاوتت همین حالا بدتر شده. دیگر دنبال یک موقعیت خوب نیستی؛ دنبال پس گرفتن پولت هستی."
+    },
+    {
+     "en": "That is revenge trading, pattern two from lesson fourteen. The daily limit is what stops it automatically, before your emotions get a vote.",
+     "fa": "این همان معاملهٔ انتقامی است، الگوی دوم درس چهارده. حد روزانه است که خودکار جلویش را می‌گیرد، قبل از اینکه احساساتت رأی بدهند."
+    }
+   ]
+  },
+  {
+   "type": "outro",
+   "chapter": "Next part",
+   "next": "Part 2: the three circuit breakers",
+   "lines": [
+    {
+     "en": "In part two: the exact numbers. The daily, weekly and monthly circuit breakers, and a maximum number of trades per day.",
+     "fa": "در قسمت دوم: عددهای دقیق؛ فیوز روزانه، هفتگی و ماهانه، و سقف تعداد معامله در روز."
+    },
+    {
+     "en": "This is education, not financial advice.",
+     "fa": "این آموزش است، نه توصیهٔ مالی."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,236 @@
+{
+ "id": "ep17b",
+ "number": 17,
+ "level": "RISK",
+ "part": "2/3",
+ "title": "Daily & weekly loss limits (part 2)",
+ "subtitle": "The three circuit breakers",
+ "yt_title": "The 3 Circuit Breakers: −2R Day, −5R Week, −10% Month (Part 2/3) | Lesson 17 | سه فیوز",
+ "summary_en": "Lesson 17 of the CryptoAI Academy course: daily and weekly loss limits. Why one bad day can wipe out a good month, how losing streaks happen even with a winning strategy, the three circuit breakers (daily −2R, weekly −5R, monthly −10% drawdown), a maximum number of trades per day, what to do the moment a limit is hit, the common mistakes, and how to track your limits in the CryptoAI practice app and journal.",
+ "summary_fa": "درس هفدهم دورهٔ آکادمی CryptoAI: حد ضرر روزانه و هفتگی. چرا یک روز بد می‌تواند یک ماه خوب را پاک کند، چرا حتی با استراتژی برنده رشتهٔ ضرر پیش می‌آید، سه فیوز (روزانه منفی ۲R، هفتگی منفی ۵R، ماهانه افت ۱۰٪)، سقف تعداد معامله در روز، کاری که باید لحظهٔ رسیدن به حد انجام دهی، اشتباه‌های رایج، و ثبت این حدها در اپ تمرینی CryptoAI و دفترچه.",
+ "thumb": {
+  "lines": [
+   "LOSS LIMITS",
+   "DAY & WEEK · 2/3"
+  ],
+  "fa": "حد ضرر روزانه و هفتگی",
+  "icon": "shield",
+  "color": "dn"
+ },
+ "short_scenes": [
+  1
+ ],
+ "short_hook": "3 numbers that stop your account from blowing up",
+ "short_hook_fa": "۳ عدد که نمی‌گذارد حسابت بسوزد",
+ "scenes": [
+  {
+   "type": "title",
+   "chapter": "Hook",
+   "lines": [
+    {
+     "en": "Part two. Three numbers. Write them down before your next session.",
+     "fa": "قسمت دوم. سه عدد. قبل از جلسهٔ بعدی‌ات یادداشتشان کن."
+    },
+    {
+     "en": "Together they make sure that no day, no week and no month can ever blow up your account.",
+     "fa": "این سه با هم مطمئن می‌شوند که هیچ روز، هیچ هفته و هیچ ماهی نتواند حسابت را بسوزاند."
+    }
+   ]
+  },
+  {
+   "type": "points",
+   "chapter": "The three limits",
+   "heading": "The 3 circuit breakers",
+   "items": [
+    [
+     "Daily: −2R",
+     "2 full losses → done for today",
+     "acc"
+    ],
+    [
+     "Weekly: −5R",
+     "Done until Monday",
+     "dn"
+    ],
+    [
+     "Monthly: −10% drawdown",
+     "Stop, go back to the practice app",
+     "purp"
+    ]
+   ],
+   "lines": [
+    {
+     "en": "Circuit breaker one. The daily limit. Minus two R. Two full losses, and you are done for today. With one percent risk, that is two percent of the account.",
+     "fa": "فیوز اول: حد روزانه، منفی دو R. دو ضرر کامل، و کار امروز تمام است. با ریسک یک درصد، یعنی دو درصد حساب."
+    },
+    {
+     "en": "Circuit breaker two. The weekly limit. Minus five R. If the week adds up to minus five, you stop until Monday, even if it is only Wednesday.",
+     "fa": "فیوز دوم: حد هفتگی، منفی پنج R. اگر جمع هفته به منفی پنج رسید، تا دوشنبه متوقف می‌شوی، حتی اگر تازه چهارشنبه باشد."
+    },
+    {
+     "en": "Circuit breaker three. The monthly limit. A ten percent drawdown from your peak. That is also the pass mark of this course: max drawdown under ten percent.",
+     "fa": "فیوز سوم: حد ماهانه، ده درصد افت از سقف حساب. این همان معیار قبولی این دوره است: حداکثر افت زیر ده درصد."
+    },
+    {
+     "en": "If you hit the monthly limit with real money, you stop real trading and go back to the practice app until your journal shows what went wrong.",
+     "fa": "اگر با پول واقعی به حد ماهانه رسیدی، معاملهٔ واقعی را متوقف می‌کنی و به اپ تمرینی برمی‌گردی تا دفترچه‌ات نشان دهد چه چیزی اشتباه بود."
+    }
+   ]
+  },
+  {
+   "type": "ladder",
+   "chapter": "On the account",
+   "heading": "Your account with the three limits",
+   "range": [
+    8800,
+    10600
+   ],
+   "price": 10000,
+   "moves": [
+    {
+     "line": 3,
+     "to": 9800,
+     "dur": 2.0,
+     "delay": 0.3
+    }
+   ],
+   "levels": [
+    {
+     "line": 0,
+     "price": 10000,
+     "label": "Start of week 10,000",
+     "color": "up"
+    },
+    {
+     "line": 1,
+     "price": 9800,
+     "label": "Daily limit −2R (−200)",
+     "color": "acc"
+    },
+    {
+     "line": 1,
+     "price": 9500,
+     "label": "Weekly limit −5R (−500)",
+     "color": "dn"
+    },
+    {
+     "line": 2,
+     "price": 9000,
+     "label": "Monthly limit −10% (−1,000)",
+     "color": "purp"
+    }
+   ],
+   "notes": [
+    {
+     "line": 3,
+     "text": "Daily limit hit: platform closed until tomorrow",
+     "color": "acc",
+     "y": 250
+    }
+   ],
+   "lines": [
+    {
+     "en": "Here is how it looks on a ten thousand dollar practice account, risking one hundred dollars per trade.",
+     "fa": "روی یک حساب تمرینی ده هزار دلاری، با ریسک صد دلار در هر معامله، این‌طور دیده می‌شود."
+    },
+    {
+     "en": "The daily limit sits at nine thousand eight hundred. The weekly limit at nine thousand five hundred.",
+     "fa": "حد روزانه روی ۹ هزار و ۸۰۰ است؛ حد هفتگی روی ۹ هزار و ۵۰۰."
+    },
+    {
+     "en": "And the monthly limit, ten percent, at nine thousand. That is the floor this account is never allowed to break.",
+     "fa": "و حد ماهانه، ده درصد، روی ۹ هزار؛ کفی که این حساب هرگز اجازهٔ شکستنش را ندارد."
+    },
+    {
+     "en": "Two losses today, the account touches nine thousand eight hundred, and the platform is closed until tomorrow. The damage is small and fully planned.",
+     "fa": "دو ضرر امروز، حساب به ۹ هزار و ۸۰۰ می‌رسد و پلتفرم تا فردا بسته می‌شود. آسیب کوچک و کاملاً برنامه‌ریزی‌شده است."
+    }
+   ]
+  },
+  {
+   "type": "number",
+   "chapter": "Max trades",
+   "heading": "Also: a maximum number of trades",
+   "big": "Max 3 trades a day",
+   "caption": "Even when you are winning: more trades = more fees and more tired decisions",
+   "tag": "OVERTRADING",
+   "big_color": "acc",
+   "pill2": "QUALITY SETUPS ONLY",
+   "pill2_color": "up",
+   "big_size": 88,
+   "lines": [
+    {
+     "en": "One more limit, and this one also applies on good days. A maximum number of trades per day.",
+     "fa": "یک حد دیگر، که در روزهای خوب هم اعمال می‌شود: سقف تعداد معامله در روز."
+    },
+    {
+     "en": "For a beginner, three trades a day is plenty. Every extra trade costs fees, as you saw in lesson twelve, and the later trades are usually the tired ones.",
+     "fa": "برای تازه‌کار، روزی سه معامله کافی است. هر معاملهٔ اضافه کارمزد دارد، همان‌طور که در درس دوازده دیدی، و معامله‌های آخر معمولاً همان خسته‌ها هستند."
+    },
+    {
+     "en": "Overtrading is pattern three from lesson fourteen. A maximum count forces you to wait for quality setups only.",
+     "fa": "معاملهٔ بیش از حد الگوی سوم درس چهارده است. سقف تعداد مجبورت می‌کند فقط منتظر موقعیت‌های باکیفیت بمانی."
+    },
+    {
+     "en": "Some traders add a profit cap too. After plus three R, they stop for the day, so a great day doesn't turn into overconfidence.",
+     "fa": "بعضی تریدرها سقف سود هم می‌گذارند: بعد از مثبت سه R برای آن روز می‌ایستند تا یک روز عالی به اعتمادبه‌نفس بیش از حد تبدیل نشود."
+    }
+   ]
+  },
+  {
+   "type": "points",
+   "chapter": "When the limit is hit",
+   "heading": "The moment a limit is hit",
+   "items": [
+    [
+     "Close the platform, not just the trade",
+     "Log out of the app",
+     "dn"
+    ],
+    [
+     "Write the day in your journal",
+     "Calm notes, in R",
+     "acc"
+    ],
+    [
+     "Do something else",
+     "Walk, gym, family: reset",
+     "up"
+    ]
+   ],
+   "lines": [
+    {
+     "en": "So what exactly do you do in the moment the limit is hit?",
+     "fa": "پس لحظه‌ای که حد خورد دقیقاً چه کار می‌کنی؟"
+    },
+    {
+     "en": "One. Close the platform, not just the trade. Log out. A chart left open is an invitation to one more trade.",
+     "fa": "یک: پلتفرم را ببند، نه فقط معامله را. خارج شو. نموداری که باز بماند دعوتی به یک معاملهٔ دیگر است."
+    },
+    {
+     "en": "Two. Write the day in your journal, in R, with calm notes. Was it bad luck, or did you break a rule?",
+     "fa": "دو: روز را با R و یادداشت‌های آرام در دفترچه بنویس. بدشانسی بود، یا یک قانون را شکستی؟"
+    },
+    {
+     "en": "Three. Do something completely different. A walk, the gym, time with family. Tomorrow you come back as a new trader, with the same size.",
+     "fa": "سه: کاری کاملاً متفاوت انجام بده؛ پیاده‌روی، باشگاه، وقت با خانواده. فردا با همان حجم، مثل یک تریدر تازه برمی‌گردی."
+    }
+   ]
+  },
+  {
+   "type": "outro",
+   "chapter": "Next part",
+   "next": "Part 3: mistakes & practice",
+   "lines": [
+    {
+     "en": "In part three: the mistakes people make with loss limits, and how to track all of this in the practice app and your journal.",
+     "fa": "در قسمت سوم: اشتباه‌هایی که آدم‌ها با حد ضرر می‌کنند، و ثبت همهٔ این‌ها در اپ تمرینی و دفترچه."
+    },
+    {
+     "en": "This is education, not financial advice.",
+     "fa": "این آموزش است، نه توصیهٔ مالی."
+    }
+   ]
+  }
+ ]
+}

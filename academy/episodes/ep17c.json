@@ -1,0 +1,262 @@
+{
+ "id": "ep17c",
+ "number": 17,
+ "level": "RISK",
+ "part": "3/3",
+ "title": "Daily & weekly loss limits (part 3)",
+ "subtitle": "Mistakes and practice",
+ "yt_title": "Loss Limit Mistakes + Practice Plan (Part 3/3) | Lesson 17 | اشتباه‌های حد ضرر",
+ "summary_en": "Lesson 17 of the CryptoAI Academy course: daily and weekly loss limits. Why one bad day can wipe out a good month, how losing streaks happen even with a winning strategy, the three circuit breakers (daily −2R, weekly −5R, monthly −10% drawdown), a maximum number of trades per day, what to do the moment a limit is hit, the common mistakes, and how to track your limits in the CryptoAI practice app and journal.",
+ "summary_fa": "درس هفدهم دورهٔ آکادمی CryptoAI: حد ضرر روزانه و هفتگی. چرا یک روز بد می‌تواند یک ماه خوب را پاک کند، چرا حتی با استراتژی برنده رشتهٔ ضرر پیش می‌آید، سه فیوز (روزانه منفی ۲R، هفتگی منفی ۵R، ماهانه افت ۱۰٪)، سقف تعداد معامله در روز، کاری که باید لحظهٔ رسیدن به حد انجام دهی، اشتباه‌های رایج، و ثبت این حدها در اپ تمرینی CryptoAI و دفترچه.",
+ "thumb": {
+  "lines": [
+   "LOSS LIMITS",
+   "DAY & WEEK · 3/3"
+  ],
+  "fa": "حد ضرر روزانه و هفتگی",
+  "icon": "shield",
+  "color": "dn"
+ },
+ "short_scenes": [
+  1
+ ],
+ "short_hook": "3 ways traders cheat their own loss limit",
+ "short_hook_fa": "۳ راهی که تریدرها حد ضرر خودشان را دور می‌زنند",
+ "scenes": [
+  {
+   "type": "title",
+   "chapter": "Hook",
+   "lines": [
+    {
+     "en": "Part three. Setting a loss limit is easy. Respecting it when you are angry is the hard part.",
+     "fa": "قسمت سوم. گذاشتن حد ضرر آسان است؛ رعایتش وقتی عصبانی هستی سخت است."
+    },
+    {
+     "en": "Let's look at how traders cheat their own limits, and then build the habit in the practice app.",
+     "fa": "ببینیم تریدرها چطور حد خودشان را دور می‌زنند، و بعد این عادت را در اپ تمرینی بسازیم."
+    }
+   ]
+  },
+  {
+   "type": "warning",
+   "chapter": "Mistakes",
+   "heading": "3 ways traders cheat their limit",
+   "items": [
+    "Moving the limit after it is hit",
+    "Switching to another coin or exchange",
+    "Making it back with bigger size tomorrow"
+   ],
+   "lines": [
+    {
+     "en": "Three common ways traders cheat their own loss limit.",
+     "fa": "سه راه رایج که تریدرها حد ضرر خودشان را دور می‌زنند."
+    },
+    {
+     "en": "One. Moving the limit. Minus two R becomes minus three, just this once. Then minus four. A limit you move is not a limit.",
+     "fa": "یک: جابه‌جا کردن حد. منفی دو R می‌شود منفی سه، فقط همین یک بار. بعد منفی چهار. حدی که جابه‌جا شود حد نیست."
+    },
+    {
+     "en": "Two. Switching markets. The Bitcoin limit is hit, so now it is Ethereum, or another exchange, or a meme coin. The limit is for you, not for one chart.",
+     "fa": "دو: عوض کردن بازار. حد بیت‌کوین خورد، پس حالا اتریوم، یا یک صرافی دیگر، یا یک میم‌کوین. حد برای خود توست، نه برای یک نمودار."
+    },
+    {
+     "en": "Three. Making it back tomorrow with a bigger size. That is just revenge trading, one day later. Tomorrow starts with the same one percent.",
+     "fa": "سه: جبران فردا با حجم بزرگ‌تر. این همان معاملهٔ انتقامی است، فقط یک روز دیرتر. فردا با همان یک درصد شروع می‌شود."
+    }
+   ]
+  },
+  {
+   "type": "compare",
+   "chapter": "Hard vs soft",
+   "heading": "Make the limit hard, not soft",
+   "columns": [
+    {
+     "title": "Soft limit",
+     "color": "dn",
+     "bullets": [
+      "!Only in your head",
+      "!Easy to move when angry",
+      "!Works on good days only"
+     ]
+    },
+    {
+     "title": "Hard limit",
+     "color": "up",
+     "bullets": [
+      "Written in the journal",
+      "Said out loud / told someone",
+      "Exchange tools: lower limits, cool-off"
+     ]
+    }
+   ],
+   "column_lines": [
+    1,
+    2
+   ],
+   "verdict_line": 3,
+   "verdict": "Decide when calm, enforce when emotional",
+   "lines": [
+    {
+     "en": "The fix is to make the limit hard, not soft.",
+     "fa": "راه حل این است که حد را سفت کنی، نه شل."
+    },
+    {
+     "en": "A soft limit lives only in your head. It is easy to move when you are angry, so it only works on days you don't need it.",
+     "fa": "حد شل فقط در ذهن توست. وقتی عصبانی هستی جابه‌جا کردنش آسان است؛ پس فقط روزهایی کار می‌کند که لازمش نداری."
+    },
+    {
+     "en": "A hard limit is written at the top of your journal page before the session. Some traders tell a friend. Many exchanges also offer cool-off or self-exclusion settings.",
+     "fa": "حد سفت قبل از جلسه بالای صفحهٔ دفترچه نوشته می‌شود. بعضی تریدرها به یک دوست می‌گویند. خیلی از صرافی‌ها هم تنظیمات وقفه یا محدودیت خودخواسته دارند."
+    },
+    {
+     "en": "The principle is simple. Decide when you are calm, and let the decision be enforced when you are emotional.",
+     "fa": "اصلش ساده است: وقتی آرامی تصمیم بگیر، و بگذار وقتی احساساتی هستی همان تصمیم اجرا شود."
+    }
+   ]
+  },
+  {
+   "type": "points",
+   "chapter": "Practice in the app",
+   "heading": "Practice: your limits in the app",
+   "items": [
+    [
+     "Write the 3 limits on page 1",
+     "−2R day · −5R week · −10% month",
+     "acc"
+    ],
+    [
+     "Add a 'day total R' column",
+     "Stop at −2R or 3 trades",
+     "blue"
+    ],
+    [
+     "Weekly review: limits hit?",
+     "Count them every Sunday",
+     "up"
+    ]
+   ],
+   "lines": [
+    {
+     "en": "Your practice task for this week.",
+     "fa": "تمرین این هفته."
+    },
+    {
+     "en": "On the first page of your journal, write the three limits. Minus two R per day, minus five R per week, minus ten percent per month. And a maximum of three trades a day.",
+     "fa": "در صفحهٔ اول دفترچه سه حد را بنویس: منفی دو R در روز، منفی پنج R در هفته، منفی ده درصد در ماه. و حداکثر سه معامله در روز."
+    },
+    {
+     "en": "Add a column for the day's total R. In the practice app, after each trade, update it. At minus two R, or after three trades, you stop for the day. Even in practice.",
+     "fa": "یک ستون برای جمع R روز اضافه کن. در اپ تمرینی بعد از هر معامله به‌روزش کن. در منفی دو R، یا بعد از سه معامله، برای آن روز تمام است. حتی در تمرین."
+    },
+    {
+     "en": "In your Sunday review from lesson thirteen, count how many times you hit a limit, and how many times you were tempted to break one.",
+     "fa": "در مرور یکشنبهٔ درس سیزده بشمار چند بار به حد رسیدی، و چند بار وسوسه شدی آن را بشکنی."
+    },
+    {
+     "en": "Keep going towards your one hundred practice trades. The pass mark needs max drawdown under ten percent, and these limits are how you get there.",
+     "fa": "به سمت صد معاملهٔ تمرینی ادامه بده. معیار قبولی افت زیر ده درصد است، و این حدها راه رسیدن به آن است."
+    }
+   ]
+  },
+  {
+   "type": "points",
+   "chapter": "The fixed rules",
+   "heading": "The 5 rules of this course",
+   "items": [
+    [
+     "1% max risk per trade",
+     "Daily limit: 2 losses = −2%",
+     "acc"
+    ],
+    [
+     "No trade without a stop",
+     "Every loss is a known 1R",
+     "dn"
+    ],
+    [
+     "Max 5x, isolated only",
+     "Liquidation far beyond the stop",
+     "purp"
+    ],
+    [
+     "Practice app first",
+     "Track your daily R there",
+     "blue"
+    ]
+   ],
+   "lines": [
+    {
+     "en": "Before the recap, the five rules of this course, and how today's lesson fits in.",
+     "fa": "قبل از جمع‌بندی، پنج قانون این دوره و اینکه درس امروز کجای آن است."
+    },
+    {
+     "en": "One percent risk per trade. That is what makes a daily limit of two R equal to just two percent of the account.",
+     "fa": "ریسک یک درصد در هر معامله؛ همین است که حد روزانهٔ دو R را فقط برابر دو درصد حساب می‌کند."
+    },
+    {
+     "en": "No trade without a stop, so every loss is a known, fixed one R. Without stops, loss limits mean nothing.",
+     "fa": "هیچ معامله‌ای بدون استاپ، تا هر ضرر یک R مشخص و ثابت باشد. بدون استاپ، حد ضرر هیچ معنایی ندارد."
+    },
+    {
+     "en": "Five times leverage at most, isolated only. Practice app first. And this is education, not signals.",
+     "fa": "حداکثر اهرم پنج، فقط Isolated. اول اپ تمرینی. و این آموزش است، نه سیگنال."
+    }
+   ]
+  },
+  {
+   "type": "points",
+   "chapter": "Recap",
+   "heading": "Recap",
+   "items": [
+    [
+     "Losing streaks are normal",
+     "The limit decides their cost",
+     "acc"
+    ],
+    [
+     "−2R day · −5R week · −10% month",
+     "Plus max 3 trades a day",
+     "dn"
+    ],
+    [
+     "Hard limits, decided when calm",
+     "Never moved in the session",
+     "up"
+    ]
+   ],
+   "lines": [
+    {
+     "en": "Quick recap of lesson seventeen.",
+     "fa": "جمع‌بندی سریع درس هفدهم:"
+    },
+    {
+     "en": "Losing streaks happen even with a good strategy. The loss limit decides how much they cost you.",
+     "fa": "رشتهٔ ضرر حتی با استراتژی خوب هم پیش می‌آید. حد ضرر تعیین می‌کند چقدر برایت هزینه داشته باشد."
+    },
+    {
+     "en": "Three circuit breakers. Minus two R a day, minus five R a week, minus ten percent a month. Plus a maximum of three trades a day.",
+     "fa": "سه فیوز: منفی دو R در روز، منفی پنج R در هفته، منفی ده درصد در ماه؛ به‌اضافهٔ حداکثر سه معامله در روز."
+    },
+    {
+     "en": "And make them hard limits. Written down, decided when you are calm, and never moved in the middle of a session.",
+     "fa": "و آن‌ها را حد سفت کن: نوشته‌شده، تصمیم‌گرفته‌شده در آرامش، و هرگز وسط جلسه جابه‌جا نشده."
+    }
+   ]
+  },
+  {
+   "type": "outro",
+   "chapter": "Next lesson",
+   "next": "Lesson 18: The maths of losses",
+   "lines": [
+    {
+     "en": "Next lesson: the maths of losses. Why losing fifty percent needs a one hundred percent gain to get back, and why small losses are everything.",
+     "fa": "درس بعد: ریاضی ضررها؛ چرا پنجاه درصد ضرر صد درصد سود لازم دارد تا برگردد، و چرا ضررهای کوچک همه‌چیز است."
+    },
+    {
+     "en": "Free lessons and live top trader alerts are on our Telegram, and the practice app is on our website. Links in the description. This is education, not financial advice.",
+     "fa": "درس‌های رایگان و هشدار زندهٔ تریدرهای برتر در تلگرام ماست و اپ تمرینی روی سایت ما؛ لینک‌ها در توضیحات. این آموزش است، نه توصیهٔ مالی."
+    }
+   ]
+  }
+ ]
+}
