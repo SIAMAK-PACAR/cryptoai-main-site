@@ -1,81 +1,81 @@
 voice: en-US-AndrewMultilingualNeural
-rendering ep16a: 143.1s
+rendering ep17a: 160.7s
 {
- "id": "ep16a",
- "duration": 143.1,
- "chapters": "0:00 Hook\n0:24 What leverage is\n0:52 Isolated vs cross\n1:20 Liquidation table\n2:08 Next part",
- "long_bytes": 2874311,
- "short_bytes": 753497
+ "id": "ep17a",
+ "duration": 160.7,
+ "chapters": "0:00 Hook\n0:25 Why limits\n0:54 Losing streaks\n1:27 Two traders\n2:04 Revenge trading\n2:26 Next part",
+ "long_bytes": 3204546,
+ "short_bytes": 546054
 }
   github-release: rc=0 err=''
-  verify https://github.com/SIAMAK-PACAR/cryptoai-main-site/releases/download/academy-media/ep16a-long-1797585091.mp4: 200 application/octet-stream ok=True
+  verify https://github.com/SIAMAK-PACAR/cryptoai-main-site/releases/download/academy-media/ep17a-long-1797844562.mp4: 200 application/octet-stream ok=True
   github-release: rc=0 err=''
-  verify https://github.com/SIAMAK-PACAR/cryptoai-main-site/releases/download/academy-media/ep16a-short-1797585093.mp4: 200 application/octet-stream ok=True
+  verify https://github.com/SIAMAK-PACAR/cryptoai-main-site/releases/download/academy-media/ep17a-short-1797844565.mp4: 200 application/octet-stream ok=True
   github-release: rc=0 err=''
-  verify https://github.com/SIAMAK-PACAR/cryptoai-main-site/releases/download/academy-media/ep16a-thumb-1797585095.jpg: 200 application/octet-stream ok=True
+  verify https://github.com/SIAMAK-PACAR/cryptoai-main-site/releases/download/academy-media/ep17a-thumb-1797844567.jpg: 200 application/octet-stream ok=True
 {
- "id": "ep16a",
- "duration": 143.1,
- "chapters": "0:00 Hook\n0:24 What leverage is\n0:52 Isolated vs cross\n1:20 Liquidation table\n2:08 Next part",
- "long_bytes": 2874311,
- "short_bytes": 753497,
- "long_url": "https://github.com/SIAMAK-PACAR/cryptoai-main-site/releases/download/academy-media/ep16a-long-1797585091.mp4",
- "short_url": "https://github.com/SIAMAK-PACAR/cryptoai-main-site/releases/download/academy-media/ep16a-short-1797585093.mp4",
- "thumb_url": "https://github.com/SIAMAK-PACAR/cryptoai-main-site/releases/download/academy-media/ep16a-thumb-1797585095.jpg",
- "built_at": "2026-12-18T09:11:37+00:00",
+ "id": "ep17a",
+ "duration": 160.7,
+ "chapters": "0:00 Hook\n0:25 Why limits\n0:54 Losing streaks\n1:27 Two traders\n2:04 Revenge trading\n2:26 Next part",
+ "long_bytes": 3204546,
+ "short_bytes": 546054,
+ "long_url": "https://github.com/SIAMAK-PACAR/cryptoai-main-site/releases/download/academy-media/ep17a-long-1797844562.mp4",
+ "short_url": "https://github.com/SIAMAK-PACAR/cryptoai-main-site/releases/download/academy-media/ep17a-short-1797844565.mp4",
+ "thumb_url": "https://github.com/SIAMAK-PACAR/cryptoai-main-site/releases/download/academy-media/ep17a-thumb-1797844567.jpg",
+ "built_at": "2026-12-21T09:16:09+00:00",
  "published": false
 }
 voice: en-US-AndrewMultilingualNeural
-rendering ep16b: 123.8s
+rendering ep17b: 160.9s
 {
- "id": "ep16b",
- "duration": 123.8,
- "chapters": "0:00 Hook\n0:14 5x vs 50x\n0:49 The short side\n1:20 Leverage doesn't change risk\n1:52 Next part",
- "long_bytes": 2544308,
- "short_bytes": 619791
+ "id": "ep17b",
+ "duration": 160.9,
+ "chapters": "0:00 Hook\n0:12 The three limits\n0:52 On the account\n1:23 Max trades\n1:57 When the limit is hit\n2:27 Next part",
+ "long_bytes": 3286482,
+ "short_bytes": 613565
 }
   github-release: rc=0 err=''
-  verify https://github.com/SIAMAK-PACAR/cryptoai-main-site/releases/download/academy-media/ep16b-long-1797585439.mp4: 200 application/octet-stream ok=True
+  verify https://github.com/SIAMAK-PACAR/cryptoai-main-site/releases/download/academy-media/ep17b-long-1797845072.mp4: 200 application/octet-stream ok=True
   github-release: rc=0 err=''
-  verify https://github.com/SIAMAK-PACAR/cryptoai-main-site/releases/download/academy-media/ep16b-short-1797585441.mp4: 200 application/octet-stream ok=True
+  verify https://github.com/SIAMAK-PACAR/cryptoai-main-site/releases/download/academy-media/ep17b-short-1797845074.mp4: 200 application/octet-stream ok=True
   github-release: rc=0 err=''
-  verify https://github.com/SIAMAK-PACAR/cryptoai-main-site/releases/download/academy-media/ep16b-thumb-1797585443.jpg: 200 application/octet-stream ok=True
+  verify https://github.com/SIAMAK-PACAR/cryptoai-main-site/releases/download/academy-media/ep17b-thumb-1797845077.jpg: 200 application/octet-stream ok=True
 {
- "id": "ep16b",
- "duration": 123.8,
- "chapters": "0:00 Hook\n0:14 5x vs 50x\n0:49 The short side\n1:20 Leverage doesn't change risk\n1:52 Next part",
- "long_bytes": 2544308,
- "short_bytes": 619791,
- "long_url": "https://github.com/SIAMAK-PACAR/cryptoai-main-site/releases/download/academy-media/ep16b-long-1797585439.mp4",
- "short_url": "https://github.com/SIAMAK-PACAR/cryptoai-main-site/releases/download/academy-media/ep16b-short-1797585441.mp4",
- "thumb_url": "https://github.com/SIAMAK-PACAR/cryptoai-main-site/releases/download/academy-media/ep16b-thumb-1797585443.jpg",
- "built_at": "2026-12-18T09:17:24+00:00",
+ "id": "ep17b",
+ "duration": 160.9,
+ "chapters": "0:00 Hook\n0:12 The three limits\n0:52 On the account\n1:23 Max trades\n1:57 When the limit is hit\n2:27 Next part",
+ "long_bytes": 3286482,
+ "short_bytes": 613565,
+ "long_url": "https://github.com/SIAMAK-PACAR/cryptoai-main-site/releases/download/academy-media/ep17b-long-1797845072.mp4",
+ "short_url": "https://github.com/SIAMAK-PACAR/cryptoai-main-site/releases/download/academy-media/ep17b-short-1797845074.mp4",
+ "thumb_url": "https://github.com/SIAMAK-PACAR/cryptoai-main-site/releases/download/academy-media/ep17b-thumb-1797845077.jpg",
+ "built_at": "2026-12-21T09:24:38+00:00",
  "published": false
 }
 voice: en-US-AndrewMultilingualNeural
-rendering ep16c: 178.4s
+rendering ep17c: 205.9s
 {
- "id": "ep16c",
- "duration": 178.4,
- "chapters": "0:00 Hook\n0:12 Mistakes\n0:44 The safe order\n1:13 Practice in the app\n1:46 The fixed rules\n2:11 Recap\n2:36 Next lesson",
- "long_bytes": 3790395,
- "short_bytes": 555994
+ "id": "ep17c",
+ "duration": 205.9,
+ "chapters": "0:00 Hook\n0:13 Mistakes\n0:49 Hard vs soft\n1:20 Practice in the app\n2:05 The fixed rules\n2:35 Recap\n3:02 Next lesson",
+ "long_bytes": 4125441,
+ "short_bytes": 611729
 }
   github-release: rc=0 err=''
-  verify https://github.com/SIAMAK-PACAR/cryptoai-main-site/releases/download/academy-media/ep16c-long-1797585874.mp4: 200 application/octet-stream ok=True
+  verify https://github.com/SIAMAK-PACAR/cryptoai-main-site/releases/download/academy-media/ep17c-long-1797845600.mp4: 200 application/octet-stream ok=True
   github-release: rc=0 err=''
-  verify https://github.com/SIAMAK-PACAR/cryptoai-main-site/releases/download/academy-media/ep16c-short-1797585876.mp4: 200 application/octet-stream ok=True
+  verify https://github.com/SIAMAK-PACAR/cryptoai-main-site/releases/download/academy-media/ep17c-short-1797845602.mp4: 200 application/octet-stream ok=True
   github-release: rc=0 err=''
-  verify https://github.com/SIAMAK-PACAR/cryptoai-main-site/releases/download/academy-media/ep16c-thumb-1797585877.jpg: 200 application/octet-stream ok=True
+  verify https://github.com/SIAMAK-PACAR/cryptoai-main-site/releases/download/academy-media/ep17c-thumb-1797845605.jpg: 200 application/octet-stream ok=True
 {
- "id": "ep16c",
- "duration": 178.4,
- "chapters": "0:00 Hook\n0:12 Mistakes\n0:44 The safe order\n1:13 Practice in the app\n1:46 The fixed rules\n2:11 Recap\n2:36 Next lesson",
- "long_bytes": 3790395,
- "short_bytes": 555994,
- "long_url": "https://github.com/SIAMAK-PACAR/cryptoai-main-site/releases/download/academy-media/ep16c-long-1797585874.mp4",
- "short_url": "https://github.com/SIAMAK-PACAR/cryptoai-main-site/releases/download/academy-media/ep16c-short-1797585876.mp4",
- "thumb_url": "https://github.com/SIAMAK-PACAR/cryptoai-main-site/releases/download/academy-media/ep16c-thumb-1797585877.jpg",
- "built_at": "2026-12-18T09:24:39+00:00",
+ "id": "ep17c",
+ "duration": 205.9,
+ "chapters": "0:00 Hook\n0:13 Mistakes\n0:49 Hard vs soft\n1:20 Practice in the app\n2:05 The fixed rules\n2:35 Recap\n3:02 Next lesson",
+ "long_bytes": 4125441,
+ "short_bytes": 611729,
+ "long_url": "https://github.com/SIAMAK-PACAR/cryptoai-main-site/releases/download/academy-media/ep17c-long-1797845600.mp4",
+ "short_url": "https://github.com/SIAMAK-PACAR/cryptoai-main-site/releases/download/academy-media/ep17c-short-1797845602.mp4",
+ "thumb_url": "https://github.com/SIAMAK-PACAR/cryptoai-main-site/releases/download/academy-media/ep17c-thumb-1797845605.jpg",
+ "built_at": "2026-12-21T09:33:27+00:00",
  "published": false
 }
