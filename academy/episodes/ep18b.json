@@ -1,0 +1,293 @@
+{
+ "id": "ep18b",
+ "number": 18,
+ "level": "RISK",
+ "part": "2/3",
+ "title": "The maths of losses (part 2)",
+ "subtitle": "Ten losses in a row, three accounts",
+ "yt_title": "10 Losses in a Row: 1% vs 10% Risk (Part 2/3) | Lesson 18 | ده ضرر پشت سر هم",
+ "summary_en": "Lesson 18 of the CryptoAI Academy course: the maths of losses. Why a 50% loss needs a 100% gain to get back, the recovery table from −5% to −90%, what 10 losses in a row do at 1%, 5% and 10% risk, why +10% and −10% is not zero, a real Bitcoin example (2021 to 2024), why doubling your size after a loss fails, and how to size every trade from your current balance in the CryptoAI practice app.",
+ "summary_fa": "درس هجدهم دورهٔ آکادمی CryptoAI: ریاضی ضررها. چرا ۵۰٪ ضرر به ۱۰۰٪ سود نیاز دارد تا جبران شود، جدول جبران از منفی ۵٪ تا منفی ۹۰٪، ده ضرر پشت سر هم با ریسک ۱٪ و ۵٪ و ۱۰٪ چه می‌کند، چرا مثبت ۱۰٪ و منفی ۱۰٪ صفر نمی‌شود، یک مثال واقعی از بیت‌کوین (۲۰۲۱ تا ۲۰۲۴)، چرا دو برابر کردن حجم بعد از ضرر جواب نمی‌دهد، و محاسبهٔ حجم هر معامله از موجودی فعلی در اپ تمرینی CryptoAI.",
+ "thumb": {
+  "lines": [
+   "MATHS OF",
+   "LOSSES · 2/3"
+  ],
+  "fa": "ریاضی ضررها",
+  "icon": "shield",
+  "color": "dn"
+ },
+ "short_scenes": [
+  1
+ ],
+ "short_hook": "10 losses in a row: who survives?",
+ "short_hook_fa": "ده ضرر پشت سر هم: چه کسی می‌ماند؟",
+ "scenes": [
+  {
+   "type": "title",
+   "chapter": "Hook",
+   "lines": [
+    {
+     "en": "Part two. Three traders, the same strategy, the same ten losses in a row. One is fine. One is in trouble. One is finished.",
+     "fa": "قسمت دوم. سه تریدر، یک استراتژی، همان ده ضرر پشت سر هم. یکی حالش خوب است، یکی به دردسر افتاده، یکی کارش تمام است."
+    },
+    {
+     "en": "The only difference between them is one number: the risk per trade.",
+     "fa": "تنها فرقشان یک عدد است: ریسک هر معامله."
+    }
+   ]
+  },
+  {
+   "type": "points",
+   "chapter": "10 losses in a row",
+   "heading": "After 10 losses in a row",
+   "items": [
+    [
+     "Risk 1%  →  account −9.6%",
+     "Needs +10.6% to get back",
+     "up"
+    ],
+    [
+     "Risk 5%  →  account −40.1%",
+     "Needs +67% to get back",
+     "acc"
+    ],
+    [
+     "Risk 10%  →  account −65.1%",
+     "Needs +187% to get back",
+     "dn"
+    ]
+   ],
+   "lines": [
+    {
+     "en": "Ten losses in a row. It is rare, but over a trading life it can happen. Here are three accounts, each risking a fixed percent of what is left.",
+     "fa": "ده ضرر پشت سر هم. کم پیش می‌آید، ولی در عمر معامله‌گری ممکن است. این سه حساب است که هرکدام درصد ثابتی از موجودی باقی‌مانده را ریسک می‌کند."
+    },
+    {
+     "en": "With one percent risk, the account is down nine point six percent. It needs ten point six to get back. A bad period, nothing more.",
+     "fa": "با ریسک یک درصد، حساب ۹٫۶ درصد پایین است و ۱۰٫۶ درصد لازم دارد. یک دورهٔ بد، همین."
+    },
+    {
+     "en": "With five percent risk, it is down forty percent, and it needs sixty-seven.",
+     "fa": "با ریسک پنج درصد، ۴۰ درصد پایین است و ۶۷ درصد لازم دارد."
+    },
+    {
+     "en": "With ten percent risk, it is down sixty-five percent. Now it needs plus one hundred and eighty-seven percent. Same strategy, same trades.",
+     "fa": "با ریسک ده درصد، ۶۵ درصد پایین است و حالا مثبت ۱۸۷ درصد لازم دارد. همان استراتژی، همان معامله‌ها."
+    }
+   ]
+  },
+  {
+   "type": "compare",
+   "chapter": "20 losses",
+   "heading": "And after 20 losses?",
+   "columns": [
+    {
+     "title": "1% risk per trade",
+     "color": "up",
+     "bullets": [
+      "10,000 → 8,179",
+      "Down 18.2%",
+      "Hurts, but still in the game"
+     ]
+    },
+    {
+     "title": "10% risk per trade",
+     "color": "dn",
+     "bullets": [
+      "!10,000 → 1,216",
+      "!Down 87.8%",
+      "!Needs +722% to get back"
+     ]
+    }
+   ],
+   "column_lines": [
+    1,
+    2
+   ],
+   "verdict_line": 3,
+   "verdict": "1% risk buys you time to be right",
+   "lines": [
+    {
+     "en": "Now let's be brutal. Twenty losses in a row, on ten thousand dollars.",
+     "fa": "حالا بی‌رحم باشیم: بیست ضرر پشت سر هم، روی ده هزار دلار."
+    },
+    {
+     "en": "The one percent account still has more than eight thousand. It hurts, and with our limits you would have stopped much earlier.",
+     "fa": "حساب یک درصدی هنوز بیش از هشت هزار دلار دارد. دردناک است، و با حدهای ما خیلی زودتر متوقف شده بودی."
+    },
+    {
+     "en": "The ten percent account has about twelve hundred left. It needs more than seven hundred percent. In practice, game over.",
+     "fa": "حساب ده درصدی حدود هزار و دویست دلار دارد و بیش از ۷۰۰ درصد لازم دارد. در عمل، بازی تمام است."
+    },
+    {
+     "en": "That is the real reason for rule one. One percent risk buys you time to be right.",
+     "fa": "دلیل واقعی قانون اول همین است: ریسک یک درصد برایت زمان می‌خرد تا درست بگویی."
+    }
+   ]
+  },
+  {
+   "type": "number",
+   "chapter": "+10% and −10%",
+   "heading": "+10% and −10% is not zero",
+   "big": "10,000 → 11,000 → 9,900",
+   "caption": "+10% then −10% = −1%.  +50% then −50% = −25%.  The order doesn't matter.",
+   "tag": "THE HIDDEN COST",
+   "big_color": "dn",
+   "big_size": 88,
+   "pill2": "BIGGER SWINGS = BIGGER HIDDEN COST",
+   "pill2_color": "acc",
+   "lines": [
+    {
+     "en": "Here is a second trap. You win ten percent, then you lose ten percent. Most people think that is zero.",
+     "fa": "این هم تلهٔ دوم: ۱۰ درصد سود، بعد ۱۰ درصد ضرر. بیشتر آدم‌ها فکر می‌کنند می‌شود صفر."
+    },
+    {
+     "en": "But ten thousand becomes eleven thousand, and then nine thousand nine hundred. You lost one percent.",
+     "fa": "ولی ده هزار می‌شود یازده هزار، و بعد نه هزار و نهصد. یک درصد ضرر کردی."
+    },
+    {
+     "en": "With fifty percent swings it is much worse. Plus fifty, then minus fifty, leaves you down twenty-five percent. And the order doesn't matter.",
+     "fa": "با نوسان‌های ۵۰ درصدی خیلی بدتر است: مثبت ۵۰ و بعد منفی ۵۰ یعنی ۲۵ درصد ضرر. ترتیبش هم فرقی نمی‌کند."
+    },
+    {
+     "en": "So wild swings cost you money, even when wins and losses look equal. Small, steady risk keeps this hidden cost close to zero.",
+     "fa": "پس نوسان‌های شدید هزینه دارند، حتی وقتی سود و ضررها برابر به نظر می‌رسند. ریسک کوچک و ثابت این هزینهٔ پنهان را نزدیک صفر نگه می‌دارد."
+    }
+   ]
+  },
+  {
+   "type": "ladder",
+   "chapter": "Bitcoin's example",
+   "heading": "A real example: Bitcoin 2021–2024",
+   "range": [
+    0,
+    80000
+   ],
+   "price": 69000,
+   "moves": [
+    {
+     "line": 1,
+     "to": 15500,
+     "dur": 2.6,
+     "delay": 0.4
+    },
+    {
+     "line": 3,
+     "to": 69000,
+     "dur": 3.0,
+     "delay": 0.4
+    }
+   ],
+   "levels": [
+    {
+     "line": 0,
+     "price": 69000,
+     "label": "2021 high",
+     "color": "up"
+    },
+    {
+     "line": 1,
+     "price": 15500,
+     "label": "2022 low",
+     "color": "dn"
+    }
+   ],
+   "notes": [
+    {
+     "line": 1,
+     "until": 2,
+     "text": "About −78% in one year",
+     "color": "dn",
+     "y": 420
+    },
+    {
+     "line": 2,
+     "until": 3,
+     "text": "Now it needs about +345%",
+     "color": "acc",
+     "y": 420
+    },
+    {
+     "line": 3,
+     "text": "Back at the old high: March 2024, 846 days later",
+     "color": "up",
+     "y": 420
+    }
+   ],
+   "lines": [
+    {
+     "en": "The market itself shows the same maths. In November twenty twenty-one, Bitcoin reached about sixty-nine thousand dollars.",
+     "fa": "خود بازار هم همین ریاضی را نشان می‌دهد. نوامبر ۲۰۲۱ بیت‌کوین به حدود ۶۹ هزار دلار رسید."
+    },
+    {
+     "en": "One year later it was near fifteen thousand five hundred. A fall of about seventy-eight percent.",
+     "fa": "یک سال بعد نزدیک ۱۵ هزار و ۵۰۰ بود؛ حدود ۷۸ درصد سقوط."
+    },
+    {
+     "en": "To get back, it needed about three hundred and forty-five percent. Not seventy-eight.",
+     "fa": "برای برگشت حدود ۳۴۵ درصد رشد لازم داشت؛ نه ۷۸ درصد."
+    },
+    {
+     "en": "It did come back, in March twenty twenty-four, more than two years later. Many smaller coins never did. And a leveraged trader without a stop was liquidated long before that.",
+     "fa": "برگشت، در مارس ۲۰۲۴، بیش از دو سال بعد. خیلی از کوین‌های کوچک‌تر هرگز برنگشتند. و تریدر اهرمی بدون استاپ خیلی قبل‌تر لیکوئید شده بود."
+    }
+   ]
+  },
+  {
+   "type": "points",
+   "chapter": "Time to recover",
+   "heading": "How long does the climb take?",
+   "items": [
+    [
+     "After −10%:  about 4 months",
+     "Example only: if you made +3% every month",
+     "up"
+    ],
+    [
+     "After −20%:  about 8 months",
+     "Same example, same +3%",
+     "acc"
+    ],
+    [
+     "After −50%:  about 2 years",
+     "24 good months in a row, just to be at zero",
+     "dn"
+    ]
+   ],
+   "lines": [
+    {
+     "en": "A loss also costs time. Let's imagine a trader who makes three percent every single month. That is only an example, not a promise. Real months go up and down.",
+     "fa": "ضرر زمان هم می‌برد. تریدری را تصور کن که هر ماه سه درصد سود می‌کند. این فقط مثال است، نه وعده؛ ماه‌های واقعی بالا و پایین دارند."
+    },
+    {
+     "en": "After a ten percent loss, he needs about four months to be back.",
+     "fa": "بعد از ۱۰ درصد ضرر، حدود چهار ماه لازم دارد تا برگردد."
+    },
+    {
+     "en": "After a twenty percent loss, about eight months.",
+     "fa": "بعد از ۲۰ درصد ضرر، حدود هشت ماه."
+    },
+    {
+     "en": "After fifty percent, about two years of good months, only to reach zero again. One careless week can cost two years.",
+     "fa": "بعد از ۵۰ درصد، حدود دو سال ماه‌های خوب، فقط برای رسیدن دوباره به صفر. یک هفتهٔ بی‌احتیاطی می‌تواند دو سال هزینه داشته باشد."
+    }
+   ]
+  },
+  {
+   "type": "outro",
+   "chapter": "Next part",
+   "next": "Part 3: the doubling trap & practice",
+   "lines": [
+    {
+     "en": "In part three: why doubling your size after a loss is the fastest way to zero, and how to practise the right way in the app.",
+     "fa": "در قسمت سوم: چرا دو برابر کردن حجم بعد از ضرر سریع‌ترین راه به صفر است، و چطور راه درست را در اپ تمرین کنی."
+    },
+    {
+     "en": "This is education, not financial advice.",
+     "fa": "این آموزش است، نه توصیهٔ مالی."
+    }
+   ]
+  }
+ ]
+}

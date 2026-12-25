@@ -1,0 +1,297 @@
+{
+ "id": "ep18c",
+ "number": 18,
+ "level": "RISK",
+ "part": "3/3",
+ "title": "The maths of losses (part 3)",
+ "subtitle": "The doubling trap and practice",
+ "yt_title": "Why Doubling After a Loss Destroys Accounts (Part 3/3) | Lesson 18 | تلهٔ دو برابر کردن",
+ "summary_en": "Lesson 18 of the CryptoAI Academy course: the maths of losses. Why a 50% loss needs a 100% gain to get back, the recovery table from −5% to −90%, what 10 losses in a row do at 1%, 5% and 10% risk, why +10% and −10% is not zero, a real Bitcoin example (2021 to 2024), why doubling your size after a loss fails, and how to size every trade from your current balance in the CryptoAI practice app.",
+ "summary_fa": "درس هجدهم دورهٔ آکادمی CryptoAI: ریاضی ضررها. چرا ۵۰٪ ضرر به ۱۰۰٪ سود نیاز دارد تا جبران شود، جدول جبران از منفی ۵٪ تا منفی ۹۰٪، ده ضرر پشت سر هم با ریسک ۱٪ و ۵٪ و ۱۰٪ چه می‌کند، چرا مثبت ۱۰٪ و منفی ۱۰٪ صفر نمی‌شود، یک مثال واقعی از بیت‌کوین (۲۰۲۱ تا ۲۰۲۴)، چرا دو برابر کردن حجم بعد از ضرر جواب نمی‌دهد، و محاسبهٔ حجم هر معامله از موجودی فعلی در اپ تمرینی CryptoAI.",
+ "thumb": {
+  "lines": [
+   "MATHS OF",
+   "LOSSES · 3/3"
+  ],
+  "fa": "ریاضی ضررها",
+  "icon": "shield",
+  "color": "dn"
+ },
+ "short_scenes": [
+  1
+ ],
+ "short_hook": "Doubling after a loss? 6 losses = −63%",
+ "short_hook_fa": "دو برابر کردن بعد از ضرر: ۶ ضرر یعنی ۶۳٪ منفی",
+ "scenes": [
+  {
+   "type": "title",
+   "chapter": "Hook",
+   "lines": [
+    {
+     "en": "Part three. Now you know how hard it is to climb back. So many traders try a shortcut: they double the size after every loss.",
+     "fa": "قسمت سوم. حالا می‌دانی برگشتن چقدر سخت است. برای همین خیلی‌ها میان‌بر می‌زنند: بعد از هر ضرر حجم را دو برابر می‌کنند."
+    },
+    {
+     "en": "Let's see what the maths says about that, and then practise the safe way.",
+     "fa": "ببینیم ریاضی دربارهٔ این کار چه می‌گوید، و بعد راه امن را تمرین کنیم."
+    }
+   ]
+  },
+  {
+   "type": "number",
+   "chapter": "The doubling trap",
+   "heading": "The doubling trap (martingale)",
+   "big": "1+2+4+8+16+32 = 63%",
+   "caption": "Start at 1% risk and double after every loss: 6 losses take 63% of the account",
+   "tag": "DOUBLE AFTER EVERY LOSS",
+   "big_color": "dn",
+   "big_size": 92,
+   "pill2": "TRADE 7 NEEDS 64%  ·  ONLY 37% IS LEFT",
+   "pill2_color": "dn",
+   "lines": [
+    {
+     "en": "Doubling after every loss is called martingale. The idea sounds clever. One win gives everything back.",
+     "fa": "به دو برابر کردن حجم بعد از هر ضرر مارتینگل می‌گویند. ایده‌اش زرنگانه به نظر می‌رسد: یک برد همه‌چیز را برمی‌گرداند."
+    },
+    {
+     "en": "But start with one percent and count. One, two, four, eight, sixteen, thirty-two. Six losses, and sixty-three percent of the account is gone.",
+     "fa": "ولی از یک درصد شروع کن و بشمار: یک، دو، چهار، هشت، شانزده، سی‌ودو. شش ضرر، و ۶۳ درصد حساب رفته."
+    },
+    {
+     "en": "The seventh trade would need sixty-four percent, and you only have thirty-seven left. The system simply breaks.",
+     "fa": "معاملهٔ هفتم ۶۴ درصد می‌خواهد و تو فقط ۳۷ درصد داری. سیستم همان‌جا می‌شکند."
+    },
+    {
+     "en": "And six losses in a row is not rare. With a fifty percent win rate, over one hundred trades, it is a little more likely than not.",
+     "fa": "و شش ضرر پشت سر هم کمیاب نیست. با نرخ برد ۵۰ درصد، در صد معامله احتمالش کمی بیشتر از نیامدنش است."
+    }
+   ]
+  },
+  {
+   "type": "compare",
+   "chapter": "Same 6 losses",
+   "heading": "The same 6 losses, two methods",
+   "columns": [
+    {
+     "title": "Always 1% of the balance",
+     "color": "up",
+     "bullets": [
+      "Account −5.9%",
+      "Needs +6.2% to get back",
+      "Risk gets smaller by itself"
+     ]
+    },
+    {
+     "title": "Double after each loss",
+     "color": "dn",
+     "bullets": [
+      "!Account −63%",
+      "!Needs +170% to get back",
+      "!Risk explodes at the worst time"
+     ]
+    }
+   ],
+   "column_lines": [
+    1,
+    2
+   ],
+   "verdict_line": 3,
+   "verdict": "In a drawdown, size goes down. Never up.",
+   "lines": [
+    {
+     "en": "Compare the same six losses with two methods.",
+     "fa": "همان شش ضرر را با دو روش مقایسه کن."
+    },
+    {
+     "en": "Always risking one percent of the current balance, you are down about six percent. And your risk in dollars got a little smaller by itself.",
+     "fa": "اگر همیشه یک درصد موجودی فعلی را ریسک کنی، حدود شش درصد پایینی؛ و ریسک دلاری‌ات خودبه‌خود کمی کوچک‌تر شده."
+    },
+    {
+     "en": "With doubling, you are down sixty-three percent, and you need plus one hundred and seventy to get back.",
+     "fa": "با دو برابر کردن، ۶۳ درصد پایینی و برای برگشت مثبت ۱۷۰ درصد لازم داری."
+    },
+    {
+     "en": "So remember this sentence. In a drawdown, size goes down. Never up.",
+     "fa": "پس این جمله را به خاطر بسپار: در دورهٔ افت، حجم کم می‌شود؛ هرگز زیاد نمی‌شود."
+    }
+   ]
+  },
+  {
+   "type": "warning",
+   "chapter": "Mistakes",
+   "heading": "3 expensive mistakes",
+   "items": [
+    "Adding to a losing trade to 'fix' the average",
+    "1% of the old balance, not the current one",
+    "Raising leverage to win it back faster"
+   ],
+   "lines": [
+    {
+     "en": "Three expensive mistakes that come from not knowing this maths.",
+     "fa": "سه اشتباه گران که از ندانستن این ریاضی می‌آید."
+    },
+    {
+     "en": "One. Adding to a losing trade to get a better average price. Your risk grows exactly while you are wrong.",
+     "fa": "یک: اضافه کردن به معاملهٔ در ضرر برای بهتر شدن میانگین قیمت. ریسکت درست وقتی بزرگ می‌شود که اشتباه کرده‌ای."
+    },
+    {
+     "en": "Two. Calculating one percent from the old balance. If ten thousand became nine thousand, one percent is ninety dollars, not one hundred.",
+     "fa": "دو: حساب کردن یک درصد از موجودی قدیمی. اگر ده هزار شده نه هزار، یک درصد می‌شود ۹۰ دلار، نه ۱۰۰ دلار."
+    },
+    {
+     "en": "Three. Raising the leverage to win it back faster. You saw in lesson sixteen how close that brings the liquidation price.",
+     "fa": "سه: بالا بردن اهرم برای جبران سریع‌تر. در درس شانزده دیدی این کار قیمت لیکوئید را چقدر نزدیک می‌کند."
+    }
+   ]
+  },
+  {
+   "type": "points",
+   "chapter": "Practice in the app",
+   "heading": "Practice: your own numbers",
+   "items": [
+    [
+     "Copy the recovery table",
+     "−10% → +11.1%  ·  −20% → +25%  ·  −50% → +100%",
+     "acc"
+    ],
+    [
+     "Add 2 columns to the journal",
+     "Current balance  ·  1% of it today",
+     "blue"
+    ],
+    [
+     "Find your biggest drawdown",
+     "Lowest point after your highest balance, in %",
+     "dn"
+    ],
+    [
+     "Calculate what you need to get back",
+     "loss ÷ (1 − loss)",
+     "up"
+    ]
+   ],
+   "lines": [
+    {
+     "en": "Your practice for this week, in the CryptoAI practice app with test money.",
+     "fa": "تمرین این هفته، در اپ تمرینی CryptoAI و با پول تستی."
+    },
+    {
+     "en": "Copy the recovery table to page one of your journal, under your three limits from lesson seventeen.",
+     "fa": "جدول جبران را در صفحهٔ اول دفترچه بنویس، زیر سه حدی که در درس هفدهم نوشتی."
+    },
+    {
+     "en": "Add two columns: your current balance, and one percent of it. Fill them in before every trade, then set the size from the stop.",
+     "fa": "دو ستون اضافه کن: موجودی فعلی، و یک درصد آن. قبل از هر معامله پرشان کن و بعد حجم را از روی استاپ تعیین کن."
+    },
+    {
+     "en": "Then find your biggest drawdown so far. The highest balance, and the lowest point after it, in percent.",
+     "fa": "بعد بزرگ‌ترین افتت تا امروز را پیدا کن: بالاترین موجودی، و پایین‌ترین نقطهٔ بعد از آن، به درصد."
+    },
+    {
+     "en": "Use the formula and write what you need to get back. Keep that drawdown under ten percent, and keep going to one hundred trades.",
+     "fa": "با فرمول حساب کن و بنویس برای برگشت چقدر لازم داری. این افت را زیر ۱۰ درصد نگه دار و تا صد معامله ادامه بده."
+    }
+   ]
+  },
+  {
+   "type": "points",
+   "chapter": "The fixed rules",
+   "heading": "The 5 rules of this course",
+   "items": [
+    [
+     "1% max risk per trade",
+     "Of the current balance",
+     "acc"
+    ],
+    [
+     "No trade without a stop",
+     "A stop keeps the loss small and known",
+     "dn"
+    ],
+    [
+     "Max 5x, isolated only",
+     "One mistake can't take the whole account",
+     "purp"
+    ],
+    [
+     "Practice app first",
+     "Education, not signals",
+     "blue"
+    ]
+   ],
+   "lines": [
+    {
+     "en": "The five rules of this course are really one idea: never fall into a deep hole.",
+     "fa": "پنج قانون این دوره در واقع یک فکر است: هیچ‌وقت در چالهٔ عمیق نیفت."
+    },
+    {
+     "en": "One percent risk per trade, always from the current balance.",
+     "fa": "یک درصد ریسک در هر معامله، همیشه از موجودی فعلی."
+    },
+    {
+     "en": "No trade without a stop, so every loss stays small and known.",
+     "fa": "هیچ معامله‌ای بدون استاپ، تا هر ضرر کوچک و مشخص بماند."
+    },
+    {
+     "en": "Five times leverage at most, isolated only. Every strategy in the practice app first. And this is education, not buy or sell signals.",
+     "fa": "حداکثر اهرم پنج، فقط Isolated. هر استراتژی اول در اپ تمرینی. و این آموزش است، نه سیگنال خرید و فروش."
+    }
+   ]
+  },
+  {
+   "type": "points",
+   "chapter": "Recap",
+   "heading": "Recap",
+   "items": [
+    [
+     "−10% needs +11%.  −50% needs +100%",
+     "The deeper the hole, the steeper the climb",
+     "dn"
+    ],
+    [
+     "10 losses at 1% risk = −9.6%",
+     "At 10% risk = −65%",
+     "acc"
+    ],
+    [
+     "Size goes down in a drawdown",
+     "Never double after a loss",
+     "up"
+    ]
+   ],
+   "lines": [
+    {
+     "en": "Quick recap of lesson eighteen.",
+     "fa": "جمع‌بندی سریع درس هجدهم."
+    },
+    {
+     "en": "Small losses are easy to repair. A fifty percent loss needs one hundred percent.",
+     "fa": "ضررهای کوچک راحت جبران می‌شوند. ۵۰ درصد ضرر، ۱۰۰ درصد سود لازم دارد."
+    },
+    {
+     "en": "Ten losses in a row cost about ten percent with one percent risk, and sixty-five percent with ten percent risk.",
+     "fa": "ده ضرر پشت سر هم با ریسک یک درصد حدود ۱۰ درصد هزینه دارد، و با ریسک ده درصد ۶۵ درصد."
+    },
+    {
+     "en": "And after a loss, your size gets smaller, never bigger.",
+     "fa": "و بعد از ضرر، حجمت کوچک‌تر می‌شود، هرگز بزرگ‌تر."
+    }
+   ]
+  },
+  {
+   "type": "outro",
+   "chapter": "Next lesson",
+   "next": "Lesson 19: Multi-timeframe trading",
+   "lines": [
+    {
+     "en": "With this, the risk chapter is complete. Next lesson we go back to the chart: how to read the daily, the four-hour and the one-hour chart together, so you trade with the big trend.",
+     "fa": "با این درس، فصل ریسک کامل شد. درس بعد برمی‌گردیم به نمودار: چطور روزانه، چهارساعته و یک‌ساعته را با هم بخوانی تا هم‌جهت با روند بزرگ معامله کنی."
+    },
+    {
+     "en": "Free lessons and live top trader alerts are on our Telegram, and the practice app is on our website. Links in the description. This is education, not financial advice.",
+     "fa": "درس‌های رایگان و هشدار زندهٔ تریدرهای برتر در تلگرام ماست و اپ تمرینی روی سایت ما؛ لینک‌ها در توضیحات. این آموزش است، نه توصیهٔ مالی."
+    }
+   ]
+  }
+ ]
+}

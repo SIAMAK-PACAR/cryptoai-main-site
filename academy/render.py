@@ -618,7 +618,7 @@ def sc_ladder(im, c, t):
     d = ImageDraw.Draw(im)
     d.line((s(330), y, s(1500), y), fill=TXT, width=s(3))
     glow(im, s(1500), y, s(10 + 4 * pulse), TXT, 0.8, 3)
-    pill(ImageDraw.Draw(im), (s(340), y - s(50)), f"PRICE {price:,.0f}", F("Inter-Bold.otf", 24), BG, TXT, (14, 7))
+    pill(ImageDraw.Draw(im), (s(340), y - s(50)), f"{c.sc.get('price_label', 'PRICE')} {price:,.0f}", F("Inter-Bold.otf", 24), BG, TXT, (14, 7))
     for nt in c.sc.get("notes", []):
         if nt["line"] < len(c.starts):
             end = c.starts[nt["until"]] if nt.get("until") is not None and nt["until"] < len(c.starts) else c.t1 - c.t0

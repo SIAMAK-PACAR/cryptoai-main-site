@@ -1,0 +1,315 @@
+{
+ "id": "ep18a",
+ "number": 18,
+ "level": "RISK",
+ "part": "1/3",
+ "title": "The maths of losses (part 1)",
+ "subtitle": "Why −50% needs +100%",
+ "yt_title": "Lose 50%? You Need +100% to Get Back (Part 1/3) | Lesson 18 | ریاضی ضررها",
+ "summary_en": "Lesson 18 of the CryptoAI Academy course: the maths of losses. Why a 50% loss needs a 100% gain to get back, the recovery table from −5% to −90%, what 10 losses in a row do at 1%, 5% and 10% risk, why +10% and −10% is not zero, a real Bitcoin example (2021 to 2024), why doubling your size after a loss fails, and how to size every trade from your current balance in the CryptoAI practice app.",
+ "summary_fa": "درس هجدهم دورهٔ آکادمی CryptoAI: ریاضی ضررها. چرا ۵۰٪ ضرر به ۱۰۰٪ سود نیاز دارد تا جبران شود، جدول جبران از منفی ۵٪ تا منفی ۹۰٪، ده ضرر پشت سر هم با ریسک ۱٪ و ۵٪ و ۱۰٪ چه می‌کند، چرا مثبت ۱۰٪ و منفی ۱۰٪ صفر نمی‌شود، یک مثال واقعی از بیت‌کوین (۲۰۲۱ تا ۲۰۲۴)، چرا دو برابر کردن حجم بعد از ضرر جواب نمی‌دهد، و محاسبهٔ حجم هر معامله از موجودی فعلی در اپ تمرینی CryptoAI.",
+ "thumb": {
+  "lines": [
+   "−50% NEEDS",
+   "+100%"
+  ],
+  "fa": "ریاضی ضررها",
+  "icon": "shield",
+  "color": "dn"
+ },
+ "short_scenes": [
+  1
+ ],
+ "short_hook": "Lost 50%? +50% won't save you",
+ "short_hook_fa": "۵۰٪ ضرر با ۵۰٪ سود جبران نمی‌شود",
+ "scenes": [
+  {
+   "type": "title",
+   "chapter": "Hook",
+   "lines": [
+    {
+     "en": "You lose fifty percent of your account. Then you win fifty percent. Are you back to zero? No. You are still down twenty-five percent.",
+     "fa": "۵۰ درصد حسابت را از دست می‌دهی. بعد ۵۰ درصد سود می‌کنی. سربه‌سر شدی؟ نه؛ هنوز ۲۵ درصد ضرر داری."
+    },
+    {
+     "en": "Losses and gains are not equal, and most beginners find that out with real money.",
+     "fa": "ضرر و سود هم‌وزن نیستند، و بیشتر تازه‌کارها این را با پول واقعی می‌فهمند."
+    },
+    {
+     "en": "Lesson eighteen, in three parts. The maths of losses. After this lesson you will understand why professionals protect the account first.",
+     "fa": "درس هجدهم، در سه قسمت: ریاضی ضررها. بعد از این درس می‌فهمی چرا حرفه‌ای‌ها اول از حساب محافظت می‌کنند."
+    }
+   ]
+  },
+  {
+   "type": "ladder",
+   "chapter": "−50% then +50%",
+   "heading": "An account: −50%, then +50%",
+   "range": [
+    4000,
+    12000
+   ],
+   "price_label": "BALANCE",
+   "price": 10000,
+   "moves": [
+    {
+     "line": 1,
+     "to": 5000,
+     "dur": 2.0,
+     "delay": 0.5
+    },
+    {
+     "line": 2,
+     "to": 7500,
+     "dur": 2.0,
+     "delay": 0.5
+    },
+    {
+     "line": 3,
+     "to": 10000,
+     "dur": 2.4,
+     "delay": 0.5
+    }
+   ],
+   "levels": [
+    {
+     "line": 0,
+     "price": 10000,
+     "label": "Start",
+     "color": "up"
+    },
+    {
+     "line": 1,
+     "price": 5000,
+     "label": "After −50%",
+     "color": "dn"
+    },
+    {
+     "line": 2,
+     "price": 7500,
+     "label": "After +50%",
+     "color": "acc"
+    }
+   ],
+   "notes": [
+    {
+     "line": 1,
+     "until": 2,
+     "text": "−50% of 10,000 = −5,000",
+     "color": "dn",
+     "y": 290
+    },
+    {
+     "line": 2,
+     "until": 3,
+     "text": "+50% of 5,000 = only +2,500",
+     "color": "acc",
+     "y": 290
+    },
+    {
+     "line": 3,
+     "text": "From 5,000 back to 10,000 = +100%",
+     "color": "up",
+     "y": 290
+    }
+   ],
+   "lines": [
+    {
+     "en": "Lost fifty percent? Then plus fifty percent will not save you. Watch this account. It starts with ten thousand dollars.",
+     "fa": "۵۰ درصد ضرر کردی؟ پس ۵۰ درصد سود نجاتت نمی‌دهد. این حساب را ببین؛ با ده هزار دلار شروع می‌کند."
+    },
+    {
+     "en": "It loses fifty percent. Now five thousand is left.",
+     "fa": "۵۰ درصد ضرر می‌کند. حالا پنج هزار دلار مانده."
+    },
+    {
+     "en": "Then a great run: plus fifty percent. But fifty percent of five thousand is only two thousand five hundred. The account stands at seven thousand five hundred.",
+     "fa": "بعد یک دورهٔ عالی: مثبت ۵۰ درصد. ولی ۵۰ درصدِ پنج هزار فقط دو هزار و پانصد است. حساب روی هفت هزار و پانصد می‌ایستد."
+    },
+    {
+     "en": "To get back to ten thousand, this account had to double. Plus one hundred percent, just to be where it started.",
+     "fa": "برای برگشتن به ده هزار، این حساب باید دو برابر می‌شد: مثبت ۱۰۰ درصد، فقط برای رسیدن به نقطهٔ شروع."
+    }
+   ]
+  },
+  {
+   "type": "points",
+   "chapter": "Why it happens",
+   "heading": "Why the maths is unfair",
+   "items": [
+    [
+     "A loss is taken from the big number",
+     "−50% of 10,000 = −5,000",
+     "dn"
+    ],
+    [
+     "A gain is earned on the small number",
+     "+50% of 5,000 = +2,500",
+     "acc"
+    ],
+    [
+     "The deeper the hole, the steeper the climb",
+     "Each extra % lost costs more than the last",
+     "purp"
+    ]
+   ],
+   "lines": [
+    {
+     "en": "Why does this happen? Because a percentage always works on the money you have right now.",
+     "fa": "چرا این‌طور می‌شود؟ چون درصد همیشه روی پولی حساب می‌شود که همین الان داری."
+    },
+    {
+     "en": "The loss was taken from the big number, ten thousand.",
+     "fa": "ضرر از عدد بزرگ کم شد؛ از ده هزار."
+    },
+    {
+     "en": "The gain has to be earned on the small number, whatever is left.",
+     "fa": "سود را باید روی عدد کوچک به دست بیاوری؛ روی چیزی که باقی مانده."
+    },
+    {
+     "en": "So the deeper the hole, the steeper the climb. And the climb does not grow in a straight line. It explodes.",
+     "fa": "پس هرچه چاله عمیق‌تر، سربالایی تندتر. و این سربالایی خطی زیاد نمی‌شود؛ منفجر می‌شود."
+    }
+   ]
+  },
+  {
+   "type": "number",
+   "chapter": "The formula",
+   "heading": "The recovery formula",
+   "big": "gain = loss ÷ (1 − loss)",
+   "caption": "Example: 0.20 ÷ 0.80 = 0.25, so a 20% loss needs a 25% gain",
+   "tag": "ONE FORMULA",
+   "big_color": "acc",
+   "big_size": 84,
+   "pill2": "−20% NEEDS +25%",
+   "pill2_color": "acc",
+   "lines": [
+    {
+     "en": "There is one short formula for this, and it is worth writing in your journal.",
+     "fa": "برای این یک فرمول کوتاه هست که ارزش دارد در دفترچه‌ات بنویسی."
+    },
+    {
+     "en": "The gain you need is the loss, divided by one minus the loss.",
+     "fa": "سود لازم برابر است با ضرر، تقسیم بر یک منهای ضرر."
+    },
+    {
+     "en": "Take a twenty percent loss. Zero point two divided by zero point eight is zero point two five. So you need plus twenty-five percent to get back.",
+     "fa": "ضرر ۲۰ درصد را بگیر: ۰٫۲ تقسیم بر ۰٫۸ می‌شود ۰٫۲۵. پس برای برگشت، ۲۵ درصد سود لازم داری."
+    }
+   ]
+  },
+  {
+   "type": "points",
+   "chapter": "Recovery table",
+   "heading": "The recovery table",
+   "items": [
+    [
+     "−5%  needs  +5.3%",
+     "−10% needs +11.1%  ·  almost the same",
+     "up"
+    ],
+    [
+     "−20%  needs  +25%",
+     "−30% needs +42.9%  ·  it starts to hurt",
+     "acc"
+    ],
+    [
+     "−50%  needs  +100%",
+     "You must double what is left",
+     "dn"
+    ],
+    [
+     "−90%  needs  +900%",
+     "Ten times your money, just to be at zero",
+     "purp"
+    ]
+   ],
+   "lines": [
+    {
+     "en": "Now look at the whole table, step by step.",
+     "fa": "حالا کل جدول را قدم‌به‌قدم ببین."
+    },
+    {
+     "en": "Lose five percent, and you need five point three. Lose ten, and you need eleven point one. Almost the same number. That is a normal bad week or month.",
+     "fa": "۵ درصد ضرر، ۵٫۳ درصد سود لازم دارد. ۱۰ درصد ضرر، ۱۱٫۱ درصد. تقریباً همان عدد؛ این یک هفته یا ماه بد معمولی است."
+    },
+    {
+     "en": "Lose twenty, and you need twenty-five. Lose thirty, and you need almost forty-three. Now it starts to hurt.",
+     "fa": "۲۰ درصد ضرر، ۲۵ درصد لازم دارد. ۳۰ درصد ضرر، تقریباً ۴۳ درصد. حالا دردش شروع می‌شود."
+    },
+    {
+     "en": "Lose fifty, and you must double the money that is left.",
+     "fa": "۵۰ درصد ضرر کنی، باید پول باقی‌مانده را دو برابر کنی."
+    },
+    {
+     "en": "And after minus ninety percent you need plus nine hundred. Ten times your money, just to be at zero. For most people that account is finished.",
+     "fa": "و بعد از منفی ۹۰ درصد، مثبت ۹۰۰ درصد لازم داری؛ ده برابر کردن پول، فقط برای سربه‌سر شدن. برای بیشتر آدم‌ها آن حساب تمام شده است."
+    }
+   ]
+  },
+  {
+   "type": "compare",
+   "chapter": "Two holes",
+   "heading": "A small hole or a deep hole",
+   "columns": [
+    {
+     "title": "Stopped at −10%",
+     "color": "up",
+     "bullets": [
+      "Needs +11.1% to get back",
+      "Same size, same plan",
+      "No pressure to gamble"
+     ]
+    },
+    {
+     "title": "Kept going to −50%",
+     "color": "dn",
+     "bullets": [
+      "!Needs +100% to get back",
+      "!Feels forced to take big risks",
+      "!Big risks dig the hole deeper"
+     ]
+    }
+   ],
+   "column_lines": [
+    1,
+    2
+   ],
+   "verdict_line": 3,
+   "verdict": "Stay above −10% and the maths stays on your side",
+   "lines": [
+    {
+     "en": "This is why the monthly limit from lesson seventeen was exactly ten percent.",
+     "fa": "به همین دلیل حد ماهانهٔ درس هفدهم دقیقاً ۱۰ درصد بود."
+    },
+    {
+     "en": "The trader who stops at minus ten needs eleven percent. Same size, same plan, no pressure.",
+     "fa": "تریدری که در منفی ۱۰ می‌ایستد، ۱۱ درصد لازم دارد. همان حجم، همان برنامه، بدون فشار."
+    },
+    {
+     "en": "The trader who kept going to minus fifty needs one hundred percent. So he feels forced to take big risks, and big risks dig the hole deeper.",
+     "fa": "تریدری که تا منفی ۵۰ ادامه داده، ۱۰۰ درصد لازم دارد. پس حس می‌کند مجبور است ریسک بزرگ کند، و ریسک بزرگ چاله را عمیق‌تر می‌کند."
+    },
+    {
+     "en": "Stay above minus ten, and the maths stays on your side.",
+     "fa": "بالای منفی ۱۰ بمان، تا ریاضی طرف تو بماند."
+    }
+   ]
+  },
+  {
+   "type": "outro",
+   "chapter": "Next part",
+   "next": "Part 2: ten losses in a row",
+   "lines": [
+    {
+     "en": "In part two: what ten losses in a row do to three different accounts, and what Bitcoin itself teaches us about recovery.",
+     "fa": "در قسمت دوم: ده ضرر پشت سر هم با سه حساب مختلف چه می‌کند، و خود بیت‌کوین دربارهٔ جبران چه یادمان می‌دهد."
+    },
+    {
+     "en": "This is education, not financial advice.",
+     "fa": "این آموزش است، نه توصیهٔ مالی."
+    }
+   ]
+  }
+ ]
+}
