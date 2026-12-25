@@ -1,81 +1,82 @@
 voice: en-US-AndrewMultilingualNeural
-rendering ep17a: 160.7s
+rendering ep18a: 175.6s
 {
- "id": "ep17a",
- "duration": 160.7,
- "chapters": "0:00 Hook\n0:25 Why limits\n0:54 Losing streaks\n1:27 Two traders\n2:04 Revenge trading\n2:26 Next part",
- "long_bytes": 3204546,
- "short_bytes": 546054
+ "id": "ep18a",
+ "duration": 175.6,
+ "chapters": "0:00 Hook\n0:26 −50% then +50%\n0:57 Why it happens\n1:18 The formula\n1:38 Recovery table\n2:14 Two holes\n2:41 Next part",
+ "long_bytes": 3853785,
+ "short_bytes": 564166
 }
   github-release: rc=0 err=''
-  verify https://github.com/SIAMAK-PACAR/cryptoai-main-site/releases/download/academy-media/ep17a-long-1797844562.mp4: 200 application/octet-stream ok=True
+  verify https://github.com/SIAMAK-PACAR/cryptoai-main-site/releases/download/academy-media/ep18a-long-1798188977.mp4: 200 application/octet-stream ok=True
   github-release: rc=0 err=''
-  verify https://github.com/SIAMAK-PACAR/cryptoai-main-site/releases/download/academy-media/ep17a-short-1797844565.mp4: 200 application/octet-stream ok=True
+  verify https://github.com/SIAMAK-PACAR/cryptoai-main-site/releases/download/academy-media/ep18a-short-1798188979.mp4: 200 application/octet-stream ok=True
   github-release: rc=0 err=''
-  verify https://github.com/SIAMAK-PACAR/cryptoai-main-site/releases/download/academy-media/ep17a-thumb-1797844567.jpg: 200 application/octet-stream ok=True
+  verify https://github.com/SIAMAK-PACAR/cryptoai-main-site/releases/download/academy-media/ep18a-thumb-1798188982.jpg: 200 application/octet-stream ok=True
 {
- "id": "ep17a",
- "duration": 160.7,
- "chapters": "0:00 Hook\n0:25 Why limits\n0:54 Losing streaks\n1:27 Two traders\n2:04 Revenge trading\n2:26 Next part",
- "long_bytes": 3204546,
- "short_bytes": 546054,
- "long_url": "https://github.com/SIAMAK-PACAR/cryptoai-main-site/releases/download/academy-media/ep17a-long-1797844562.mp4",
- "short_url": "https://github.com/SIAMAK-PACAR/cryptoai-main-site/releases/download/academy-media/ep17a-short-1797844565.mp4",
- "thumb_url": "https://github.com/SIAMAK-PACAR/cryptoai-main-site/releases/download/academy-media/ep17a-thumb-1797844567.jpg",
- "built_at": "2026-12-21T09:16:09+00:00",
+ "id": "ep18a",
+ "duration": 175.6,
+ "chapters": "0:00 Hook\n0:26 −50% then +50%\n0:57 Why it happens\n1:18 The formula\n1:38 Recovery table\n2:14 Two holes\n2:41 Next part",
+ "long_bytes": 3853785,
+ "short_bytes": 564166,
+ "long_url": "https://github.com/SIAMAK-PACAR/cryptoai-main-site/releases/download/academy-media/ep18a-long-1798188977.mp4",
+ "short_url": "https://github.com/SIAMAK-PACAR/cryptoai-main-site/releases/download/academy-media/ep18a-short-1798188979.mp4",
+ "thumb_url": "https://github.com/SIAMAK-PACAR/cryptoai-main-site/releases/download/academy-media/ep18a-thumb-1798188982.jpg",
+ "built_at": "2026-12-25T08:56:23+00:00",
  "published": false
 }
 voice: en-US-AndrewMultilingualNeural
-rendering ep17b: 160.9s
+rendering ep18b: 192.3s
 {
- "id": "ep17b",
- "duration": 160.9,
- "chapters": "0:00 Hook\n0:12 The three limits\n0:52 On the account\n1:23 Max trades\n1:57 When the limit is hit\n2:27 Next part",
- "long_bytes": 3286482,
- "short_bytes": 613565
+ "id": "ep18b",
+ "duration": 192.3,
+ "chapters": "0:00 Hook\n0:15 10 losses in a row\n0:51 20 losses\n1:19 +10% and −10%\n1:55 Bitcoin's example\n2:29 Time to recover\n2:58 Next part",
+ "long_bytes": 3980942,
+ "short_bytes": 590767
 }
   github-release: rc=0 err=''
-  verify https://github.com/SIAMAK-PACAR/cryptoai-main-site/releases/download/academy-media/ep17b-long-1797845072.mp4: 200 application/octet-stream ok=True
+  verify https://github.com/SIAMAK-PACAR/cryptoai-main-site/releases/download/academy-media/ep18b-long-1798189322.mp4: 200 application/octet-stream ok=True
   github-release: rc=0 err=''
-  verify https://github.com/SIAMAK-PACAR/cryptoai-main-site/releases/download/academy-media/ep17b-short-1797845074.mp4: 200 application/octet-stream ok=True
+  verify https://github.com/SIAMAK-PACAR/cryptoai-main-site/releases/download/academy-media/ep18b-short-1798189325.mp4: 200 application/octet-stream ok=True
   github-release: rc=0 err=''
-  verify https://github.com/SIAMAK-PACAR/cryptoai-main-site/releases/download/academy-media/ep17b-thumb-1797845077.jpg: 200 application/octet-stream ok=True
+  verify https://github.com/SIAMAK-PACAR/cryptoai-main-site/releases/download/academy-media/ep18b-thumb-1798189327.jpg: 200 application/octet-stream ok=True
 {
- "id": "ep17b",
- "duration": 160.9,
- "chapters": "0:00 Hook\n0:12 The three limits\n0:52 On the account\n1:23 Max trades\n1:57 When the limit is hit\n2:27 Next part",
- "long_bytes": 3286482,
- "short_bytes": 613565,
- "long_url": "https://github.com/SIAMAK-PACAR/cryptoai-main-site/releases/download/academy-media/ep17b-long-1797845072.mp4",
- "short_url": "https://github.com/SIAMAK-PACAR/cryptoai-main-site/releases/download/academy-media/ep17b-short-1797845074.mp4",
- "thumb_url": "https://github.com/SIAMAK-PACAR/cryptoai-main-site/releases/download/academy-media/ep17b-thumb-1797845077.jpg",
- "built_at": "2026-12-21T09:24:38+00:00",
+ "id": "ep18b",
+ "duration": 192.3,
+ "chapters": "0:00 Hook\n0:15 10 losses in a row\n0:51 20 losses\n1:19 +10% and −10%\n1:55 Bitcoin's example\n2:29 Time to recover\n2:58 Next part",
+ "long_bytes": 3980942,
+ "short_bytes": 590767,
+ "long_url": "https://github.com/SIAMAK-PACAR/cryptoai-main-site/releases/download/academy-media/ep18b-long-1798189322.mp4",
+ "short_url": "https://github.com/SIAMAK-PACAR/cryptoai-main-site/releases/download/academy-media/ep18b-short-1798189325.mp4",
+ "thumb_url": "https://github.com/SIAMAK-PACAR/cryptoai-main-site/releases/download/academy-media/ep18b-thumb-1798189327.jpg",
+ "built_at": "2026-12-25T09:02:09+00:00",
  "published": false
 }
 voice: en-US-AndrewMultilingualNeural
-rendering ep17c: 205.9s
+rendering ep18c: 218.2s
+  ep18c-long.mp4: 4694230 bytes > limit, re-encoding smaller
 {
- "id": "ep17c",
- "duration": 205.9,
- "chapters": "0:00 Hook\n0:13 Mistakes\n0:49 Hard vs soft\n1:20 Practice in the app\n2:05 The fixed rules\n2:35 Recap\n3:02 Next lesson",
- "long_bytes": 4125441,
- "short_bytes": 611729
+ "id": "ep18c",
+ "duration": 218.2,
+ "chapters": "0:00 Hook\n0:14 The doubling trap\n0:49 Same 6 losses\n1:14 Mistakes\n1:46 Practice in the app\n2:24 The fixed rules\n2:51 Recap\n3:13 Next lesson",
+ "long_bytes": 3944299,
+ "short_bytes": 608223
 }
   github-release: rc=0 err=''
-  verify https://github.com/SIAMAK-PACAR/cryptoai-main-site/releases/download/academy-media/ep17c-long-1797845600.mp4: 200 application/octet-stream ok=True
+  verify https://github.com/SIAMAK-PACAR/cryptoai-main-site/releases/download/academy-media/ep18c-long-1798189822.mp4: 200 application/octet-stream ok=True
   github-release: rc=0 err=''
-  verify https://github.com/SIAMAK-PACAR/cryptoai-main-site/releases/download/academy-media/ep17c-short-1797845602.mp4: 200 application/octet-stream ok=True
+  verify https://github.com/SIAMAK-PACAR/cryptoai-main-site/releases/download/academy-media/ep18c-short-1798189824.mp4: 200 application/octet-stream ok=True
   github-release: rc=0 err=''
-  verify https://github.com/SIAMAK-PACAR/cryptoai-main-site/releases/download/academy-media/ep17c-thumb-1797845605.jpg: 200 application/octet-stream ok=True
+  verify https://github.com/SIAMAK-PACAR/cryptoai-main-site/releases/download/academy-media/ep18c-thumb-1798189827.jpg: 200 application/octet-stream ok=True
 {
- "id": "ep17c",
- "duration": 205.9,
- "chapters": "0:00 Hook\n0:13 Mistakes\n0:49 Hard vs soft\n1:20 Practice in the app\n2:05 The fixed rules\n2:35 Recap\n3:02 Next lesson",
- "long_bytes": 4125441,
- "short_bytes": 611729,
- "long_url": "https://github.com/SIAMAK-PACAR/cryptoai-main-site/releases/download/academy-media/ep17c-long-1797845600.mp4",
- "short_url": "https://github.com/SIAMAK-PACAR/cryptoai-main-site/releases/download/academy-media/ep17c-short-1797845602.mp4",
- "thumb_url": "https://github.com/SIAMAK-PACAR/cryptoai-main-site/releases/download/academy-media/ep17c-thumb-1797845605.jpg",
- "built_at": "2026-12-21T09:33:27+00:00",
+ "id": "ep18c",
+ "duration": 218.2,
+ "chapters": "0:00 Hook\n0:14 The doubling trap\n0:49 Same 6 losses\n1:14 Mistakes\n1:46 Practice in the app\n2:24 The fixed rules\n2:51 Recap\n3:13 Next lesson",
+ "long_bytes": 3944299,
+ "short_bytes": 608223,
+ "long_url": "https://github.com/SIAMAK-PACAR/cryptoai-main-site/releases/download/academy-media/ep18c-long-1798189822.mp4",
+ "short_url": "https://github.com/SIAMAK-PACAR/cryptoai-main-site/releases/download/academy-media/ep18c-short-1798189824.mp4",
+ "thumb_url": "https://github.com/SIAMAK-PACAR/cryptoai-main-site/releases/download/academy-media/ep18c-thumb-1798189827.jpg",
+ "built_at": "2026-12-25T09:10:28+00:00",
  "published": false
 }
