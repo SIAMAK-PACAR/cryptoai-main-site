@@ -1,0 +1,307 @@
+{
+ "id": "ep19c",
+ "number": 19,
+ "level": "STRATEGY",
+ "part": "3/3",
+ "title": "Multi-timeframe (part 3)",
+ "subtitle": "Mistakes and practice",
+ "yt_title": "Multi-Timeframe Mistakes + Practice Plan (Part 3/3) | Lesson 19 | اشتباه‌های چند تایم‌فریمی",
+ "summary_en": "Lesson 19 of the CryptoAI Academy course: multi-timeframe trading. Why the same coin can look like a buy and a sell at the same time, the job of each chart (daily = direction, 4-hour = zone, 1-hour = entry), the factor 4 to 6 rule, a complete long example and a complete short example with stop, target and 1% position size, the common mistakes, and how to test it in the CryptoAI practice app.",
+ "summary_fa": "درس نوزدهم دورهٔ آکادمی CryptoAI: معامله با چند تایم‌فریم. چرا یک کوین می‌تواند هم‌زمان شبیه خرید و فروش باشد، وظیفهٔ هر نمودار (روزانه = جهت، چهارساعته = ناحیه، یک‌ساعته = ورود)، قانون ضریب ۴ تا ۶، یک مثال کامل لانگ و یک مثال کامل شورت با استاپ، هدف و حجم با ریسک ۱٪، اشتباه‌های رایج، و روش تست آن در اپ تمرینی CryptoAI.",
+ "thumb": {
+  "lines": [
+   "3 CHARTS",
+   "1 TRADE · 3/3"
+  ],
+  "fa": "چند تایم‌فریمی",
+  "icon": "chain",
+  "color": "up"
+ },
+ "short_scenes": [
+  1
+ ],
+ "short_hook": "3 mistakes with timeframes",
+ "short_hook_fa": "سه اشتباه در تایم‌فریم‌ها",
+ "scenes": [
+  {
+   "type": "title",
+   "chapter": "Hook",
+   "lines": [
+    {
+     "en": "Part three. The method is simple. So why do so many traders still end up on the wrong side of the trend?",
+     "fa": "قسمت سوم. روش ساده است. پس چرا این همه تریدر باز هم در سمت اشتباه روند قرار می‌گیرند؟"
+    },
+    {
+     "en": "Because they start with the small chart, and then search for a big chart that agrees.",
+     "fa": "چون از نمودار کوچک شروع می‌کنند، و بعد دنبال نمودار بزرگی می‌گردند که موافق باشد."
+    }
+   ]
+  },
+  {
+   "type": "warning",
+   "chapter": "Mistakes",
+   "heading": "3 mistakes with timeframes",
+   "items": [
+    "Changing the timeframe after you enter",
+    "Collecting charts until one says yes",
+    "Acting before the candle has closed"
+   ],
+   "lines": [
+    {
+     "en": "Three very common mistakes.",
+     "fa": "سه اشتباه که خیلی رایج‌اند."
+    },
+    {
+     "en": "One. You enter on the one-hour chart, it goes against you, and suddenly it is a daily trade. No. The stop belongs to the plan, not to your hope.",
+     "fa": "یک: با نمودار یک‌ساعته وارد می‌شوی، خلاف تو می‌رود، و ناگهان می‌شود معاملهٔ روزانه. نه؛ استاپ مال برنامه است، نه امید تو."
+    },
+    {
+     "en": "Two. Opening chart after chart until one of them agrees with you. That is not analysis. That is looking for permission.",
+     "fa": "دو: باز کردن نمودار پشت نمودار تا یکی با تو موافق شود. این تحلیل نیست؛ دنبال اجازه گشتن است."
+    },
+    {
+     "en": "Three. Acting before the candle has closed. A four-hour candle can look perfect, and turn completely in its last ten minutes.",
+     "fa": "سه: عمل کردن قبل از بسته شدن کندل. یک کندل چهارساعته می‌تواند عالی به نظر برسد و در ده دقیقهٔ آخر کاملاً برگردد."
+    }
+   ]
+  },
+  {
+   "type": "compare",
+   "chapter": "Top-down",
+   "heading": "Bottom-up or top-down?",
+   "columns": [
+    {
+     "title": "Bottom-up",
+     "color": "dn",
+     "bullets": [
+      "!Sees a move on the 1-hour chart",
+      "!Then looks for a reason",
+      "!Often trades against the trend"
+     ]
+    },
+    {
+     "title": "Top-down",
+     "color": "up",
+     "bullets": [
+      "Direction first: daily",
+      "Then the zone: 4 hours",
+      "Then the entry: 1 hour, or no trade"
+     ]
+    }
+   ],
+   "column_lines": [
+    1,
+    2
+   ],
+   "verdict_line": 3,
+   "verdict": "Charts disagree?  No trade.",
+   "lines": [
+    {
+     "en": "The order in which you open the charts changes everything.",
+     "fa": "ترتیبی که نمودارها را باز می‌کنی همه‌چیز را عوض می‌کند."
+    },
+    {
+     "en": "Bottom-up. You see a move on the small chart, you get excited, and then you search for a reason.",
+     "fa": "از پایین به بالا: حرکتی در نمودار کوچک می‌بینی، هیجان‌زده می‌شوی، و بعد دنبال دلیل می‌گردی."
+    },
+    {
+     "en": "Top-down. First the direction, then the zone, then the entry. Most days, it ends with no trade, and that is fine.",
+     "fa": "از بالا به پایین: اول جهت، بعد ناحیه، بعد ورود. بیشتر روزها به معامله‌ای نمی‌رسد، و این اشکالی ندارد."
+    },
+    {
+     "en": "And if the charts disagree, there is no trade. The market is open every day.",
+     "fa": "و اگر نمودارها با هم موافق نیستند، معامله‌ای نیست. بازار هر روز باز است."
+    }
+   ]
+  },
+  {
+   "type": "points",
+   "chapter": "Your 3 charts",
+   "heading": "Pick one set and keep it",
+   "items": [
+    [
+     "1D → 4H → 1H",
+     "Our set for this course. A few checks a day",
+     "up"
+    ],
+    [
+     "1W → 1D → 4H",
+     "Very little time: one or two checks a day",
+     "blue"
+    ],
+    [
+     "4H → 1H → 15 min",
+     "Many hours at the screen, more fees, more noise",
+     "dn"
+    ]
+   ],
+   "lines": [
+    {
+     "en": "Which three charts should you use? It depends on your life, not on the market.",
+     "fa": "از کدام سه نمودار استفاده کنی؟ به زندگی تو بستگی دارد، نه به بازار."
+    },
+    {
+     "en": "In this course we use daily, four hours, one hour. A few checks a day are enough.",
+     "fa": "در این دوره از روزانه، چهارساعته و یک‌ساعته استفاده می‌کنیم. روزی چند بار نگاه کردن کافی است."
+    },
+    {
+     "en": "Very little time? Move everything one step up. Weekly, daily, four hours.",
+     "fa": "وقتت خیلی کم است؟ همه را یک پله بالا ببر: هفتگی، روزانه، چهارساعته."
+    },
+    {
+     "en": "The fast set needs many hours at the screen, and you pay more fees. It is not for beginners. Pick one set, and keep it for all one hundred practice trades.",
+     "fa": "مجموعهٔ سریع ساعت‌های زیادی پای صفحه می‌خواهد و کارمزد بیشتری دارد؛ برای تازه‌کار نیست. یک مجموعه انتخاب کن و در هر صد معاملهٔ تمرینی نگهش دار."
+    }
+   ]
+  },
+  {
+   "type": "points",
+   "chapter": "Practice in the app",
+   "heading": "Practice: 10 trades with 3 charts",
+   "items": [
+    [
+     "Read top-down on TradingView",
+     "Daily → 4H → 1H, always in this order",
+     "up"
+    ],
+    [
+     "Write 3 words in the journal",
+     "For example: up · support · turning up",
+     "acc"
+    ],
+    [
+     "Trade it in the practice app",
+     "Only when all three agree, 1% risk, stop set",
+     "blue"
+    ],
+    [
+     "Tag it: ALIGNED or MIXED",
+     "Compare both groups in R on Sunday",
+     "purp"
+    ]
+   ],
+   "lines": [
+    {
+     "en": "Your practice for this week. Ten trades in the CryptoAI practice app.",
+     "fa": "تمرین این هفته: ده معامله در اپ تمرینی CryptoAI."
+    },
+    {
+     "en": "Before each trade, open TradingView and read top-down. Daily, four hours, one hour. Always in this order.",
+     "fa": "قبل از هر معامله TradingView را باز کن و از بالا به پایین بخوان: روزانه، چهارساعته، یک‌ساعته. همیشه با همین ترتیب."
+    },
+    {
+     "en": "Write three words in your journal. For example: up, support, turning up.",
+     "fa": "سه کلمه در دفترچه بنویس. مثلاً: صعودی، حمایت، در حال برگشت به بالا."
+    },
+    {
+     "en": "If all three agree, place the trade in the practice app. One percent of the current balance, and the stop set before you click.",
+     "fa": "اگر هر سه موافق بودند، معامله را در اپ تمرینی بگذار: یک درصد موجودی فعلی، و استاپ قبل از کلیک."
+    },
+    {
+     "en": "Then tag your older trades too. Aligned, or mixed. In the Sunday review, compare the expectancy of both groups. Let your own numbers convince you.",
+     "fa": "بعد معامله‌های قبلی‌ات را هم برچسب بزن: هم‌راستا یا مخلوط. در مرور یکشنبه امید ریاضی دو گروه را مقایسه کن. بگذار عددهای خودت قانعت کنند."
+    }
+   ]
+  },
+  {
+   "type": "points",
+   "chapter": "The fixed rules",
+   "heading": "The 5 rules of this course",
+   "items": [
+    [
+     "1% max risk per trade",
+     "Three charts agreeing is not a reason for 2%",
+     "acc"
+    ],
+    [
+     "No trade without a stop",
+     "Behind the 4-hour zone",
+     "dn"
+    ],
+    [
+     "Max 5x, isolated only",
+     "For longs and for shorts",
+     "purp"
+    ],
+    [
+     "Practice app first",
+     "Education, not signals",
+     "blue"
+    ]
+   ],
+   "lines": [
+    {
+     "en": "The five rules stay the same, also when the charts look perfect.",
+     "fa": "پنج قانون همان می‌ماند، حتی وقتی نمودارها عالی به نظر می‌رسند."
+    },
+    {
+     "en": "One percent risk. Three charts that agree are not a reason to risk two.",
+     "fa": "یک درصد ریسک. موافق بودن سه نمودار دلیلی برای دو درصد ریسک نیست."
+    },
+    {
+     "en": "No trade without a stop. It goes behind the four-hour zone, not at a random distance.",
+     "fa": "هیچ معامله‌ای بدون استاپ؛ پشت ناحیهٔ چهارساعته، نه در یک فاصلهٔ اتفاقی."
+    },
+    {
+     "en": "Five times leverage at most, isolated only. The practice app first. And this is education, not buy or sell signals.",
+     "fa": "حداکثر اهرم پنج، فقط Isolated. اول اپ تمرینی. و این آموزش است، نه سیگنال خرید و فروش."
+    }
+   ]
+  },
+  {
+   "type": "points",
+   "chapter": "Recap",
+   "heading": "Recap",
+   "items": [
+    [
+     "Daily = direction",
+     "4 hours = zone  ·  1 hour = entry",
+     "up"
+    ],
+    [
+     "Always top-down",
+     "Big chart first, small chart last",
+     "acc"
+    ],
+    [
+     "Charts disagree = no trade",
+     "Wait for the candle to close",
+     "dn"
+    ]
+   ],
+   "lines": [
+    {
+     "en": "Quick recap of lesson nineteen.",
+     "fa": "جمع‌بندی سریع درس نوزدهم."
+    },
+    {
+     "en": "Three charts, three jobs. Daily for the direction, four hours for the zone, one hour for the entry.",
+     "fa": "سه نمودار، سه وظیفه: روزانه برای جهت، چهارساعته برای ناحیه، یک‌ساعته برای ورود."
+    },
+    {
+     "en": "Always from big to small.",
+     "fa": "همیشه از بزرگ به کوچک."
+    },
+    {
+     "en": "And if they disagree, or the candle is still open, you wait.",
+     "fa": "و اگر موافق نیستند، یا کندل هنوز باز است، صبر می‌کنی."
+    }
+   ]
+  },
+  {
+   "type": "outro",
+   "chapter": "Next lesson",
+   "next": "Lesson 20: The pullback strategy for longs",
+   "lines": [
+    {
+     "en": "Next lesson we turn this into a complete strategy. The pullback strategy for longs, with exact rules you can test.",
+     "fa": "درس بعد این را به یک استراتژی کامل تبدیل می‌کنیم: استراتژی پولبک برای لانگ، با قانون‌های دقیقی که می‌توانی تست کنی."
+    },
+    {
+     "en": "Free lessons and live top trader alerts are on our Telegram, and the practice app is on our website. Links in the description. This is education, not financial advice.",
+     "fa": "درس‌های رایگان و هشدار زندهٔ تریدرهای برتر در تلگرام ماست و اپ تمرینی روی سایت ما؛ لینک‌ها در توضیحات. این آموزش است، نه توصیهٔ مالی."
+    }
+   ]
+  }
+ ]
+}

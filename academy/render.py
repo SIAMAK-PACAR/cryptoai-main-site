@@ -637,6 +637,24 @@ def _agg(cs, k):
     return out
 
 
+_MTF: dict = {}
+
+
+def make_mtf(kind="up", seed=5, days=42):
+    """One consistent 1-hour series (24 bars a day): daily trend, a counter-trend pullback at the end, then a small turn."""
+    key = (kind, seed, days)
+    if key not in _MTF:
+        rnd = random.Random(seed); T = days * 24; sg = 1 if kind == "up" else -1; out = []; w_ = 0.0; prev = None
+        for h in range(T + 1):
+            w_ = w_ * 0.93 + rnd.uniform(-0.32, 0.32)
+            v = 100 + sg * (0.9 * h / 24 - 5.0 * math.cos(2 * math.pi * (h - (T - 14)) / 240)) + w_
+            if prev is not None:
+                out.append((prev, max(prev, v) + rnd.uniform(0.03, 0.3), min(prev, v) - rnd.uniform(0.03, 0.3), v))
+            prev = v
+        _MTF[key] = out
+    return _MTF[key]
+
+
 def sc_frames(im, c, t):
     """The same market on several timeframes, side by side; each panel appears on its line."""
     heading(im, c, t)
@@ -646,7 +664,11 @@ def sc_frames(im, c, t):
         a = appear(t, c.L(pn["line"]))
         if a <= 0:
             continue
-        cs = _agg(CS, pn.get("k", 1))[-pn.get("last", 40):]
+        src = CS
+        if c.sc.get("mtf"):                       # same market on every panel; "cut" hides the last hours
+            src = make_mtf(c.sc["mtf"], c.sc.get("seed", 5)); src = src[:len(src) - c.sc.get("cut", 0)]
+            src = src[len(src) % pn.get("k", 1):]
+        cs = _agg(src, pn.get("k", 1))[-pn.get("last", 40):]
         act = cur == pn["line"]; col = COL.get(pn.get("color", "blue"), BLUE)
         x0 = 110 + k * (w + 30)
         def pnl(ov, pn=pn, cs=cs, act=act, col=col, x0=x0):
@@ -654,6 +676,9 @@ def sc_frames(im, c, t):
             dd.rounded_rectangle((s(x0), s(240), s(x0 + w), s(800)), radius=s(16), fill=PANEL, outline=col + ((255,) if act else (70,)), width=s(3 if act else 2))
             dd.text((s(x0 + 24), s(258)), pn["title"], font=F("InterDisplay-Bold.otf", 36), fill=col if act else TXT)
             dd.text((s(x0 + 24), s(306)), pn.get("sub", ""), font=F("Inter-Regular.otf", 21), fill=MUTE)
+            if pn.get("tag"):
+                f = F("Inter-Bold.otf", 24); tw = dd.textlength(pn["tag"], font=f) + s(28)
+                pill(dd, (s(x0 + w - 24) - tw, s(262)), pn["tag"], f, BG if col in (UP, ACC) else (255, 255, 255), col, (14, 7))
             lo_ = min(x[2] for x in cs); hi_ = max(x[1] for x in cs)
             yy = lambda v: s(770 - (v - lo_) / max(1e-9, hi_ - lo_) * 400)
             st = (w - 48) / len(cs)

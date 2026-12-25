@@ -1,0 +1,272 @@
+{
+ "id": "ep19a",
+ "number": 19,
+ "level": "STRATEGY",
+ "part": "1/3",
+ "title": "Multi-timeframe (part 1)",
+ "subtitle": "Which chart should you believe?",
+ "yt_title": "Daily Says Buy, 1-Hour Says Sell? (Part 1/3) | Lesson 19 | چند تایم‌فریمی",
+ "summary_en": "Lesson 19 of the CryptoAI Academy course: multi-timeframe trading. Why the same coin can look like a buy and a sell at the same time, the job of each chart (daily = direction, 4-hour = zone, 1-hour = entry), the factor 4 to 6 rule, a complete long example and a complete short example with stop, target and 1% position size, the common mistakes, and how to test it in the CryptoAI practice app.",
+ "summary_fa": "درس نوزدهم دورهٔ آکادمی CryptoAI: معامله با چند تایم‌فریم. چرا یک کوین می‌تواند هم‌زمان شبیه خرید و فروش باشد، وظیفهٔ هر نمودار (روزانه = جهت، چهارساعته = ناحیه، یک‌ساعته = ورود)، قانون ضریب ۴ تا ۶، یک مثال کامل لانگ و یک مثال کامل شورت با استاپ، هدف و حجم با ریسک ۱٪، اشتباه‌های رایج، و روش تست آن در اپ تمرینی CryptoAI.",
+ "thumb": {
+  "lines": [
+   "3 CHARTS",
+   "1 TRADE"
+  ],
+  "fa": "چند تایم‌فریمی",
+  "icon": "chain",
+  "color": "up"
+ },
+ "short_scenes": [
+  1
+ ],
+ "short_hook": "1h says SELL. Daily says BUY. Who is right?",
+ "short_hook_fa": "کدام نمودار درست می‌گوید؟",
+ "scenes": [
+  {
+   "type": "title",
+   "chapter": "Hook",
+   "lines": [
+    {
+     "en": "You open the one-hour chart. Everything is red, so you go short. The next day, price is far above your stop.",
+     "fa": "نمودار یک‌ساعته را باز می‌کنی. همه‌چیز قرمز است، پس شورت می‌گیری. روز بعد قیمت خیلی بالاتر از استاپ توست."
+    },
+    {
+     "en": "The chart was not wrong. You were only looking at a small piece of a much bigger picture.",
+     "fa": "نمودار اشتباه نمی‌کرد؛ تو فقط تکهٔ کوچکی از یک تصویر خیلی بزرگ‌تر را می‌دیدی."
+    },
+    {
+     "en": "Lesson nineteen, in three parts. How to use three charts together, so you trade with the big trend, not against it.",
+     "fa": "درس نوزدهم، در سه قسمت: چطور از سه نمودار با هم استفاده کنی تا هم‌جهت با روند بزرگ معامله کنی، نه خلاف آن."
+    }
+   ]
+  },
+  {
+   "type": "frames",
+   "chapter": "One coin, 3 stories",
+   "heading": "Same coin, same minute",
+   "mtf": "up",
+   "cut": 14,
+   "panels": [
+    {
+     "k": 1,
+     "last": 44,
+     "title": "1 hour",
+     "sub": "last 2 days",
+     "line": 0,
+     "color": "dn",
+     "tag": "▼ DOWN"
+    },
+    {
+     "k": 4,
+     "last": 44,
+     "title": "4 hours",
+     "sub": "last 7 days",
+     "line": 1,
+     "color": "acc",
+     "tag": "PULLBACK"
+    },
+    {
+     "k": 24,
+     "last": 40,
+     "title": "1 day",
+     "sub": "last 40 days",
+     "line": 2,
+     "color": "up",
+     "tag": "▲ UP"
+    }
+   ],
+   "lines": [
+    {
+     "en": "The one-hour chart says sell. Lower highs, lower lows, red candles.",
+     "fa": "نمودار یک‌ساعته می‌گوید بفروش: سقف‌های پایین‌تر، کف‌های پایین‌تر، کندل‌های قرمز."
+    },
+    {
+     "en": "Zoom out to four hours. Now it looks different. A strong rise first, and then a drop.",
+     "fa": "به چهارساعته برو. حالا فرق می‌کند: اول یک رشد قوی، بعد یک افت."
+    },
+    {
+     "en": "Zoom out again, to the daily chart. A clear uptrend. That scary drop is just one more small dip in it.",
+     "fa": "باز هم دورتر، نمودار روزانه: یک روند صعودی روشن. آن افت ترسناک فقط یک عقب‌نشینی کوچک دیگر در آن است."
+    },
+    {
+     "en": "It is the same coin, at the same minute. Who is right? All three. But the bigger chart is the stronger one, so it decides the direction.",
+     "fa": "همان کوین، در همان دقیقه. کدام درست می‌گوید؟ هر سه. ولی نمودار بزرگ‌تر قوی‌تر است، پس جهت را آن تعیین می‌کند."
+    }
+   ]
+  },
+  {
+   "type": "points",
+   "chapter": "Three jobs",
+   "heading": "Three charts, three jobs",
+   "items": [
+    [
+     "1 day  =  DIRECTION",
+     "Only longs, only shorts, or no trade",
+     "up"
+    ],
+    [
+     "4 hours  =  ZONE",
+     "Where is support or resistance?",
+     "acc"
+    ],
+    [
+     "1 hour  =  ENTRY",
+     "When exactly, and where is the stop?",
+     "blue"
+    ]
+   ],
+   "lines": [
+    {
+     "en": "The trick is to give every chart only one job.",
+     "fa": "ترفندش این است که به هر نمودار فقط یک وظیفه بدهی."
+    },
+    {
+     "en": "The daily chart gives the direction. It answers one question. Am I looking for longs, for shorts, or for nothing?",
+     "fa": "نمودار روزانه جهت را می‌دهد. به یک سؤال جواب می‌دهد: دنبال لانگ هستم، دنبال شورت، یا هیچ‌کدام؟"
+    },
+    {
+     "en": "The four-hour chart gives the zone. The support or resistance from lesson eight, where you want to do business.",
+     "fa": "نمودار چهارساعته ناحیه را می‌دهد: همان حمایت یا مقاومت درس هشت که می‌خواهی آنجا معامله کنی."
+    },
+    {
+     "en": "And the one-hour chart gives the entry. The exact moment, and the place for your stop.",
+     "fa": "و نمودار یک‌ساعته ورود را می‌دهد: لحظهٔ دقیق، و جای استاپ."
+    }
+   ]
+  },
+  {
+   "type": "number",
+   "chapter": "The factor rule",
+   "heading": "How far apart should the charts be?",
+   "big": "1D  →  4H  →  1H",
+   "caption": "One daily candle = 6 four-hour candles.  One 4-hour candle = 4 one-hour candles.",
+   "tag": "FACTOR 4 TO 6",
+   "big_color": "acc",
+   "big_size": 110,
+   "pill2": "3 CHARTS ARE ENOUGH",
+   "pill2_color": "up",
+   "lines": [
+    {
+     "en": "Why these three? Because each step should be about four to six times bigger than the one below.",
+     "fa": "چرا این سه تا؟ چون هر پله باید حدود چهار تا شش برابر پلهٔ پایین‌ترش باشد."
+    },
+    {
+     "en": "One daily candle contains six four-hour candles. One four-hour candle contains four one-hour candles.",
+     "fa": "یک کندل روزانه شش کندل چهارساعته دارد، و یک کندل چهارساعته چهار کندل یک‌ساعته."
+    },
+    {
+     "en": "If the charts are too close, like one hour and forty-five minutes, they show you the same thing twice. If they are too far apart, you lose the connection.",
+     "fa": "اگر خیلی نزدیک باشند، مثل یک‌ساعته و چهل‌وپنج دقیقه، یک چیز را دو بار نشان می‌دهند. اگر خیلی دور باشند، ارتباطشان گم می‌شود."
+    },
+    {
+     "en": "And three charts are enough. With seven, you will always find one that agrees with your wish.",
+     "fa": "و سه نمودار کافی است. با هفت تا، همیشه یکی پیدا می‌شود که با آرزوی تو موافق باشد."
+    }
+   ]
+  },
+  {
+   "type": "trend",
+   "chapter": "Read the daily",
+   "heading": "Step 1: read the daily direction",
+   "regime": "up",
+   "seed": 8,
+   "emas": [
+    {
+     "n": 50,
+     "color": "blue",
+     "line": 1
+    },
+    {
+     "n": 200,
+     "color": "purp",
+     "line": 1
+    }
+   ],
+   "swings": {
+    "line": 2,
+    "until": 3
+   },
+   "notes": [
+    {
+     "line": 3,
+     "text": "▲ LONG ONLY  ·  daily uptrend",
+     "color": "up"
+    }
+   ],
+   "lines": [
+    {
+     "en": "So we always start at the top, on the daily chart. You already have the tools from lesson nine.",
+     "fa": "پس همیشه از بالا شروع می‌کنیم، از نمودار روزانه. ابزارش را از درس نه داری."
+    },
+    {
+     "en": "Add EMA fifty and EMA two hundred. Is price above both, and is the fifty above the two hundred?",
+     "fa": "EMA پنجاه و EMA دویست را اضافه کن. قیمت بالای هر دوست، و پنجاه بالای دویست؟"
+    },
+    {
+     "en": "Then look at the swings. Higher highs and higher lows.",
+     "fa": "بعد به نوسان‌ها نگاه کن: سقف‌های بالاتر و کف‌های بالاتر."
+    },
+    {
+     "en": "Both say up. So today we look only for longs. Shorts are off the table, even if the one-hour chart looks terrible.",
+     "fa": "هر دو می‌گویند صعودی. پس امروز فقط دنبال لانگ هستیم. شورت کنار می‌رود، حتی اگر یک‌ساعته وحشتناک به نظر برسد."
+    }
+   ]
+  },
+  {
+   "type": "points",
+   "chapter": "3 answers",
+   "heading": "The daily chart has only 3 answers",
+   "items": [
+    [
+     "▲ Uptrend: look for LONGS only",
+     "Price above EMA 50 and 200, higher lows",
+     "up"
+    ],
+    [
+     "▼ Downtrend: look for SHORTS only",
+     "Price below EMA 50 and 200, lower highs",
+     "dn"
+    ],
+    [
+     "↔ Sideways or unclear: NO TRADE",
+     "Flat, tangled EMAs. Waiting is a position too",
+     "acc"
+    ]
+   ],
+   "lines": [
+    {
+     "en": "The daily chart can only give you three answers.",
+     "fa": "نمودار روزانه فقط سه جواب می‌تواند بدهد."
+    },
+    {
+     "en": "Uptrend. We look for longs.",
+     "fa": "روند صعودی: دنبال لانگ هستیم."
+    },
+    {
+     "en": "Downtrend. We look for shorts.",
+     "fa": "روند نزولی: دنبال شورت هستیم."
+    },
+    {
+     "en": "Sideways, or you are not sure? No trade. If you need more than ten seconds to see the trend, it is not clear enough.",
+     "fa": "رنج، یا مطمئن نیستی؟ معامله نکن. اگر دیدن روند بیش از ده ثانیه طول بکشد، به اندازهٔ کافی روشن نیست."
+    }
+   ]
+  },
+  {
+   "type": "outro",
+   "chapter": "Next part",
+   "next": "Part 2: one long and one short, step by step",
+   "lines": [
+    {
+     "en": "In part two: a complete long and a complete short, through all three charts, with stop, target and position size.",
+     "fa": "در قسمت دوم: یک لانگ کامل و یک شورت کامل، از هر سه نمودار، با استاپ، هدف و حجم."
+    },
+    {
+     "en": "This is education, not financial advice.",
+     "fa": "این آموزش است، نه توصیهٔ مالی."
+    }
+   ]
+  }
+ ]
+}

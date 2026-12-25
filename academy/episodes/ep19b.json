@@ -1,0 +1,374 @@
+{
+ "id": "ep19b",
+ "number": 19,
+ "level": "STRATEGY",
+ "part": "2/3",
+ "title": "Multi-timeframe (part 2)",
+ "subtitle": "One long and one short, step by step",
+ "yt_title": "3 Timeframes, 1 Trade: Long & Short Example (Part 2/3) | Lesson 19 | مثال لانگ و شورت",
+ "summary_en": "Lesson 19 of the CryptoAI Academy course: multi-timeframe trading. Why the same coin can look like a buy and a sell at the same time, the job of each chart (daily = direction, 4-hour = zone, 1-hour = entry), the factor 4 to 6 rule, a complete long example and a complete short example with stop, target and 1% position size, the common mistakes, and how to test it in the CryptoAI practice app.",
+ "summary_fa": "درس نوزدهم دورهٔ آکادمی CryptoAI: معامله با چند تایم‌فریم. چرا یک کوین می‌تواند هم‌زمان شبیه خرید و فروش باشد، وظیفهٔ هر نمودار (روزانه = جهت، چهارساعته = ناحیه، یک‌ساعته = ورود)، قانون ضریب ۴ تا ۶، یک مثال کامل لانگ و یک مثال کامل شورت با استاپ، هدف و حجم با ریسک ۱٪، اشتباه‌های رایج، و روش تست آن در اپ تمرینی CryptoAI.",
+ "thumb": {
+  "lines": [
+   "3 CHARTS",
+   "1 TRADE · 2/3"
+  ],
+  "fa": "چند تایم‌فریمی",
+  "icon": "chain",
+  "color": "up"
+ },
+ "short_scenes": [
+  1
+ ],
+ "short_hook": "3 charts, 1 trade: how pros line them up",
+ "short_hook_fa": "سه نمودار، یک معامله",
+ "scenes": [
+  {
+   "type": "title",
+   "chapter": "Hook",
+   "lines": [
+    {
+     "en": "Part two. Direction, zone, entry. Let's walk through one long and one short, from the daily chart down to the click.",
+     "fa": "قسمت دوم. جهت، ناحیه، ورود. یک لانگ و یک شورت را از نمودار روزانه تا لحظهٔ کلیک با هم می‌رویم."
+    },
+    {
+     "en": "The prices are only examples. What matters is the order of the steps.",
+     "fa": "قیمت‌ها فقط مثال‌اند. چیزی که مهم است ترتیب قدم‌هاست."
+    }
+   ]
+  },
+  {
+   "type": "frames",
+   "chapter": "The long: charts",
+   "heading": "The long: from big to small",
+   "mtf": "up",
+   "panels": [
+    {
+     "k": 24,
+     "last": 40,
+     "title": "1 day",
+     "sub": "1. direction",
+     "line": 0,
+     "color": "up",
+     "tag": "▲ UP"
+    },
+    {
+     "k": 4,
+     "last": 44,
+     "title": "4 hours",
+     "sub": "2. zone",
+     "line": 1,
+     "color": "acc",
+     "tag": "AT SUPPORT"
+    },
+    {
+     "k": 1,
+     "last": 44,
+     "title": "1 hour",
+     "sub": "3. entry",
+     "line": 2,
+     "color": "blue",
+     "tag": "TURNING UP"
+    }
+   ],
+   "lines": [
+    {
+     "en": "Step one, the daily chart. A clear uptrend. So we want longs only.",
+     "fa": "قدم اول، نمودار روزانه: روند صعودی روشن. پس فقط لانگ می‌خواهیم."
+    },
+    {
+     "en": "Step two, the four-hour chart. Price has pulled back, down to a support zone. This is where we get interested. Not at the top.",
+     "fa": "قدم دوم، نمودار چهارساعته: قیمت عقب نشسته و به ناحیهٔ حمایت رسیده. اینجا برایمان جالب می‌شود، نه در سقف."
+    },
+    {
+     "en": "Step three, the one-hour chart. The fall stops, and price starts to turn up. We wait for a one-hour candle to close above the last small high.",
+     "fa": "قدم سوم، نمودار یک‌ساعته: ریزش می‌ایستد و قیمت شروع به برگشت می‌کند. صبر می‌کنیم یک کندل یک‌ساعته بالای آخرین سقف کوچک بسته شود."
+    },
+    {
+     "en": "Now all three point the same way. That is called alignment, and only now do we think about an order.",
+     "fa": "حالا هر سه یک جهت را نشان می‌دهند. به این هم‌راستایی می‌گویند، و تازه حالا به سفارش فکر می‌کنیم."
+    }
+   ]
+  },
+  {
+   "type": "ladder",
+   "chapter": "The long: order",
+   "heading": "The long: entry, stop, target",
+   "range": [
+    60000,
+    68000
+   ],
+   "price": 66000,
+   "moves": [
+    {
+     "line": 0,
+     "to": 62000,
+     "dur": 2.2,
+     "delay": 0.6
+    },
+    {
+     "line": 1,
+     "to": 62400,
+     "dur": 1.2,
+     "delay": 0.4
+    },
+    {
+     "line": 4,
+     "to": 65200,
+     "dur": 2.4,
+     "delay": 0.6
+    }
+   ],
+   "levels": [
+    {
+     "line": 0,
+     "price": 61700,
+     "label": "4H support",
+     "color": "acc"
+    },
+    {
+     "line": 1,
+     "price": 62400,
+     "label": "▲ LONG",
+     "color": "up"
+    },
+    {
+     "line": 2,
+     "price": 61000,
+     "label": "Stop",
+     "color": "dn"
+    },
+    {
+     "line": 3,
+     "price": 65200,
+     "label": "Target 2R",
+     "color": "blue"
+    }
+   ],
+   "notes": [
+    {
+     "line": 2,
+     "until": 3,
+     "text": "Risk per BTC: 1,400  =  1R",
+     "color": "dn",
+     "y": 290
+    },
+    {
+     "line": 3,
+     "until": 4,
+     "text": "Reward per BTC: 2,800  =  2R",
+     "color": "up",
+     "y": 290
+    },
+    {
+     "line": 4,
+     "text": "In this example +2R. It can also be −1R.",
+     "color": "acc",
+     "y": 290
+    }
+   ],
+   "lines": [
+    {
+     "en": "Here are the numbers. Price pulls back to the four-hour support, near sixty-two thousand.",
+     "fa": "این هم عددها. قیمت تا حمایت چهارساعته عقب می‌نشیند، نزدیک ۶۲ هزار."
+    },
+    {
+     "en": "The one-hour candle closes back up. Entry, sixty-two thousand four hundred.",
+     "fa": "کندل یک‌ساعته رو به بالا بسته می‌شود. ورود: ۶۲ هزار و ۴۰۰."
+    },
+    {
+     "en": "The stop goes below the zone, at sixty-one thousand. If price gets there, the idea is wrong. The distance is one thousand four hundred dollars. That is one R.",
+     "fa": "استاپ زیر ناحیه می‌رود، روی ۶۱ هزار. اگر قیمت به آنجا برسد، ایده اشتباه بوده. فاصله ۱۴۰۰ دلار است؛ یعنی یک R."
+    },
+    {
+     "en": "The target is two R. Two thousand eight hundred higher, at sixty-five thousand two hundred.",
+     "fa": "هدف دو R است: ۲۸۰۰ دلار بالاتر، روی ۶۵ هزار و ۲۰۰."
+    },
+    {
+     "en": "In this example price reaches the target. Sometimes it will hit the stop instead, and that is a normal cost of one R.",
+     "fa": "در این مثال قیمت به هدف می‌رسد. گاهی هم به استاپ می‌خورد، و آن هزینهٔ معمولی یک R است."
+    }
+   ]
+  },
+  {
+   "type": "number",
+   "chapter": "Position size",
+   "heading": "The size comes from the stop",
+   "big": "$100 ÷ $1,400 = 0.071 BTC",
+   "caption": "0.071 BTC × 62,400 = about $4,450 position on a $10,000 account",
+   "tag": "1% RISK OF 10,000 TEST USDT",
+   "big_color": "acc",
+   "big_size": 84,
+   "pill2": "NO LEVERAGE NEEDED",
+   "pill2_color": "up",
+   "lines": [
+    {
+     "en": "How big is the position? The same formula as always. Risk, divided by the stop distance.",
+     "fa": "حجم معامله چقدر است؟ همان فرمول همیشگی: ریسک تقسیم بر فاصلهٔ استاپ."
+    },
+    {
+     "en": "One percent of ten thousand is one hundred dollars. Divided by one thousand four hundred, that is about zero point zero seven one Bitcoin.",
+     "fa": "یک درصد از ده هزار می‌شود ۱۰۰ دلار. تقسیم بر ۱۴۰۰، حدود ۰٫۰۷۱ بیت‌کوین."
+    },
+    {
+     "en": "That is a position of about four thousand four hundred and fifty dollars. Smaller than the account, so you don't even need leverage.",
+     "fa": "یعنی پوزیشنی حدود ۴۴۵۰ دلار؛ کوچک‌تر از خود حساب، پس اصلاً اهرم لازم نداری."
+    }
+   ]
+  },
+  {
+   "type": "frames",
+   "chapter": "The short: charts",
+   "heading": "The short: the same steps, upside down",
+   "mtf": "down",
+   "seed": 117,
+   "panels": [
+    {
+     "k": 24,
+     "last": 40,
+     "title": "1 day",
+     "sub": "1. direction",
+     "line": 0,
+     "color": "dn",
+     "tag": "▼ DOWN"
+    },
+    {
+     "k": 4,
+     "last": 44,
+     "title": "4 hours",
+     "sub": "2. zone",
+     "line": 1,
+     "color": "acc",
+     "tag": "AT RESISTANCE"
+    },
+    {
+     "k": 1,
+     "last": 44,
+     "title": "1 hour",
+     "sub": "3. entry",
+     "line": 2,
+     "color": "blue",
+     "tag": "TURNING DOWN"
+    }
+   ],
+   "lines": [
+    {
+     "en": "Now the short. The same steps, upside down. The daily chart is in a downtrend, so we look for shorts only.",
+     "fa": "حالا شورت: همان قدم‌ها، برعکس. نمودار روزانه نزولی است، پس فقط دنبال شورت هستیم."
+    },
+    {
+     "en": "On four hours, price bounces up into resistance. Beginners get excited here and buy.",
+     "fa": "در چهارساعته، قیمت تا مقاومت بالا می‌آید. تازه‌کارها اینجا هیجان‌زده می‌شوند و می‌خرند."
+    },
+    {
+     "en": "On one hour, the bounce gets tired and turns down. We wait for a candle to close below the last small low.",
+     "fa": "در یک‌ساعته، برگشت خسته می‌شود و رو به پایین می‌چرخد. صبر می‌کنیم یک کندل زیر آخرین کف کوچک بسته شود."
+    }
+   ]
+  },
+  {
+   "type": "ladder",
+   "chapter": "The short: order",
+   "heading": "The short: entry, stop, target",
+   "range": [
+    52000,
+    60000
+   ],
+   "price": 54500,
+   "moves": [
+    {
+     "line": 0,
+     "to": 58000,
+     "dur": 2.0,
+     "delay": 0.5
+    },
+    {
+     "line": 1,
+     "to": 57600,
+     "dur": 1.0,
+     "delay": 0.4
+    },
+    {
+     "line": 3,
+     "to": 54800,
+     "dur": 2.2,
+     "delay": 0.6
+    }
+   ],
+   "levels": [
+    {
+     "line": 0,
+     "price": 58300,
+     "label": "4H resistance",
+     "color": "acc"
+    },
+    {
+     "line": 1,
+     "price": 57600,
+     "label": "▼ SHORT",
+     "color": "dn"
+    },
+    {
+     "line": 2,
+     "price": 59000,
+     "label": "Stop",
+     "color": "purp"
+    },
+    {
+     "line": 3,
+     "price": 54800,
+     "label": "Target 2R",
+     "color": "blue"
+    }
+   ],
+   "notes": [
+    {
+     "line": 2,
+     "until": 3,
+     "text": "Stop ABOVE the zone  ·  1,400 = 1R",
+     "color": "dn",
+     "y": 490
+    },
+    {
+     "line": 3,
+     "text": "Target BELOW  ·  2,800 = 2R",
+     "color": "up",
+     "y": 490
+    }
+   ],
+   "lines": [
+    {
+     "en": "Price climbs to the four-hour resistance, near fifty-eight thousand.",
+     "fa": "قیمت تا مقاومت چهارساعته بالا می‌رود، نزدیک ۵۸ هزار."
+    },
+    {
+     "en": "The one-hour candle closes back down. Short entry, fifty-seven thousand six hundred.",
+     "fa": "کندل یک‌ساعته رو به پایین بسته می‌شود. ورود شورت: ۵۷ هزار و ۶۰۰."
+    },
+    {
+     "en": "The stop goes above the zone, at fifty-nine thousand. Again one thousand four hundred dollars, one R.",
+     "fa": "استاپ بالای ناحیه می‌رود، روی ۵۹ هزار. باز هم ۱۴۰۰ دلار، یک R."
+    },
+    {
+     "en": "The target is two R below, at fifty-four thousand eight hundred. For a short you need futures, isolated, five times at most.",
+     "fa": "هدف دو R پایین‌تر است، روی ۵۴ هزار و ۸۰۰. برای شورت فیوچرز لازم داری: Isolated، حداکثر اهرم پنج."
+    }
+   ]
+  },
+  {
+   "type": "outro",
+   "chapter": "Next part",
+   "next": "Part 3: mistakes & practice",
+   "lines": [
+    {
+     "en": "In part three: the mistakes that ruin this method, which charts fit your daily life, and your practice task.",
+     "fa": "در قسمت سوم: اشتباه‌هایی که این روش را خراب می‌کند، نمودارهای مناسب زندگی روزانهٔ تو، و تمرین این هفته."
+    },
+    {
+     "en": "This is education, not financial advice.",
+     "fa": "این آموزش است، نه توصیهٔ مالی."
+    }
+   ]
+  }
+ ]
+}
