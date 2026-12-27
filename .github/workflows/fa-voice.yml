@@ -1,0 +1,21 @@
+name: fa-voice
+on:
+  push:
+    branches: ["fa-videos"]
+    paths: ["fa/**/lines.json", ".github/workflows/fa-voice.yml"]
+permissions:
+  contents: write
+jobs:
+  voice:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install -q "edge-tts>=7.2"
+      - run: python fa/voice.py v01
+      - run: |
+          git config user.name "cryptoai-academy-bot"
+          git config user.email "academy-bot@users.noreply.github.com"
+          git add fa && git commit -m "fa: voice [skip ci]" && git push
