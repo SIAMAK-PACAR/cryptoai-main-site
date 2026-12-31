@@ -283,6 +283,8 @@ def admin_youtube_test():
             if not news:
                 youtube_shorts._rt["last_error"] = "no news in the last 24h"
                 return
+            import short_hooks
+            news = short_hooks.with_hooks(news)
             vids = {}
             for lang in ("fa", "en"):
                 poster = social.compose(social_reels.pc.render_card(news, assets, lang), news, lang, 1080, 1920)
