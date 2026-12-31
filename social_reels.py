@@ -27,7 +27,9 @@ def _headline(draw, text: str, lang: str, y: int, size: int = 72) -> int:
 def _scenes(poster_png: bytes, news: dict, lang: str) -> list[Image.Image]:
     poster = Image.open(io.BytesIO(poster_png)).convert("RGB")
     title = news.get("t", "") if lang == "fa" else (news.get("en_t") or news.get("t") or "")
-    intro = Image.blend(poster, Image.new("RGB", poster.size, pc.BG), 0.80)
+    title = news.get(f"hook_{lang}") or title        # short hook when there is one
+    ask = news.get(f"ask_{lang}") or ""
+    intro = Image.blend(poster, Image.new("RGB", poster.size, pc.BG), 0.94)
     draw = ImageDraw.Draw(intro)
     draw.rounded_rectangle((70, 240, 1010, 342), radius=26, fill=pc.BRAND)
     draw.text((110, 255), "MARKET ALERT" if lang == "en" else "CRYPTOAI  •  NEWS",
@@ -37,11 +39,11 @@ def _scenes(poster_png: bytes, news: dict, lang: str) -> list[Image.Image]:
     _headline(draw, sub, lang, max(1140, y + 110), 48)
     draw.text((80, 1740), "CRYPTOAI  |  15 SEC NEWS", font=pc._f(41), fill=pc.BRAND)
 
-    outro = Image.blend(poster, Image.new("RGB", poster.size, pc.BG), 0.84)
+    outro = Image.blend(poster, Image.new("RGB", poster.size, pc.BG), 0.94)
     draw = ImageDraw.Draw(outro)
     draw.text((80, 330), "CryptoAI", font=pc._f(105), fill=pc.BRAND)
-    _headline(draw, "تحلیل کامل خبر در سایت" if lang == "fa" else "FULL STORY & ANALYSIS",
-              lang, 650, 77)
+    _headline(draw, ask or ("تحلیل کامل خبر در سایت" if lang == "fa" else "FULL STORY & ANALYSIS"),
+              lang, 560 if ask else 650, 77)
     _headline(draw, "برای خبرهای بیشتر دنبال کن" if lang == "fa" else "FOLLOW FOR MORE MARKET UPDATES",
               lang, 970, 60)
     draw.rounded_rectangle((75, 1370, 1005, 1510), radius=29, fill=pc.BRAND)
@@ -102,6 +104,8 @@ def send_reels(news: dict, assets: list) -> str:
     admin = tb.cfg()["admin"]
     if not admin:
         return "Telegram admin chat is not configured."
+    import short_hooks
+    news = short_hooks.with_hooks(news)
     completed = []
     errors = []
     videos = {}
@@ -111,6 +115,7 @@ def send_reels(news: dict, assets: list) -> str:
             video = render_video(poster, news, lang)
             videos[lang] = video
             title = news.get("t") if lang == "fa" else news.get("en_t") or news.get("t")
+            title = "\n".join(x for x in (news.get(f"hook_{lang}") or title, news.get(f"ask_{lang}")) if x)
             message = ("🎬 ریلز آماده برای اینستاگرام و تیک‌تاک (فارسی)" if lang == "fa" else
                        "🎬 Ready-to-post Instagram Reel / TikTok (English)")
             caption_lines = [message, title or "", "", *social.promo_caption(lang)]

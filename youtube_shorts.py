@@ -69,11 +69,11 @@ def join(fa_mp4: bytes, en_mp4: bytes) -> bytes:
 
 
 def _title(news: dict) -> str:
-    fa = (news.get("t") or "").strip()
-    en = (news.get("en_t") or "").strip()
-    t = f"{fa} | {en}" if fa and en and fa != en else (fa or en)
+    """One language and one idea, so nothing is cut off on a phone: Persian hook, else headline."""
+    import short_hooks as sh
+    t = news.get("hook_fa") or news.get("t") or news.get("hook_en") or news.get("en_t") or ""
     t = t.replace("<", "").replace(">", "")       # YouTube rejects angle brackets in titles
-    return (t[:92].rstrip() + "…") if len(t) > 93 else t
+    return sh.shorten(t, 80)
 
 
 def _links_block() -> str:
@@ -97,7 +97,9 @@ def _description(news: dict, assets: list) -> str:
     fa = social.caption(news, assets, "fa")
     en = social.caption(news, assets, "en")
     links = _links_block()
-    d = (f"{links}\n\n" if links else "") + f"{fa}\n\n— — —\n\n{en}\n\n#shorts #crypto #bitcoin #کریپتو #بیت_کوین"
+    first = " | ".join(x for x in (news.get("ask_fa"), news.get("ask_en")) if x)
+    first = f"💬 {first}\n\n" if first else ""
+    d = first + (f"{links}\n\n" if links else "") + f"{fa}\n\n— — —\n\n{en}\n\n#shorts #crypto #bitcoin #کریپتو #بیت_کوین"
     return d.replace("<", "").replace(">", "")[:4900]
 
 
