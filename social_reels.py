@@ -29,7 +29,7 @@ def _scenes(poster_png: bytes, news: dict, lang: str) -> list[Image.Image]:
     title = news.get("t", "") if lang == "fa" else (news.get("en_t") or news.get("t") or "")
     title = news.get(f"hook_{lang}") or title        # short hook when there is one
     ask = news.get(f"ask_{lang}") or ""
-    intro = Image.blend(poster, Image.new("RGB", poster.size, pc.BG), 0.80)
+    intro = Image.blend(poster, Image.new("RGB", poster.size, pc.BG), 0.94)
     draw = ImageDraw.Draw(intro)
     draw.rounded_rectangle((70, 240, 1010, 342), radius=26, fill=pc.BRAND)
     draw.text((110, 255), "MARKET ALERT" if lang == "en" else "CRYPTOAI  •  NEWS",
@@ -39,7 +39,7 @@ def _scenes(poster_png: bytes, news: dict, lang: str) -> list[Image.Image]:
     _headline(draw, sub, lang, max(1140, y + 110), 48)
     draw.text((80, 1740), "CRYPTOAI  |  15 SEC NEWS", font=pc._f(41), fill=pc.BRAND)
 
-    outro = Image.blend(poster, Image.new("RGB", poster.size, pc.BG), 0.84)
+    outro = Image.blend(poster, Image.new("RGB", poster.size, pc.BG), 0.94)
     draw = ImageDraw.Draw(outro)
     draw.text((80, 330), "CryptoAI", font=pc._f(105), fill=pc.BRAND)
     _headline(draw, ask or ("تحلیل کامل خبر در سایت" if lang == "fa" else "FULL STORY & ANALYSIS"),
